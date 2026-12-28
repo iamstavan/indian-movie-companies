@@ -1,0 +1,577 @@
+{
+  "worker": "listed-parents",
+  "generated_at": "2026-12-24",
+  "companies": [
+    {
+      "company_name": "Reliance Industries Limited",
+      "brand_or_dba": "Reliance / JioStar / Jio Studios / Star Studio18 / JioHotstar",
+      "listing_tier": "3_listed_parent_conglomerate",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "RELIANCE",
+      "bse_code": "500325",
+      "isin": "INE002A01018",
+      "market_cap_inr_cr": 1660036,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Hindi (Bollywood)",
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "Kannada",
+        "Marathi",
+        "Bengali",
+        "Gujarati",
+        "Punjabi"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Reliance Group (Mukesh D. Ambani)",
+      "key_subsidiaries_or_brands": [
+        "Jio Studios",
+        "Sikhya Entertainment Pvt Ltd (50.1% via RSBVL, Feb 2026)",
+        "JioStar India Pvt Ltd (63.16% RIL-controlled JV with Disney 36.84%)",
+        "Star Studio18 (formerly Star Studios / Fox Star Studios; absorbed Viacom18 Studios Aug 2025)",
+        "JioHotstar (merged JioCinema + Disney+ Hotstar OTT, launched Feb 2025)",
+        "Studio18 Media Pvt Ltd (formerly Viacom18 Media Pvt Ltd; 70.49% RIL)",
+        "Network18 Media & Investments Ltd (50.94% direct RIL block deal Dec 23, 2026; ~56.89% promoter group; holds ~36.93% of BookMyShow)",
+        "Reliance Strategic Business Ventures Ltd (RSBVL)",
+        "Balaji Telefilms Ltd (21.07% non-promoter stake, listed separately in Tier 1)"
+      ],
+      "business_summary": "India's largest private conglomerate (energy, petrochemicals, retail, telecom/Jio) that also controls India's largest film, TV entertainment, and streaming ecosystem as of Dec 2026. Directly and through RSBVL, RIL operates Jio Studios (major theatrical and OTT film studio) and acquired 50.1% of Oscar-winning Sikhya Entertainment in Feb 2026 for ~Rs 150 Cr ($16.6M). Through its Nov 2024 JV with The Walt Disney Company, RIL controls 63.16% of JioStar India Pvt Ltd (16.34% direct + 46.82% via Studio18 Media Pvt Ltd, formerly Viacom18; Disney holds 36.84%), housing Star Studio18 (which absorbed Viacom18 Studios in Aug 2025 and distributes Disney/Paramount films in India) and JioHotstar (merged JioCinema + Disney+ Hotstar, launched Feb 14, 2025). On Dec 23, 2026, RIL consolidated 50.94% direct ownership of Network18 Media & Investments Ltd (Rs 1,779.31 Cr block deal from 6 promoter entities), which holds ~36.93% of BookMyShow.",
+      "notable_credits_or_scale": "FY26 Media & Entertainment ecosystem revenue Rs 34,917 Cr, EBITDA Rs 5,842 Cr, PAT Rs 3,434 Cr (RIL FY26 AR / 49th AGM). Jio Studios held 40%+ India box office share in FY25-26 and delivered the highest-grossing Indian film 3 consecutive years: Stree 2 (2024), Dhurandhar (Dec 2025, ~Rs 1,307-1,428 Cr WW), and Dhurandhar: The Revenge (Mar 2026, ~Rs 1,852 Cr WW; combined franchise >Rs 3,200 Cr WW). Other 2025 titles: Baramulla (Netflix Top 3 non-English), Mrs., Dhoom Dhaam, Bhagwat Chapter 1: Rakshas, Saali Mohabbat. Star Studio18 first release: Jolly LLB 3 (Sep 2025). JioHotstar crossed 1 billion downloads and 451M monthly active users in FY26.",
+      "website": "https://www.ril.com",
+      "source_urls": [
+        "https://www.screener.in/company/RELIANCE/consolidated/",
+        "https://www.ril.com/ar2025-26/media-and-entertainment.html",
+        "https://www.ril.com/sites/default/files/2026-02/03022026-MR-RELIANCES_JIO_STUDIOS_BETS_ON_OSCAR-WINNING_SIKHYA_ENTERTAINMENT_TO_DEEPEN_CONTENT_PLAY.pdf",
+        "https://www.jiostar.com/news/reliance-and-disney-announce-completion-of-transaction-to-form-joint-venture-to-bring-together-the-most-iconic-and-engaging-entertainment-brands-in-india/",
+        "https://m.economictimes.com/markets/stocks/news/reliance-industries-directlyacquires50-94-stake-in-network18-through-rs-1779-crore-block-deal/articleshow/136987832.cms",
+        "https://cfo.economictimes.indiatimes.com/news/strategy-operations/reliances-media-biz-clocks-rs-34917-cr-revenue-in-fy26-jiohotstar-cross-1-billion-downloads/131869795"
+      ],
+      "notes": "Movie/media business sits inside diversified conglomerate (O2C, Retail, Jio Platforms). Also holds majority stakes in cable/broadband MSOs DEN Networks, Hathway Cable & Datacom, and GTPL Hathway (excluded separately as MSOs). Holds 21.07% non-promoter stake in Balaji Telefilms (listed separately as Tier 1 pure play by listed-mainboard-core). Note Screener market cap Rs 16,60,036 Cr (Kotak Neo Dec 23-24, 2026 reported Rs 16,71,268 Cr). Do not confuse with Anil Ambani's privately held Reliance Entertainment Pvt Ltd."
+    },
+    {
+      "company_name": "Sun TV Network Limited",
+      "brand_or_dba": "Sun Pictures / Sun NXT",
+      "listing_tier": "3_listed_parent_conglomerate",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "SUNTV",
+      "bse_code": "532733",
+      "isin": "INE424H01027",
+      "market_cap_inr_cr": 21779,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Tamil (Kollywood)",
+        "Telugu (Tollywood)",
+        "Malayalam (Mollywood)",
+        "Kannada (Sandalwood)",
+        "Bengali",
+        "Marathi",
+        "Hindi (Bollywood)"
+      ],
+      "hq_city": "Chennai",
+      "parent_or_group": "Sun Group (Kalanithi Maran)",
+      "key_subsidiaries_or_brands": [
+        "Sun Pictures (in-house film production & distribution division)",
+        "Sun NXT (OTT streaming platform)",
+        "Sun TV, Gemini TV, Udaya TV, Surya TV, Sun Music & 37 channels across 7 languages"
+      ],
+      "business_summary": "South India's largest listed television broadcaster (37 channels across 7 languages plus cricket franchises), operating a major vertically integrated movie business through its in-house studio division Sun Pictures (feature film production and worldwide theatrical/satellite/digital distribution), massive perpetual South Indian film rights acquisition library, and Sun NXT (subscription OTT streaming platform hosting 4,000+ movies and catch-up TV across Tamil, Telugu, Malayalam, Kannada, Bengali, Marathi, and Hindi).",
+      "notable_credits_or_scale": "FY26 consolidated revenue Rs 4,334.82 Cr (+7.8% YoY), EBITDA Rs 2,214.21 Cr (51.1% margin), PAT Rs 1,440.63 Cr; promoter holding 75%. Sun Pictures blockbuster filmography includes Enthiran (2010), Sarkar (2018), Petta (2019), Kanchana 3 (2019), Annaatthe (2021), Beast (2022), Thiruchitrambalam (2022), Jailer (2023), Raayan (2024), Coolie (2025 — highest-grossing Tamil film of 2025), DC (2026), and Jailer 2 (2026), with Allu Arjun–Atlee VFX-heavy feature Raaka announced for global release. Sun NXT hosts 4,000+ South Indian & regional movies.",
+      "website": "https://www.suntv.in",
+      "source_urls": [
+        "https://www.screener.in/company/SUNTV/consolidated/",
+        "https://www.suntv.in/pdf/Finance/2025/Sun_TV-41st_Annual_Report_25-26.pdf",
+        "https://indiancompanies.in/sun-tv-network/",
+        "https://www.sunnxt.com/home",
+        "https://en.wikipedia.org/wiki/Sun_Pictures",
+        "https://en.wikipedia.org/wiki/Coolie_(2025_film)"
+      ],
+      "notes": "Classified Tier 3 because primary business is linear TV broadcasting + cricket franchises alongside major film studio (Sun Pictures) and movie OTT (Sun NXT). Note Kalanithi Maran privately owns Sun Direct (DTH), Kal Cables, and Dinakaran newspapers outside SUNTV. Market cap Rs 21,779 Cr from Screener IN020402004 snapshot dated Dec 24, 2026 (live Dec 23-24 quotes ~Rs 22,008-22,023 Cr)."
+    },
+    {
+      "company_name": "Zee Entertainment Enterprises Limited",
+      "brand_or_dba": "Z / Zee Studios / Zee Music Company / ZEE5",
+      "listing_tier": "3_listed_parent_conglomerate",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "ZEEL",
+      "bse_code": "505537",
+      "isin": "INE256A01028",
+      "market_cap_inr_cr": 5290,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Music & Audio Rights",
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Hindi (Bollywood)",
+        "Marathi",
+        "Punjabi",
+        "Tamil (Kollywood)",
+        "Telugu (Tollywood)",
+        "Malayalam (Mollywood)",
+        "Kannada (Sandalwood)",
+        "Bengali",
+        "Gujarati",
+        "Bhojpuri"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Essel Group / Widely Held (promoter holding ~4%)",
+      "key_subsidiaries_or_brands": [
+        "Zee Studios (in-house film production & distribution division)",
+        "Zee Music Company (film music record label)",
+        "ZEE5 (OTT streaming platform)",
+        "Zee Cinema, &pictures, Zee Talkies, Zee Cinemalu, Zee Thirai (movie TV channels)"
+      ],
+      "business_summary": "Major Indian television broadcaster and diversified media-entertainment company operating three significant movie-value-chain engines: (1) Zee Studios, a pan-Indian theatrical film production and distribution house (acquired via slump sale into ZEEL in Dec 2020; Suraj Singh appointed Business Head effective Nov 10, 2026); (2) Zee Music Company, one of India's top film music labels; and (3) ZEE5, a digital OTT platform featuring original films and post-theatrical movie releases. Also operates dedicated movie TV channels monetizing a 4,800+ film library.",
+      "notable_credits_or_scale": "FY26 consolidated operating revenue Rs 8,098.9 Cr (Rs 80,989M), adjusted EBITDA Rs 754.7 Cr (9.3% margin), cash & equivalents Rs 2,759.5 Cr (Mar 31, 2026). ZEE5 FY26 revenue jumped 53% YoY to Rs 1,488.8 Cr (Rs 14,888M) and achieved positive EBITDA in Q3 FY26. Zee Studios portfolio exceeds 150 films (including Gadar 2, The Kashmir Files, Kesari, Good Newwz, Game Changer 2025, Emergency 2025, Deva 2025, Fateh 2025, Dhadak 2 2025). Zee Music Company commands 179M+ YouTube subscribers and 59B+ quarterly video views. Content inventory/advances stood at Rs 6,760 Cr (Mar 2026), 71% in movie rights.",
+      "website": "https://www.zee.com",
+      "source_urls": [
+        "https://www.screener.in/company/ZEEL/consolidated/",
+        "https://www.zee.com/investor-relations/annual-report-2026/",
+        "https://assets-prod.zee.com/wp-content/uploads/2026/08/Zee_IR_FY26.pdf",
+        "https://www.zee.com/press-releases/",
+        "https://finvezto.com/toolkit/stock/ZEEL",
+        "https://www.stockscans.in/company/NSE:ZEEL"
+      ],
+      "notes": "No 2025-2026 merger or demerger: the proposed Sony Pictures Networks India merger was terminated Jan 22, 2024 and SIAC arbitration settled Sep 17, 2024. ZEEL completed a Rs 600 Cr tender-offer share buyback (6.59 Cr shares at Rs 91/share, settled Dec 14, 2026). Note promoter holding is ~3.99-4% (no controlling promoter entity). Market cap Rs 5,290 Cr from Screener IN020402004 snapshot dated Dec 24, 2026 (Kotak Neo Dec 23 reported Rs 5,754 Cr)."
+    },
+    {
+      "company_name": "Network18 Media & Investments Limited",
+      "brand_or_dba": "Network18 / BookMyShow (largest shareholder)",
+      "listing_tier": "3_listed_parent_conglomerate",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "NETWORK18",
+      "bse_code": "532798",
+      "isin": "INE870H01013",
+      "market_cap_inr_cr": 3638,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Movie Ecosystem (OTT, Ticketing, Talent & Financing)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India (Hindi & all regional cinema)"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Reliance Industries Limited (50.94% direct; ~56.89% promoter group)",
+      "key_subsidiaries_or_brands": [
+        "Bigtree Entertainment Pvt Ltd / BookMyShow (~36.93% associate stake post-KKR Dec 2026 round)",
+        "Studio18 Media Pvt Ltd (13.54% fully diluted stake; formerly Viacom18; holds 46.82% of JioStar India Pvt Ltd)",
+        "News18, CNBC-TV18, CNN-News18, Moneycontrol, Firstpost, Forbes India"
+      ],
+      "business_summary": "Listed news broadcasting, digital news, and media investment company in the Reliance group (following amalgamation of TV18 Broadcast Ltd and e-Eighteen.com Ltd effective Oct 3, 2024). Post-restructuring, Network18 no longer operates entertainment TV/film subsidiaries directly (Viacom18, renamed Studio18 Media Pvt Ltd, ceased to be a subsidiary effective Dec 30, 2024 and moved under direct RIL control). However, Network18 retains two major strategic movie-ecosystem equity stakes: (1) it is the largest shareholder in Bigtree Entertainment Pvt Ltd (BookMyShow), India's #1 movie and live-event ticketing platform (~36.93% diluted from 39.3% after KKR's Dec 2026 Series E investment); and (2) a 13.54% fully diluted stake in Studio18 Media Pvt Ltd, giving ~6.34% indirect economic exposure to JioStar India Pvt Ltd (Star Studio18 / JioHotstar).",
+      "notable_credits_or_scale": "BookMyShow stake valued at ~Rs 2,267 Cr following KKR's Rs 349.9 Cr (~5.7%) Series E investment at ~Rs 6,139 Cr valuation (CCI-cleared & allotted Dec 2026). BookMyShow operates across 700+ Indian cities/towns, operates BookMyShow Stream (TVOD), and pre-sold ~33.9 lakh tickets for Avengers: Doomsday in Dec 2026 (~67% of tracked advance sales per Sacnilk). Network18 standalone/news Q2 FY27 revenue ~Rs 545-559 Cr. Indirectly holds ~6.34% look-through stake in JioStar India Pvt Ltd (13.54% x 46.82%).",
+      "website": "https://www.nw18.com",
+      "source_urls": [
+        "https://www.screener.in/company/NETWORK18/consolidated/",
+        "https://www.careratings.com/upload/CompanyFiles/PR/202512121209_Network18_Media_and_Investments_Limited.pdf",
+        "https://www.icra.in/Rating/ShowRationalReportFilePdfViewer/140094",
+        "https://bestmediainfo.com/mediainfo/mediainfo-marketing/bookmyshow-kkr-350-crore-valuation-32-times-profit-live-events-12929768",
+        "https://m.economictimes.com/markets/stocks/news/reliance-industries-directlyacquires50-94-stake-in-network18-through-rs-1779-crore-block-deal/articleshow/136987832.cms",
+        "https://www.nw18.com/reports/NW18_Annual_Report_2025-26.pdf"
+      ],
+      "notes": "Crucial 2024-2026 structure updates: TV18 Broadcast Ltd merged into Network18 effective Oct 3, 2024 (TV18BRDCST ticker suspended Oct 16, 2024). Entertainment/Viacom18 moved under direct RIL control Dec 30, 2024. On Dec 23, 2026, RIL acquired 50.94% of Network18 directly via Rs 1,779.31 Cr block deal from 6 promoter entities to simplify holding structure. Note Bigtree Entertainment (BookMyShow) itself remains unlisted as of Dec 2026 (Wave 2 Tier 5). Market cap Rs 3,638 Cr from Screener IN020402003 snapshot dated Dec 24, 2026 (Kotak Neo Dec 23: Rs 3,488 Cr)."
+    },
+    {
+      "company_name": "Eternal Limited",
+      "brand_or_dba": "District by Zomato / TicketNew / Paytm Insider",
+      "listing_tier": "3_listed_parent_conglomerate",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "ETERNAL",
+      "bse_code": "543320",
+      "isin": "INE758T01015",
+      "market_cap_inr_cr": 389874,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Movie Ecosystem (OTT, Ticketing, Talent & Financing)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India (Hindi & all regional cinema)"
+      ],
+      "hq_city": "Gurugram",
+      "parent_or_group": "Independent / Widely Held (formerly Zomato Limited)",
+      "key_subsidiaries_or_brands": [
+        "District (going-out & movie ticketing app, launched Nov 2024)",
+        "Orbgen Technologies Pvt Ltd (TicketNew — movie ticketing)",
+        "Wasteland Entertainment Pvt Ltd (Paytm Insider — events & District operator)",
+        "Zomato (food delivery), Blinkit (quick commerce), Hyperpure (B2B supply)"
+      ],
+      "business_summary": "Indian consumer-tech conglomerate (renamed from Zomato Limited to Eternal Limited effective Mar 20, 2025; NIFTY 50 & SENSEX constituent) owning food delivery (Zomato), quick commerce (Blinkit), B2B supplies (Hyperpure), and India's #2 movie & live-event ticketing platform, District. On Aug 27, 2024, Eternal completed the acquisition of 100% of One 97 Communications' (Paytm) entertainment ticketing subsidiaries—Orbgen Technologies Pvt Ltd (TicketNew, movie ticketing) and Wasteland Entertainment Pvt Ltd (Paytm Insider, events)—for a headline Rs 2,048 Cr (FY26 filing notes Rs 758 Cr secondary purchase + Rs 1,260 Cr primary infusion), launching the District consumer app in Nov 2024.",
+      "notable_credits_or_scale": "Consolidated FY26 revenue Rs 54,364 Cr (+169% YoY, led by Blinkit inventory model), PAT Rs 366 Cr. District ('Going-out') generated Rs 973 Cr revenue in FY26; Q2 FY27 Going-out NOV reached Rs 3,259 Cr (+58% YoY). In Dec 2026, District sold ~16.45 lakh of Avengers: Doomsday's 50.3 lakh advance tickets (~33% share vs BookMyShow's 33.9 lakh per Sacnilk), establishing the first major duopoly challenger to BookMyShow in Indian movie ticketing in two decades.",
+      "website": "https://www.eternal.com",
+      "source_urls": [
+        "https://www.screener.in/company/ETERNAL/consolidated/",
+        "https://www.district.in/",
+        "https://b.zmtcdn.com/investor-relations/Eternal_Annual_Report_2025-26.pdf",
+        "https://b.zmtcdn.com/investor-relations/Eternal_Limited_Shareholders_Letter_Q2FY27_Results.pdf",
+        "https://trendlyne.com/fundamentals/results-notes/589490/31-mar-2026/quarterly-notes/eternal-ltd/",
+        "https://bestmediainfo.com/mediainfo/mediainfo-marketing/bookmyshow-kkr-350-crore-valuation-32-times-profit-live-events-12929768"
+      ],
+      "notes": "Formerly Zomato Limited; name changed to Eternal Limited effective Mar 20, 2025 (registered office New Delhi; operational HQ Gurugram). One 97 Communications (Paytm) exited movie ticketing completely via this Aug 2024 sale (12-month transition completed). Note minor rounding/structure variance between headline deal value (Rs 2,048 Cr) and standalone FY26 filing footnote (Rs 758 Cr secondary + Rs 1,260 Cr primary = Rs 2,018 Cr). Market cap Rs 3,89,874 Cr from Screener consolidated Dec 2026."
+    },
+    {
+      "company_name": "GFL Limited",
+      "brand_or_dba": "GFL / INOXGFL Group (PVR INOX promoter holding co.)",
+      "listing_tier": "3_listed_parent_conglomerate",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "GFLLIMITED",
+      "bse_code": "500173",
+      "isin": "INE538A01037",
+      "market_cap_inr_cr": 741.49,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India (Hindi & all regional cinema)"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "INOXGFL Group",
+      "key_subsidiaries_or_brands": [
+        "PVR INOX Limited (15.82%–16.28% promoter/associate stake)",
+        "INOX Infrastructure Limited (100% subsidiary; merger into GFL pending NCLT post-Jun 2026 admission)"
+      ],
+      "business_summary": "Listed Core Investment Company (NBFC Division III) and legacy listed parent of INOX Leisure Limited prior to its Feb 2023 amalgamation into PVR INOX Limited. Post-merger, GFL Limited's sole major operating exposure is its equity-accounted ~15.8%–16.28% promoter/associate stake in PVR INOX Limited (representing Rs 2,678.67 Cr, or ~98% of GFL's Rs 2,736.75 Cr consolidated assets as of Mar 31, 2026), alongside a small mutual-fund sub-broking/distribution division (Rs 3.68 Cr FY26 revenue) and wholly owned real-estate subsidiary INOX Infrastructure Ltd.",
+      "notable_credits_or_scale": "Consolidated FY26 operating revenue Rs 3.68 Cr, consolidated PAT Rs 45.02 Cr — driven almost entirely by share of profit from associate PVR INOX Ltd (Rs 50.73 Cr in FY26 vs Rs -50.51 Cr loss share in FY25). Q2 FY27 consolidated PAT Rs 28.74 Cr. Carries zero bank borrowings; promoters hold 68.7%. Trades as a steep holdco discount proxy (~Rs 741 Cr mcap vs ~Rs 2,500+ Cr look-through PVR INOX stake value).",
+      "website": "https://www.gfllimited.co.in",
+      "source_urls": [
+        "https://indiancompanies.in/gfl/",
+        "https://www.kotakneo.com/stocks/gfl-share-price/",
+        "https://trendlyne.com/equity/share-holding/1087/PVRINOX/latest/pvr-inox-ltd/",
+        "https://www.bseindia.com/xml-data/corpfiling/attachhis/7b0455ee-b685-43fe-9fb1-177dfd54be60.pdf"
+      ],
+      "notes": "Minority promoter/associate holding company — does NOT have majority control of PVR INOX Ltd (total PVR INOX promoter group holds 27.02%, led operationally by Ajay Bijli / PVR). Included in Tier 3 as a listed Indian holding-company parent/proxy whose balance sheet is ~98% multiplex exhibition. PVR INOX itself is listed separately in Tier 1 (handled by listed-mainboard-core). Note shareholding dipped slightly from 16.28% (Mar 2026) to 15.82%–16.16% in late 2026 filings. Market cap Rs 741.49 Cr per Kotak Neo Dec 23, 2026."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "company_name": "Tata Elxsi Limited",
+      "ticker_or_code": "TATAELXSI / 500408",
+      "reason": "Legacy film VFX/animation arm Visual Computing Labs (VCL — Dhoom 3, Jodhaa Akbar, Roadside Romeo) was curtailed after FY2013 losses and merged into Industrial Design & Visualisation (IDV) in FY2016-17 (per ICRA Apr 2017 report). Current FY26 business (mcap ~Rs 23,490 Cr) is automotive/healthcare design and broadcast/OTT software & media technology engineering (e.g., beIN Media Group, AIVA), NOT active film VFX/animation production."
+    },
+    {
+      "company_name": "One 97 Communications Limited (Paytm)",
+      "ticker_or_code": "PAYTM / INE982J01020",
+      "reason": "Exited movie & entertainment ticketing completely on Aug 27, 2024 by selling 100% of Orbgen Technologies (TicketNew) and Wasteland Entertainment (Paytm Insider) to Eternal Ltd (formerly Zomato) for headline Rs 2,048 Cr."
+    },
+    {
+      "company_name": "TV18 Broadcast Limited",
+      "ticker_or_code": "TV18BRDCST / 532800",
+      "reason": "Amalgamated into Network18 Media & Investments Ltd effective Oct 3, 2024 (100 Network18 shares per 172 TV18 shares); NSE/BSE trading suspended effective Oct 16, 2024."
+    },
+    {
+      "company_name": "Grasim Industries Limited",
+      "ticker_or_code": "GRASIM / INE047A01021",
+      "reason": "Chemicals/viscose/paints/cement holding company. Applause Entertainment Pvt Ltd and Birla Studios are 100% privately held by Birla Group Holdings Pvt Ltd (51.22%) and Surya Kiran Investments Pte Ltd (48.78%), NOT owned inside listed Grasim."
+    },
+    {
+      "company_name": "Reliance Infrastructure Limited",
+      "ticker_or_code": "RELINFRA / INE036A01016",
+      "reason": "Anil Ambani group infrastructure/defence/power company. Reliance Entertainment Pvt Ltd / Reliance Big Entertainment / Studios are privately held group entities, NOT subsidiaries of RELINFRA."
+    },
+    {
+      "company_name": "Reliance Power Limited",
+      "ticker_or_code": "RPOWER / INE614G01033",
+      "reason": "Power generation utility; Reliance Entertainment is held privately outside RPOWER."
+    },
+    {
+      "company_name": "Balaji Telefilms Limited",
+      "ticker_or_code": "BALAJITELE / INE794B01026",
+      "reason": "Pure-play listed film/TV/OTT content company (Tier 1) — handled by listed-mainboard-core to avoid duplication. Note RIL holds 21.07% non-promoter stake."
+    },
+    {
+      "company_name": "Saregama India Limited",
+      "ticker_or_code": "SAREGAMA / INE979A01025",
+      "reason": "Pure-play listed film music & Yoodlee Films company (Tier 1) — handled by listed-mainboard-core to avoid duplication. Owned by private RPSG entities led by Composure Services Pvt Ltd (55.28%)."
+    },
+    {
+      "company_name": "PVR INOX Limited",
+      "ticker_or_code": "PVRINOX / INE191H01014",
+      "reason": "Pure-play listed multiplex exhibitor (Tier 1) — handled by listed-mainboard-core to avoid duplication."
+    },
+    {
+      "company_name": "Entertainment Network (India) Limited (Radio Mirchi)",
+      "ticker_or_code": "ENIL / 532700",
+      "reason": "FM radio broadcaster; Times Music and Junglee Pictures are owned by unlisted parent Bennett, Coleman & Co. Ltd (BCCL / Times Group, Wave 2 Tier 5), NOT by ENIL. ENIL acquired music-streaming app Gaana (Gamma Gaana Ltd, Aug 2024, Rs 25 lakh), which remains small (<Rs 10 Cr FY26 revenue) and loss-making; excluded as radio + small audio streaming."
+    },
+    {
+      "company_name": "Music Broadcast Limited (Radio City)",
+      "ticker_or_code": "RADIOCITY / INE919I01024",
+      "reason": "Pure FM radio broadcaster (Jagran Prakashan subsidiary); no film production, studio, or music label."
+    },
+    {
+      "company_name": "Next Mediaworks Limited (Radio One)",
+      "ticker_or_code": "NEXTMEDIA / 532416",
+      "reason": "HT Media subsidiary engaged solely in FM radio broadcasting (Radio One); no movie business."
+    },
+    {
+      "company_name": "HT Media Limited",
+      "ticker_or_code": "HTMEDIA / INE501G01024",
+      "reason": "Print newspapers, digital news, and FM radio; no film studio or movie production business."
+    },
+    {
+      "company_name": "Hindustan Media Ventures Limited",
+      "ticker_or_code": "HMVL / INE871K01015",
+      "reason": "Hindi print newspaper publisher (74% HT Media). Discontinued its OTTplay content-aggregator platform in March 2026; no film production."
+    },
+    {
+      "company_name": "Digicontent Limited",
+      "ticker_or_code": "DGCONTENT / INE03JI01017",
+      "reason": "Digital news and content publishing (HT Digital Streams); no movie business."
+    },
+    {
+      "company_name": "D.B. Corp Limited",
+      "ticker_or_code": "DBCORP / INE950I01011",
+      "reason": "Print newspapers (Dainik Bhaskar) and MY FM radio; no film studio or movie production."
+    },
+    {
+      "company_name": "Jagran Prakashan Limited",
+      "ticker_or_code": "JAGRAN / INE199G01027",
+      "reason": "Print newspapers (Dainik Jagran) and Radio City; Jagran Film Festival is a promotional event, not a film production/exhibition business."
+    },
+    {
+      "company_name": "The Sandesh Limited",
+      "ticker_or_code": "SANDESH / INE583B01015",
+      "reason": "Gujarati print newspaper and TV news broadcaster; no movie production/studio."
+    },
+    {
+      "company_name": "New Delhi Television Limited",
+      "ticker_or_code": "NDTV / INE155G01029",
+      "reason": "Adani-owned news broadcaster; no film studio or movie production."
+    },
+    {
+      "company_name": "TV Today Network Limited",
+      "ticker_or_code": "TVTODAY / INE038F01029",
+      "reason": "News broadcaster (Aaj Tak / India Today); no movie business."
+    },
+    {
+      "company_name": "Zee Media Corporation Limited",
+      "ticker_or_code": "ZEEMEDIA / INE966H01019",
+      "reason": "Pure TV/digital news network; Zee Studios, Zee Music, and ZEE5 are housed in ZEEL, not ZEEMEDIA."
+    },
+    {
+      "company_name": "Diligent Media Corporation Limited",
+      "ticker_or_code": "DNAMEDIA / INE016M01021",
+      "reason": "Legacy DNA print/digital news entity; no film studio or movie business."
+    },
+    {
+      "company_name": "Quint Digital Limited",
+      "ticker_or_code": "QUINT / INE641R01017",
+      "reason": "Digital news and editorial media platform; no film studio."
+    },
+    {
+      "company_name": "Nazara Technologies Limited",
+      "ticker_or_code": "NAZARA / INE418L01047",
+      "reason": "Gaming, esports, and sports media platform; no film production, VFX studio, exhibition, or ticketing business."
+    },
+    {
+      "company_name": "Info Edge (India) Limited",
+      "ticker_or_code": "NAUKRI / INE663F01032",
+      "reason": "Online classifieds (Naukri, 99acres, Jeevansathi, Shiksha) and startup VC investments; no movie business."
+    },
+    {
+      "company_name": "Jio Financial Services Limited",
+      "ticker_or_code": "JIOFIN / INE758E01017",
+      "reason": "NBFC and financial services company; JioStar, Jio Studios, and Network18 sit inside RIL, not JIOFIN."
+    },
+    {
+      "company_name": "Bharti Airtel Limited",
+      "ticker_or_code": "BHARTIARTL / INE397D01024",
+      "reason": "Telecom operator; Airtel Xstream Play (via subsidiary Xtelify Ltd) is a telecom-bundled OTT aggregator of third-party apps without an owned film production studio or theatrical ticketing platform."
+    },
+    {
+      "company_name": "Tata Communications Limited",
+      "ticker_or_code": "TATACOMM / INE151A01013",
+      "reason": "Enterprise telecom, cloud, and broadcast video-network transport vendor; no movie studio or content production."
+    },
+    {
+      "company_name": "Tata Consultancy Services Limited",
+      "ticker_or_code": "TCS / INE467B01029",
+      "reason": "IT services company; no movie, film studio, or VFX subsidiary (note: unrelated French 'Technicolor Creative Studios' also uses TCS acronym)."
+    },
+    {
+      "company_name": "Tech Mahindra Limited",
+      "ticker_or_code": "TECHM / INE669C01036",
+      "reason": "IT/BPS services provider with a Media & Entertainment client vertical; no owned VFX, animation, or film studio subsidiary."
+    },
+    {
+      "company_name": "HCL Technologies Limited",
+      "ticker_or_code": "HCLTECH / INE860A01027",
+      "reason": "IT services company; no movie or VFX studio subsidiary."
+    },
+    {
+      "company_name": "Infosys Limited",
+      "ticker_or_code": "INFY / INE009A01021",
+      "reason": "IT services company; no movie or VFX studio subsidiary."
+    },
+    {
+      "company_name": "Wipro Limited",
+      "ticker_or_code": "WIPRO / INE075A01022",
+      "reason": "IT services company; no movie or VFX studio subsidiary."
+    },
+    {
+      "company_name": "LTM Limited (formerly LTIMindtree Ltd)",
+      "ticker_or_code": "LTM / INE214T01019",
+      "reason": "IT services company; no movie or VFX studio subsidiary."
+    },
+    {
+      "company_name": "Godrej Industries Limited",
+      "ticker_or_code": "GODREJIND / INE233A01035",
+      "reason": "Diversified chemicals, FMCG, real estate, and agri group; no movie business."
+    },
+    {
+      "company_name": "ITC Limited",
+      "ticker_or_code": "ITC / INE154A01025",
+      "reason": "FMCG, cigarettes, paperboards, agribusiness, and IT; no Indian movie business."
+    },
+    {
+      "company_name": "Mahindra & Mahindra Limited",
+      "ticker_or_code": "M&M / INE101A01026",
+      "reason": "Automotive, farm equipment, and IT conglomerate. IN10 Media Network / MovieVerse Studios is backed personally by Anand Mahindra & Aditya Pittie (99.99% owned by Script Stories Media), NOT owned by listed M&M."
+    },
+    {
+      "company_name": "Bajaj Finance Limited",
+      "ticker_or_code": "BAJFINANCE / INE296A01032",
+      "reason": "NBFC / consumer finance company; no movie business."
+    },
+    {
+      "company_name": "Adani Enterprises Limited",
+      "ticker_or_code": "ADANIENT / INE423A01024",
+      "reason": "Infrastructure, airports, energy, and mining incubator. Media holdings via AMG Media Networks are news-focused (NDTV); corporate 'films' are brand advertising campaigns, not commercial cinema."
+    },
+    {
+      "company_name": "Poonawalla Fincorp Limited",
+      "ticker_or_code": "POONAWALLA / INE511C01022",
+      "reason": "NBFC; chairman Adar Poonawalla's 50% stake in Dharma Productions (Rs 1,000 Cr, Oct 2024) is held privately via Serene Productions, NOT inside listed POONAWALLA."
+    },
+    {
+      "company_name": "Amagi Media Labs Limited",
+      "ticker_or_code": "AMAGI / 544679",
+      "reason": "Listed Jan 21, 2026 (mcap ~Rs 12,674 Cr). B2B cloud-native SaaS vendor for FAST channels, broadcast playout, CTV streaming, and ad insertion — broadcast/OTT infrastructure SaaS rather than a movie studio, exhibitor, music label, or consumer movie platform."
+    },
+    {
+      "company_name": "OnMobile Global Limited",
+      "ticker_or_code": "ONMOBILE / INE809I01019",
+      "reason": "Mobile entertainment/VAS, ringback tones, and mobile gaming platform; no film studio or movie production business."
+    },
+    {
+      "company_name": "Vertoz Limited",
+      "ticker_or_code": "VERTOZ / INE188Y01031",
+      "reason": "AdTech and programmatic digital advertising platform; no movie business."
+    },
+    {
+      "company_name": "CESC Limited",
+      "ticker_or_code": "CESC / INE486A01021",
+      "reason": "Power utility in RP-Sanjiv Goenka Group; Saregama India is held by private RPSG entities (led by Composure Services Pvt Ltd 55.28%), NOT owned by CESC."
+    },
+    {
+      "company_name": "RPSG Ventures Limited",
+      "ticker_or_code": "RPSGVENT / INE425Y01011",
+      "reason": "RPSG Group IT services, FMCG, and sports vehicle; does NOT own Saregama India."
+    },
+    {
+      "company_name": "Firstsource Solutions Limited",
+      "ticker_or_code": "FSL / INE684F01012",
+      "reason": "BPM services subsidiary of RPSG Group; does NOT own Saregama India."
+    },
+    {
+      "company_name": "DEN Networks Limited",
+      "ticker_or_code": "DEN / INE947J01015",
+      "reason": "Cable TV & broadband MSO (Reliance group); distribution pipe only, no film production/studio."
+    },
+    {
+      "company_name": "Hathway Cable & Datacom Limited",
+      "ticker_or_code": "HATHWAY / INE982F01036",
+      "reason": "Cable TV & broadband MSO (Reliance group); distribution pipe only, no film production/studio."
+    },
+    {
+      "company_name": "GTPL Hathway Limited",
+      "ticker_or_code": "GTPL / INE869I01013",
+      "reason": "Cable TV & broadband MSO; distribution pipe only, no film production/studio."
+    },
+    {
+      "company_name": "Dish TV India Limited",
+      "ticker_or_code": "DISHTV / INE836F01026",
+      "reason": "DTH satellite TV operator; no film production/studio."
+    },
+    {
+      "company_name": "Siti Networks Limited",
+      "ticker_or_code": "SITINET / INE965H01011",
+      "reason": "Cable TV MSO; no film production/studio."
+    },
+    {
+      "company_name": "Hinduja Global Solutions Limited",
+      "ticker_or_code": "HGS / INE170I01016",
+      "reason": "BPM services plus NXTDIGITAL cable/broadband/NXTPLAY OTT aggregator business (acquired Nov 2022); no film production, studio, exhibition, or ticketing."
+    },
+    {
+      "company_name": "Imagicaaworld Entertainment Limited",
+      "ticker_or_code": "IMAGICAA / INE172N01012",
+      "reason": "Theme parks and water parks operator; no movie business."
+    },
+    {
+      "company_name": "Wonderla Holidays Limited",
+      "ticker_or_code": "WONDERLA / INE066O01014",
+      "reason": "Amusement parks operator; no movie business."
+    },
+    {
+      "company_name": "Swiggy Limited",
+      "ticker_or_code": "SWIGGY / INE00H001014",
+      "reason": "Food delivery & quick commerce. Swiggy Scenes covers live events/concerts/nightlife/brunches; Swiggy Dineout's Aug 2026 'Order-in-Cinemas' with Cinepolis/Asian Cinemas is QR seat-side F&B ordering, NOT movie ticket booking."
+    },
+    {
+      "company_name": "Easy Trip Planners Limited (EaseMyTrip)",
+      "ticker_or_code": "EASEMYTRIP / INE07O001026",
+      "reason": "Online travel agency. Co-founder Nishant Pitti personally co-produced films (e.g., Madaari, Manikarnika), NOT an owned film subsidiary of listed EASEMYTRIP."
+    },
+    {
+      "company_name": "Aqylon Nexus Limited (formerly Sri Adhikari Brothers Television Network Ltd)",
+      "ticker_or_code": "AQYLON / 530943",
+      "reason": "Emerged from CIRP resolution May 2025, changed control Nov 2025, renamed Aqylon Nexus Ltd Jan 23, 2026, and pivoted objects to AI/ML software, IT services, and green data centres."
+    },
+    {
+      "company_name": "Gretex Industries Limited",
+      "ticker_or_code": "GRETEX",
+      "reason": "Kolkata-based wholesale/retail distributor of musical instruments, pro audio/AV equipment, and home theatre hardware; NOT film production or music rights."
+    },
+    {
+      "company_name": "Landmarc Leisure Corporation Limited",
+      "ticker_or_code": "532275",
+      "reason": "BSE-only microcap (mcap ~Rs 229 Cr, FY25 film revenue Rs 1.13 Cr) — outside Tier 3 parent/conglomerate scope; flagged for listed-bse-legacy."
+    },
+    {
+      "company_name": "Sahara One Media and Entertainment Limited",
+      "ticker_or_code": "503691",
+      "reason": "BSE-only suspended/distressed legacy media shell (FY25 revenue Rs 1.17 lakh) — outside Tier 3 parent/conglomerate scope; flagged for listed-bse-legacy."
+    }
+  ]
+}

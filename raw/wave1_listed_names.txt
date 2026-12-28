@@ -1,0 +1,94 @@
+# Wave 1 Listed Movie Companies (DO NOT classify these as unlisted in Wave 2!)
+Landmarc Leisure Corporation Limited | DBA: Landmarc Films / LLCL | NSE:  | BSE: 532275 | Tier: 1_pure_play_mainboard | Subs/Brands: Landmarc Films
+G V Films Limited | DBA: G V Films | NSE:  | BSE: 523277 | Tier: 1_pure_play_mainboard | Subs/Brands: G V Films Library
+Picturehouse Media Limited | DBA: PVP Cinema | NSE:  | BSE: 532355 | Tier: 1_pure_play_mainboard | Subs/Brands: PVP Cinema, PVP Capital Limited
+Thinkink Picturez Limited | DBA: Thinkink Picturez | NSE:  | BSE: 539310 | Tier: 1_pure_play_mainboard | Subs/Brands: Think Ink Studio
+Bombay Talkies Limited | DBA: Bombay Talkies | NSE:  | BSE: 511246 | Tier: 1_pure_play_mainboard | Subs/Brands: Bombay Talkies
+Mediaone Global Entertainment Limited | DBA: Mediaone Global | NSE:  | BSE: 503685 | Tier: 1_pure_play_mainboard | Subs/Brands: Mediaone Production Services
+Shalimar Productions Limited | DBA: Shalimar Productions / NJOYMAX | NSE:  | BSE: 512499 | Tier: 1_pure_play_mainboard | Subs/Brands: NJOYMAX OTT
+Starbeam Ventures Limited | DBA: Bluegod Entertainment (former) | NSE:  | BSE: 539175 | Tier: 1_pure_play_mainboard | Subs/Brands: Bluegod Entertainment
+JMD Ventures Limited | DBA: JMD Music / JMD Sounds | NSE:  | BSE: 511092 | Tier: 1_pure_play_mainboard | Subs/Brands: JMD TV, JMD Sounds, JMD Music, JMD Digital, JMD-Bhakti Sagar
+Colorchips New Media Limited | DBA: Colorchips / Millitoons | NSE:  | BSE: 540023 | Tier: 1_pure_play_mainboard | Subs/Brands: Millitoons Entertainment
+Orient Tradelink Limited | DBA: Orient Tradelink | NSE:  | BSE: 531512 | Tier: 1_pure_play_mainboard | Subs/Brands: Krishna Sai FMCG, Shirdi Sai Baba Foundation Media
+V R Films & Studios Limited | DBA: VR Films / VROTT | NSE:  | BSE: 542654 | Tier: 1_pure_play_mainboard | Subs/Brands: VROTT
+Filmcity Media Limited | DBA: Filmcity Media | NSE:  | BSE: 531486 | Tier: 1_pure_play_mainboard | Subs/Brands: Filmcity Studio
+Padmalaya Telefilms Limited | DBA: Padmalaya Telefilms | NSE:  | BSE: 532350 | Tier: 1_pure_play_mainboard | Subs/Brands: Padmalaya Telefilms
+Interworld Digital Limited | DBA: Interworld Digital | NSE:  | BSE: 532072 | Tier: 1_pure_play_mainboard | Subs/Brands: Interworld Digital
+BGIL Films & Technologies Limited | DBA: BGIL Films | NSE:  | BSE: 511664 | Tier: 1_pure_play_mainboard | Subs/Brands: WayToStardom.com, todaybollywood.com
+Vision Cinemas Limited | DBA: Vision Cinemas | NSE:  | BSE: 526441 | Tier: 1_pure_play_mainboard | Subs/Brands: Vision Cinemas
+Vision Corporation Limited | DBA: Vision Corp | NSE:  | BSE: 531668 | Tier: 1_pure_play_mainboard | Subs/Brands: Films Today (legacy magazine)
+BMB Music & Magnetics Limited | DBA: BMB Music | NSE:  | BSE: 531420 | Tier: 1_pure_play_mainboard | Subs/Brands: BMB Films
+Universal Arts Limited | DBA: Universal Arts | NSE:  | BSE: 532378 | Tier: 1_pure_play_mainboard | Subs/Brands: Universal Arts Film Rights
+52 Weeks Entertainment Limited | DBA: 52 Weeks Entertainment | NSE:  | BSE: 531925 | Tier: 1_pure_play_mainboard | Subs/Brands: Four Lions Films Pvt Ltd (51% stake)
+City Pulse Multiventures Limited | DBA: WOWPLEX / City Pulse | NSE:  | BSE: 542727 | Tier: 2_pure_play_sme | Subs/Brands: WOWPLEX
+Sungold Media & Entertainment Limited | DBA: Sungold Media | NSE:  | BSE: 541799 | Tier: 2_pure_play_sme | Subs/Brands: Sungold Media
+Zinema Media & Entertainment Limited | DBA: Zinema Media | NSE:  | BSE: 538579 | Tier: 2_pure_play_sme | Subs/Brands: Zinema Mini-Malls (planned)
+SDC Techmedia Limited | DBA: SDC Techmedia | NSE:  | BSE: 535647 | Tier: 2_pure_play_sme | Subs/Brands: Sony 4K Cinema Distribution, Sharp NEC 4K/2K Laser
+P. B. Films Limited | DBA: P. B. Films | NSE:  | BSE: 539352 | Tier: 2_pure_play_sme | Subs/Brands: P. B. Films
+Eros International Media Limited | DBA: Eros International Media / EIML | NSE: EROSMEDIA | BSE: 533261 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Eros Music, Eros Motion Pictures
+TV Vision Limited | DBA: TV Vision / Mastiii | NSE: TVVISION | BSE: 540083 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Mastiii, Maiboli, Dabangg, Dhamaal (legacy)
+KSS Limited | DBA: K Sera Sera | NSE: KSERASERA | BSE: 532081 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: K Sera Sera Box Office, KSS Miniplex, K Sera Sera Digital Cinema
+Jain Studios Limited | DBA: Jain Studios | NSE: JAINSTUDIO | BSE: 532033 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Jain TV, Jain Studios
+Sahara One Media and Entertainment Limited | DBA: Sahara One | NSE:  | BSE: 503691 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Sahara One, Filmy, Firangi, Sahara One Motion Pictures
+Veronica Production Limited | DBA: Veronica Production | NSE:  | BSE: 531695 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Veronica Production
+Shree Ashtavinayak Cine Vision Limited | DBA: Ashtavinayak Cine Vision | NSE: SHREEASHTA | BSE: 532793 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Shree Ashtavinayak Cine Vision
+Crest Animation Studios Limited | DBA: Crest Animation | NSE: CRESTANI | BSE: 526785 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Crest Animation, RichCrest Animation (US)
+Credence Sound & Vision Limited | DBA: Credence Sound | NSE:  | BSE: 526741 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Credence Sound & Vision
+Pyramid Saimira Theatre Limited | DBA: Pyramid Saimira / PSTL | NSE: PSTL | BSE: 532791 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Pyramid Saimira Theatres
+UTV Software Communications Limited | DBA: UTV / UTV Motion Pictures | NSE: UTVSOF | BSE: 532619 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: UTV Motion Pictures, UTV Action, Bindass, Indiagames (merged)
+Reliance MediaWorks Limited | DBA: Adlabs Films (former) / BIG Cinemas | NSE:  | BSE: 532399 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: BIG Cinemas, Adlabs Film Labs, Reliance MediaWorks Studio
+Moving Picture Company (India) Limited | DBA: MPC India | NSE:  | BSE: 590011 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Moving Picture Company (India)
+Midvalley Entertainment Limited | DBA: Midvalley Cinemas | NSE:  | BSE: 533310 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Midvalley Entertainment
+Sowbhagya Media Limited | DBA: Sowbhagya Media | NSE:  | BSE: 532025 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Sowbhagya Media
+Compact Disc India Limited | DBA: CDI / Compact Disc India | NSE:  | BSE: 526141 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: CDI Animation SEZ (KINFRA Kerala)
+Koffee Break Pictures Limited | DBA: Koffee Break Pictures | NSE:  | BSE: 531602 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Koffee Break Pictures
+Fast Track Entertainment Limited | DBA: Fast Track Entertainment | NSE:  | BSE: 532084 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Fast Track Entertainment
+Warner Multimedia Limited | DBA: Warner Multimedia | NSE:  | BSE: 511690 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Warner Multimedia
+Kohinoor Broadcasting Corporation Limited | DBA: KBC News / Kohinoor Broadcasting | NSE:  | BSE: 531366 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: KBC News
+INOX Leisure Limited | DBA: INOX | NSE: INOXLEISUR | BSE: 532706 | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: INOX Cinemas, Luxe Cinemas (acquired 2022), Fame Cinemas (merged 2013)
+Fame India Limited | DBA: Fame Cinemas | NSE:  | BSE:  | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Fame Cinemas
+Cinemax India Limited | DBA: Cinemax | NSE:  | BSE:  | Tier: 4_listed_suspended_delisted_insolvent | Subs/Brands: Cinemax
+Prime Focus Limited | DBA: Prime Focus / DNEG / Prime Focus Studios | NSE: PFOCUS | BSE: 532748 | Tier: 1_pure_play_mainboard | Subs/Brands: DNEG, ReDefine, Prime Focus Studios, Prime Focus Technologies, BRAHMA AI, DNEG Middle East FZ LLC
+PVR INOX Limited | DBA: PVR INOX / PVR Cinemas / INOX | NSE: PVRINOX | BSE: 532689 | Tier: 1_pure_play_mainboard | Subs/Brands: PVR Cinemas, INOX, PVR INOX Pictures, 4700BC (Zea Maize Pvt Ltd), PVR Director's Cut, SMART Cinemas
+Saregama India Limited | DBA: Saregama / Carvaan / Yoodlee Films | NSE: SAREGAMA | BSE: 532163 | Tier: 1_pure_play_mainboard | Subs/Brands: Saregama Music, Saregama Carvaan, Yoodlee Films, Pocket Aces (FilterCopy, Dice Media, Clout), Bhansali Productions (CCPS investment)
+Tips Music Limited | DBA: Tips Music | NSE: TIPSMUSIC | BSE: 532375 | Tier: 1_pure_play_mainboard | Subs/Brands: Tips Music, Studio Radha (heritage catalogue acquired FY26)
+JOJO Limited | DBA: JOJO / JOJO App / JOJO Studios | NSE:  | BSE: 531910 | Tier: 1_pure_play_mainboard | Subs/Brands: JOJO App, JOJO Studios, JOJO TV, JOJO Movies, JOJO Nataks, JORDAR Tickets
+Panorama Studios International Limited | DBA: Panorama Studios | NSE: PANORAMA | BSE: 539469 | Tier: 1_pure_play_mainboard | Subs/Brands: Panorama Studios, Panorama Music, Panorama Studios Inflight LLP
+Balaji Telefilms Limited | DBA: Balaji Telefilms / Balaji Motion Pictures / Kutingg | NSE: BALAJITELE | BSE: 532382 | Tier: 1_pure_play_mainboard | Subs/Brands: Balaji Motion Pictures, ALT Entertainment, Kutingg, ALT Digital Media Entertainment, Marinating Films
+Sunshine Pictures Limited | DBA: Sunshine Pictures | NSE: SUNSHINE | BSE: 544881 | Tier: 1_pure_play_mainboard | Subs/Brands: Sunshine Pictures
+Vashu Bhagnani Industries Limited | DBA: Pooja Entertainment / Vashu Bhagnani Industries | NSE:  | BSE: 532011 | Tier: 1_pure_play_mainboard | Subs/Brands: Pooja Entertainment, Pooja Films, Jjust Music (promoter affiliate)
+Cineline India Limited | DBA: MovieMax Cinemas | NSE: CINELINE | BSE: 532807 | Tier: 1_pure_play_mainboard | Subs/Brands: MovieMax, MovieMax Infinity
+UFO Moviez India Limited | DBA: UFO Moviez / Caravan Talkies | NSE: UFO | BSE: 539141 | Tier: 1_pure_play_mainboard | Subs/Brands: UFO Digital Cinema, Valuable Digital Screens Pvt Ltd (VDSPL), Caravan Talkies, Nova Cinemaz, DCDC (North America partnership)
+Shemaroo Entertainment Limited | DBA: Shemaroo / ShemarooMe | NSE: SHEMAROO | BSE: 538685 | Tier: 1_pure_play_mainboard | Subs/Brands: ShemarooMe, Shemaroo FilmiGaane, Shemaroo TV, Shemaroo Umang, Shemaroo MarathiBana
+Tips Films Limited | DBA: Tips Films | NSE: TIPSFILMS | BSE: 543614 | Tier: 1_pure_play_mainboard | Subs/Brands: Tips Films
+Baba Arts Limited | DBA: Baba Arts | NSE:  | BSE: 532380 | Tier: 1_pure_play_mainboard | Subs/Brands: Baba Arts
+Bodhi Tree Multimedia Limited | DBA: Bodhi Tree Multimedia / BTML | NSE: BTML | BSE: 543767 | Tier: 1_pure_play_mainboard | Subs/Brands: Bodhi Tree Multimedia
+Mukta Arts Limited | DBA: Mukta Arts / Mukta A2 Cinemas / Whistling Woods | NSE: MUKTAARTS | BSE: 532357 | Tier: 1_pure_play_mainboard | Subs/Brands: Mukta A2 Cinemas, Whistling Woods International, SGM Studios, Mukta A2 Multiplex SPC, Connect1 Limited
+Cinevista Limited | DBA: Cinevista / Cinevistaas | NSE: CINEVISTA | BSE: 532324 | Tier: 1_pure_play_mainboard | Subs/Brands: Cinevistaas Studios (Kanjurmarg), Cinevista Eagle Plus Media Pvt Ltd, Chimera Entertainment Pvt Ltd
+CRESTO TECHNO LIMITED | DBA: Silly Monks Entertainment / Silly Monks Studios | NSE: CRESTO | BSE:  | Tier: 1_pure_play_mainboard | Subs/Brands: Silly Monks Studios, Silmo, Silly Monks Music
+PNC Media and Entertainment Limited | DBA: PNC / Pritish Nandy Communications | NSE: PNC | BSE: 532387 | Tier: 1_pure_play_mainboard | Subs/Brands: PNC Digital Limited, PNC Wellness Limited
+Radaan Mediaworks India Limited | DBA: Radaan Mediaworks | NSE: RADAAN | BSE: 590070 | Tier: 1_pure_play_mainboard | Subs/Brands: Radaan Originals, Radaan Tamil YouTube
+Creative Eye Limited | DBA: Creative Eye | NSE: CREATIVEYE | BSE: 532392 | Tier: 1_pure_play_mainboard | Subs/Brands: Creative Eye
+Gradiente Infotainment Limited | DBA: Gradiente Infotainment / Gradiente Music | NSE: GRADIENTE | BSE: 590126 | Tier: 1_pure_play_mainboard | Subs/Brands: Gradiente Music, RDG Tube
+Reliance Industries Limited | DBA: Reliance / JioStar / Jio Studios / Star Studio18 / JioHotstar | NSE: RELIANCE | BSE: 500325 | Tier: 3_listed_parent_conglomerate | Subs/Brands: Jio Studios, Sikhya Entertainment Pvt Ltd (50.1% via RSBVL, Feb 2026), JioStar India Pvt Ltd (63.16% RIL-controlled JV with Disney 36.84%), Star Studio18 (formerly Star Studios / Fox Star Studios; absorbed Viacom18 Studios Aug 2025), JioHotstar (merged JioCinema + Disney+ Hotstar OTT, launched Feb 2025), Studio18 Media Pvt Ltd (formerly Viacom18 Media Pvt Ltd; 70.49% RIL)
+Sun TV Network Limited | DBA: Sun Pictures / Sun NXT | NSE: SUNTV | BSE: 532733 | Tier: 3_listed_parent_conglomerate | Subs/Brands: Sun Pictures (in-house film production & distribution division), Sun NXT (OTT streaming platform), Sun TV, Gemini TV, Udaya TV, Surya TV, Sun Music & 37 channels across 7 languages
+Zee Entertainment Enterprises Limited | DBA: Z / Zee Studios / Zee Music Company / ZEE5 | NSE: ZEEL | BSE: 505537 | Tier: 3_listed_parent_conglomerate | Subs/Brands: Zee Studios (in-house film production & distribution division), Zee Music Company (film music record label), ZEE5 (OTT streaming platform), Zee Cinema, &pictures, Zee Talkies, Zee Cinemalu, Zee Thirai (movie TV channels)
+Network18 Media & Investments Limited | DBA: Network18 / BookMyShow (largest shareholder) | NSE: NETWORK18 | BSE: 532798 | Tier: 3_listed_parent_conglomerate | Subs/Brands: Bigtree Entertainment Pvt Ltd / BookMyShow (~36.93% associate stake post-KKR Dec 2026 round), Studio18 Media Pvt Ltd (13.54% fully diluted stake; formerly Viacom18; holds 46.82% of JioStar India Pvt Ltd), News18, CNBC-TV18, CNN-News18, Moneycontrol, Firstpost, Forbes India
+Eternal Limited | DBA: District by Zomato / TicketNew / Paytm Insider | NSE: ETERNAL | BSE: 543320 | Tier: 3_listed_parent_conglomerate | Subs/Brands: District (going-out & movie ticketing app, launched Nov 2024), Orbgen Technologies Pvt Ltd (TicketNew — movie ticketing), Wasteland Entertainment Pvt Ltd (Paytm Insider — events & District operator), Zomato (food delivery), Blinkit (quick commerce), Hyperpure (B2B supply)
+GFL Limited | DBA: GFL / INOXGFL Group (PVR INOX promoter holding co.) | NSE: GFLLIMITED | BSE: 500173 | Tier: 3_listed_parent_conglomerate | Subs/Brands: PVR INOX Limited (15.82%–16.28% promoter/associate stake), INOX Infrastructure Limited (100% subsidiary; merger into GFL pending NCLT post-Jun 2026 admission)
+Connplex Cinemas Limited | DBA: Connplex Cinemas / Connplex Smart Theatre | NSE: CONNPLEX | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Connplex Cinemas, Connplex Smart Theatre, Gameplex
+Optimystix Entertainment India Limited | DBA: Optimystix Entertainment | NSE: OPTIMYSTIX | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Optimystix Entertainment
+Basilic Fly Studio Limited | DBA: Basilic Fly Studio (BFS) | NSE: BASILIC | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: One of Us (UK/Paris), Basilic Fly Studio Canada, Basilic Fly Studio Pune & Hyderabad
+Phantom Digital Effects Limited | DBA: PhantomFX / Phantom Media Group | NSE: PHANTOMFX | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: PhantomFX, Tippett Studio, Milk VFX, Lola VFX
+SOBO Films Holding Limited | DBA: SOBO Films | NSE:  | BSE: 545064 | Tier: 2_pure_play_sme | Subs/Brands: SOBO Films
+Vels Film International Limited | DBA: Vels Film International | NSE: VELS | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Vels Film International
+Pulz Electronics Limited | DBA: Pulz Electronics | NSE: PULZ | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Pulz, R&S Electronics Systems India Pvt Ltd (formerly Peerless Speakers)
+Moving Media Entertainment Limited | DBA: Moving Media | NSE: MMEL | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Moving Media
+Digikore Studios Limited | DBA: Digikore Studios | NSE: DIGIKORE | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Digikore Studios, Digikore AI IP / Kingdom Games
+Studio LSD Limited | DBA: Studio LSD | NSE: STUDIOLSD | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Studio LSD
+Baweja Studios Limited | DBA: Baweja Studios | NSE: BAWEJA | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Baweja Studios
+Identical Brains Studios Limited | DBA: Identical Brains Studios (IBSL) | NSE: IDENTICAL | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Identical Brains Studios
+Inspire Films Limited | DBA: Inspire Films | NSE: INSPIRE | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Inspire Films, Freshh Mint (YouTube label)
+V R Films & Studios Limited | DBA: V R Films & Studios / VROTT | NSE:  | BSE: 542654 | Tier: 1_pure_play_mainboard | Subs/Brands: V R Films & Studios, VROTT (OTT), Krismicbon AI Tech Pvt Ltd
+SDC Techmedia Limited | DBA: SDC Techmedia (formerly Onesource Techmedia) | NSE:  | BSE: 535647 | Tier: 2_pure_play_sme | Subs/Brands: SDC Techmedia, Sony 4K Cinema Roll-out, Sharp NEC Cinema Projectors
+Picturepost Studios Limited | DBA: Picturepost Studios | NSE: PPSL | BSE:  | Tier: 2_pure_play_sme | Subs/Brands: Picturepost Studios

@@ -1,0 +1,655 @@
+{
+  "worker": "listed-sme-recent-ipos",
+  "generated_at": "2026-12-24",
+  "companies": [
+    {
+      "company_name": "Connplex Cinemas Limited",
+      "brand_or_dba": "Connplex Cinemas / Connplex Smart Theatre",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "CONNPLEX",
+      "bse_code": "",
+      "isin": "INE0EAS01014",
+      "market_cap_inr_cr": 400.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [],
+      "film_industries": ["Pan-Indian", "Hindi", "Gujarati", "Regional"],
+      "hq_city": "Ahmedabad, Gujarat",
+      "parent_or_group": "Independent (Connplex Cinemas)",
+      "key_subsidiaries_or_brands": ["Connplex Cinemas", "Connplex Smart Theatre", "Gameplex"],
+      "business_summary": "Asset-light boutique and luxury smart-theatre cinema exhibition chain operating franchise-led and owned multiplexes across Tier-2/3 and metro India. Listed on NSE Emerge on 14-Aug-2025; expanded into family entertainment centres (Gameplex) in Dec 2026.",
+      "notable_credits_or_scale": "152 screens across 54 properties in 12 states as of Nov 5, 2026; ₹99 Cr latest half-year sales and ₹17.02 Cr net profit; declared ₹0.50 interim dividend; ROCE 44% (Screener Dec 2026).",
+      "website": "https://www.theconnplex.com",
+      "source_urls": [
+        "https://www.screener.in/company/CONNPLEX/",
+        "https://www.aninews.in/news/business/connplex-cinemas-introduces-gameplex-expanding-its-vision-beyond-cinema20261222170525/"
+      ],
+      "notes": "NSE Emerge listing date 14-Aug-2025 (series SM); ISIN verified from raw/nse_emerge.csv. Screener peer tables Dec 2026 show MCap ~₹400 Cr (CMP ₹209); ₹90.27 Cr SME IPO in Aug 2025."
+    },
+    {
+      "company_name": "Optimystix Entertainment India Limited",
+      "brand_or_dba": "Optimystix Entertainment",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "OPTIMYSTIX",
+      "bse_code": "",
+      "isin": "INE1JZB01022",
+      "market_cap_inr_cr": 369.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": ["Animation & VFX", "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"],
+      "film_industries": ["Hindi", "Pan-Indian", "Regional"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Optimystix Group)",
+      "key_subsidiaries_or_brands": ["Optimystix Entertainment"],
+      "business_summary": "Incorporated in 2000; multi-platform entertainment content producer spanning broadcast television, OTT/web series, and feature films, pivoting IPO proceeds toward 100%-owned animation and YouTube IP. FY26 revenue mix: TV 44.6%, OTT 32.4%, Films 23.1%.",
+      "notable_credits_or_scale": "150+ shows and 7,500+ hours of original programming since inception (133 hours produced in FY26); FY26 sales ₹134 Cr, PAT ₹24 Cr; debt-free balance sheet; ₹87.50 Cr IPO proceeds monitored by CARE with no deviation (Nov 2026).",
+      "website": "https://optimystix.tv",
+      "source_urls": [
+        "https://www.screener.in/company/OPTIMYSTIX/consolidated/",
+        "https://www.goodreturns.in/ipo/optimystix-entertainment-india-ipo/"
+      ],
+      "notes": "NSE Emerge listing date 14-Aug-2026 (series SM); ISIN verified from raw/nse_emerge.csv. Standalone figures on Screener Dec 23, 2026: MCap ₹369 Cr, CMP ₹158 (IPO issue price ₹175)."
+    },
+    {
+      "company_name": "Basilic Fly Studio Limited",
+      "brand_or_dba": "Basilic Fly Studio (BFS)",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "BASILIC",
+      "bse_code": "",
+      "isin": "INE0OCC01013",
+      "market_cap_inr_cr": 318.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": ["Post-Production, Labs & Studio Facilities"],
+      "film_industries": ["Hollywood / International", "Pan-Indian", "Hindi", "Tamil"],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (Basilic Fly Studio)",
+      "key_subsidiaries_or_brands": ["One of Us (UK/Paris)", "Basilic Fly Studio Canada", "Basilic Fly Studio Pune & Hyderabad"],
+      "business_summary": "Global visual effects (VFX) studio providing final compositing, CGI, roto, paint, and creature/environment VFX for feature films, episodic/OTT series, and commercials. Acquired UK/Paris VFX house One of Us; operates delivery hubs in Chennai, Pune, Hyderabad, London, Paris, and Vancouver.",
+      "notable_credits_or_scale": "11,700-11,800 cumulative projects delivered; FY26 revenue ₹408 Cr (TTM ₹429 Cr, ~99.8% exports); ₹186 Cr confirmed order book and ₹530 Cr bidding pipeline (Sep 2026); 777 staff; ~₹11 Cr Warner Bros VFX mandate (Dec 2026); Bangalore hub opening Jan 2027.",
+      "website": "https://www.basilicflystudio.com",
+      "source_urls": [
+        "https://www.screener.in/company/DIGIKORE/consolidated/",
+        "https://www.screener.in/company/IDENTICAL/",
+        "https://www.ipoplatform.com/ipo/basilic-fly-studio-ipo/2331"
+      ],
+      "notes": "NSE Emerge listing date 11-Sep-2023 (series SM); ISIN verified from raw/nse_emerge.csv. ₹66.35 Cr IPO at ₹97/share. Dec 2026 Screener MCap ₹318 Cr (CMP ₹126)."
+    },
+    {
+      "company_name": "Phantom Digital Effects Limited",
+      "brand_or_dba": "PhantomFX / Phantom Media Group",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "PHANTOMFX",
+      "bse_code": "",
+      "isin": "INE0MLZ01019",
+      "market_cap_inr_cr": 164.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": ["Post-Production, Labs & Studio Facilities"],
+      "film_industries": ["Hollywood / International", "Pan-Indian", "Tamil", "Hindi"],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Phantom Media Group",
+      "key_subsidiaries_or_brands": ["PhantomFX", "Tippett Studio", "Milk VFX", "Lola VFX"],
+      "business_summary": "TPN-certified full-service creative VFX studio delivering 3D elements, photoreal creatures/environments, compositing, matchmove, roto/paint, and game cinematics for films, web series, and commercials globally. Scaled via overseas acquisitions including Tippett Studio, Milk VFX, and Lola VFX storefronts.",
+      "notable_credits_or_scale": "500+ cumulative projects delivered; ₹201 Cr confirmed order book and ₹817 Cr bidding pipeline (Oct 2025); latest half-year sales ₹103 Cr (+54% YoY) and net profit ₹9.74 Cr (Screener Dec 2026).",
+      "website": "https://www.phantom-fx.com",
+      "source_urls": [
+        "https://www.screener.in/company/DIGIKORE/consolidated/",
+        "https://www.sebi.gov.in/sebi_data/attachdocs/nov-2022/1669197644984.pdf",
+        "https://www.chittorgarh.com/ipo/phantom-digital-effects-ipo/1322/"
+      ],
+      "notes": "NSE Emerge listing date 21-Oct-2022 (series ST); ISIN verified from raw/nse_emerge.csv. ₹29.10 Cr IPO at ₹95/share. Dec 2026 Screener MCap ₹164 Cr (CMP ₹103)."
+    },
+    {
+      "company_name": "SOBO Films Holding Limited",
+      "brand_or_dba": "SOBO Films",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["BSE SME"],
+      "nse_symbol": "",
+      "bse_code": "545064",
+      "isin": "INE1NXX01015",
+      "market_cap_inr_cr": 85.9,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": ["Movie Ecosystem (OTT, Ticketing, Talent & Financing)"],
+      "film_industries": ["Hindi", "Marathi", "Pan-Indian"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (SOBO Films Holding)",
+      "key_subsidiaries_or_brands": ["SOBO Films"],
+      "business_summary": "Incorporated in 2012 (converted to public Jan 2025); Mumbai-based multimedia content production house providing end-to-end development, scripting, casting, shooting, and post-production for broadcasters, TV channels, OTT platforms, and digital media under commissioned and retained-IP models.",
+      "notable_credits_or_scale": "Produces Hindi and Marathi shows for Zee, Star Plus, SonyLIV, and Hotstar; FY26 revenue ₹21.65 Cr (down from ₹60.33 Cr in FY25), PAT ₹2.00 Cr; 5 titles in development slate (Dec 2026); 15 permanent employees with outsourced production model.",
+      "website": "https://sobofilms.com",
+      "source_urls": [
+        "https://www.screener.in/company/545064/",
+        "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-44/20261215-44.pdf",
+        "https://www.kotakneo.com/ipo/sobo-films-holding-ltd-ipo/"
+      ],
+      "notes": "Fresh BSE SME IPO listed 16-Dec-2026 (MT group, ₹27.80 Cr fresh issue at ₹81/share; lot 1,600 shares). Screener Dec 17, 2026 MCap ₹85.9 Cr (CMP ₹75.05); BSE security ID SOBO."
+    },
+    {
+      "company_name": "Vels Film International Limited",
+      "brand_or_dba": "Vels Film International",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "VELS",
+      "bse_code": "",
+      "isin": "INE0I3H01019",
+      "market_cap_inr_cr": 83.4,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": ["Tamil", "South Indian", "Pan-Indian"],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Vels Group (Dr. Ishari K. Ganesh)",
+      "key_subsidiaries_or_brands": ["Vels Film International"],
+      "business_summary": "Incorporated in 2019; pure-play Tamil feature film producer and film-rights monetiser after exiting the physical studio business. Member of the South Indian Film Chamber of Commerce.",
+      "notable_credits_or_scale": "Released Tamil tentpole 'Mookuthi Amman 2' worldwide on Nov 6, 2026; H1 FY27 consolidated sales jumped to ₹140 Cr (vs ₹1.4 Cr in FY26 full year) with ₹323.7 Cr content WIP, 5 films in pipeline, and ₹186 Cr borrowings (Sep 2026).",
+      "website": "https://www.velsfilminternational.com",
+      "source_urls": [
+        "https://www.screener.in/company/VELS/consolidated/",
+        "https://www.tofler.in/vels-film-international-limited/company/L74999TN2019PLC132235",
+        "https://www.investorgain.com/gmp/vels-film-international-ipo-gmp/507/"
+      ],
+      "notes": "NSE Emerge listing date 22-Mar-2023 (series SM); ISIN verified from raw/nse_emerge.csv. ₹33.74 Cr IPO at ₹99/share. Dec 15, 2026 Screener MCap ₹83.4 Cr (CMP ₹64.6). Exchange sought Reg 33 clarification Dec 10, 2026 (replied Dec 15)."
+    },
+    {
+      "company_name": "Pulz Electronics Limited",
+      "brand_or_dba": "Pulz Electronics",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "PULZ",
+      "bse_code": "",
+      "isin": "INE335X01014",
+      "market_cap_inr_cr": 73.1,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Digital Cinema & Film Technology",
+      "secondary_verticals": [],
+      "film_industries": ["Pan-Indian", "Hindi", "Regional"],
+      "hq_city": "Mumbai, Maharashtra (Regd. Office: Kolkata)",
+      "parent_or_group": "Independent (Pulz Electronics)",
+      "key_subsidiaries_or_brands": ["Pulz", "R&S Electronics Systems India Pvt Ltd (formerly Peerless Speakers)"],
+      "business_summary": "Incorporated in 2005; designs and manufactures cinema surround sound systems, speakers, amplifiers, and DSP platforms for commercial multiplexes and theatres, alongside pro-audio and home-theatre systems, with manufacturing at Palghar near Mumbai.",
+      "notable_credits_or_scale": "FY26 consolidated sales ₹45.38 Cr (PAT ₹4.64 Cr); H1 FY27 sales ₹20.91 Cr (+46.3% YoY), PAT ₹4.81 Cr (+170% YoY); virtually debt-free (₹0.23 Cr borrowings Sep 2026).",
+      "website": "https://www.pulz.co.in",
+      "source_urls": [
+        "https://www.screener.in/company/PULZ/consolidated/",
+        "https://archives.nseindia.com/annual_reports/SME_AR_31885_PULZ_2025_2026_A_2093806_08092026172459.pdf",
+        "https://www.samco.in/ipo/pulz-electronics-limited-ipo"
+      ],
+      "notes": "NSE Emerge listing date 24-Nov-2017 (series ST); ISIN verified from raw/nse_emerge.csv. Note: company also uses pulz.biz for investor relations. Mixed cinema + pro-audio + home-audio revenue; included under Digital Cinema & Film Technology for its core cinema audio manufacturing."
+    },
+    {
+      "company_name": "Moving Media Entertainment Limited",
+      "brand_or_dba": "Moving Media",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "MMEL",
+      "bse_code": "",
+      "isin": "INE0XM301010",
+      "market_cap_inr_cr": 48.4,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Post-Production, Labs & Studio Facilities",
+      "secondary_verticals": ["Digital Cinema & Film Technology"],
+      "film_industries": ["Pan-Indian", "Hindi", "Regional"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Moving Media Entertainment)",
+      "key_subsidiaries_or_brands": ["Moving Media"],
+      "business_summary": "Incorporated in May 2022; provides end-to-end cinema camera, lens, filter, grip, gimbal, monitor, lighting, and sound equipment on customised package rental basis to feature film, OTT, TV, and commercial production houses in India.",
+      "notable_credits_or_scale": "FY26 revenue ₹51 Cr (+38% YoY), OPM 72%, PAT ₹13 Cr; H1 FY27 sales ₹23 Cr (+18% YoY), PAT ₹4.93 Cr; ₹104 Cr fixed asset base (cameras/equipment Sep 2026).",
+      "website": "https://movingmedia.in",
+      "source_urls": [
+        "https://www.screener.in/company/MMEL/",
+        "https://www.chittorgarh.com/ipo/moving-media-entertainment-ipo/2164/"
+      ],
+      "notes": "NSE Emerge listing date 03-Jul-2025 (series ST); ISIN verified from raw/nse_emerge.csv. ₹43.40 Cr fresh IPO at ₹70/share. Dec 23, 2026 Screener MCap ₹48.4 Cr (CMP ₹25.75)."
+    },
+    {
+      "company_name": "Digikore Studios Limited",
+      "brand_or_dba": "Digikore Studios",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "DIGIKORE",
+      "bse_code": "",
+      "isin": "INE0QJ901011",
+      "market_cap_inr_cr": 46.9,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": ["Film Production"],
+      "film_industries": ["Hollywood / International", "Pan-Indian", "Hindi"],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Independent (Digikore Studios)",
+      "key_subsidiaries_or_brands": ["Digikore Studios", "Digikore AI IP / Kingdom Games"],
+      "business_summary": "Incorporated in 2000; TPN Gold-certified VFX studio delivering visual effects for Hollywood films, web series, TV series, documentaries, and commercials, plus expanding into branded content (~₹9 Cr) and AI-generated animated film IP.",
+      "notable_credits_or_scale": "250+ Hollywood/global projects delivered; FY26 consolidated sales ₹66.02 Cr (+83% YoY), PAT ₹12.64 Cr (turnaround from FY25 loss); ₹45 Cr order book (Mar 2026); 340 employees; announced AI-animated film 'Kingdom Games' targeting July 2027 release across 30+ countries.",
+      "website": "https://digikore.com",
+      "source_urls": [
+        "https://www.screener.in/company/DIGIKORE/consolidated/",
+        "https://nsearchives.nseindia.com/corporate/DIGIKORE_03112025100254_DIGIKORE_INVESTOR_PRESENTATION_03112025_Signed.pdf",
+        "https://www.tradingview.com/symbols/NSE-DIGIKORE/"
+      ],
+      "notes": "NSE Emerge listing date 04-Oct-2023 (series ST); ISIN verified from raw/nse_emerge.csv. ₹30.48 Cr IPO at ₹171/share. High debtors (370 days) and 50.1% promoter pledge noted on Screener Dec 2026 (MCap ₹46.9 Cr, CMP ₹37.0)."
+    },
+    {
+      "company_name": "Studio LSD Limited",
+      "brand_or_dba": "Studio LSD",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "STUDIOLSD",
+      "bse_code": "",
+      "isin": "INE17VO01028",
+      "market_cap_inr_cr": 42.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": ["Film Music & Audio Rights"],
+      "film_industries": ["Hindi", "Pan-Indian"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Studio LSD)",
+      "key_subsidiaries_or_brands": ["Studio LSD"],
+      "business_summary": "Debt-free Mumbai multimedia content production house specialising in commissioned Hindi GEC television fiction and OTT series for broadcasters such as Zee, Colors, and Sony, while building owned music IP.",
+      "notable_credits_or_scale": "18 cumulative shows delivered across 8 partners; FY26 revenue ₹72.11 Cr (down from ₹104.48 Cr FY25); latest half-year sales ₹50 Cr (+27% YoY) and net profit ₹1.11 Cr; ₹17.15 Cr content WIP (Mar 2026).",
+      "website": "",
+      "source_urls": [
+        "https://www.screener.in/company/OPTIMYSTIX/consolidated/",
+        "https://www.screener.in/company/545064/",
+        "https://www.ipoplatform.com/ipo/review/picture-post-studios-ipo/2888"
+      ],
+      "notes": "NSE Emerge listing date 25-Aug-2025 (series SM, face value ₹2); ISIN verified from raw/nse_emerge.csv. Screener peer tables Dec 23, 2026 show MCap ₹42 Cr (CMP ₹8.00). Official website URL omitted because not directly verified in returned snippets."
+    },
+    {
+      "company_name": "Baweja Studios Limited",
+      "brand_or_dba": "Baweja Studios",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "BAWEJA",
+      "bse_code": "",
+      "isin": "INE0JFJ01011",
+      "market_cap_inr_cr": 40.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": ["Animation & VFX"],
+      "film_industries": ["Hindi", "Punjabi", "Pan-Indian"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Baweja Family (Harry Baweja)",
+      "key_subsidiaries_or_brands": ["Baweja Studios"],
+      "business_summary": "Partnership-led multi-format content production studio producing theatrical feature films, direct-to-digital (D2D) films, OTT series, animated films, and regional cinema (incl. Punjabi) with multi-window IP monetisation.",
+      "notable_credits_or_scale": "9 projects released in FY25; 7 projects in pipeline; FY26 sales ₹69 Cr (17% EBITDA margin, PAT ₹6 Cr); ₹87.86 Cr content under production inventory (Mar 2026); latest half-year sales ₹67 Cr (+89% YoY), PAT ₹2.99 Cr.",
+      "website": "",
+      "source_urls": [
+        "https://www.screener.in/company/VELS/consolidated/",
+        "https://www.screener.in/company/545064/",
+        "https://in.tradingview.com/symbols/NSE-BAWEJA/"
+      ],
+      "notes": "NSE Emerge listing date 06-Feb-2024 (series SM); ISIN verified from raw/nse_emerge.csv. Screener peer tables Dec 23, 2026 show MCap ₹39-40 Cr (CMP ₹21.50). Official website URL omitted because not directly verified in returned snippets."
+    },
+    {
+      "company_name": "Identical Brains Studios Limited",
+      "brand_or_dba": "Identical Brains Studios (IBSL)",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "IDENTICAL",
+      "bse_code": "",
+      "isin": "INE0TD101011",
+      "market_cap_inr_cr": 18.9,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": ["Post-Production, Labs & Studio Facilities"],
+      "film_industries": ["Hindi", "Pan-Indian"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Identical Brains Studios)",
+      "key_subsidiaries_or_brands": ["Identical Brains Studios"],
+      "business_summary": "Incorporated in 2019; domestic-focused boutique visual effects (VFX) studio delivering CGI/VFX services for Bollywood films, web series, TV series, documentaries, and commercials.",
+      "notable_credits_or_scale": "44+ cumulative projects delivered (Mar 2024); FY26 revenue ₹19.12 Cr (PAT ₹1.58 Cr); H1 FY27 sales ₹8.26 Cr (-13.1% YoY), PAT ₹0.49 Cr; 18 permanent staff with subcontracting model; virtually debt-free.",
+      "website": "https://identicalbrains.com",
+      "source_urls": [
+        "https://www.screener.in/company/IDENTICAL/",
+        "https://www.investorgain.com/report/current-ipo/394/sme/?year=2024"
+      ],
+      "notes": "NSE Emerge listing date 26-Dec-2024 (series SM); ISIN verified from raw/nse_emerge.csv. ₹19.95 Cr IPO. Dec 23, 2026 Screener MCap ₹18.9 Cr (CMP ₹13.5). High debtors (423 days)."
+    },
+    {
+      "company_name": "Inspire Films Limited",
+      "brand_or_dba": "Inspire Films",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "INSPIRE",
+      "bse_code": "",
+      "isin": "INE0NDX01019",
+      "market_cap_inr_cr": 16.5,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": ["Film Distribution & Syndication"],
+      "film_industries": ["Hindi", "Pan-Indian"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Inspire Films / Beyond Dreams lineage)",
+      "key_subsidiaries_or_brands": ["Inspire Films", "Freshh Mint (YouTube label)"],
+      "business_summary": "Incorporated in 2012; creates, produces, and distributes commissioned original fiction and digital content across Hindi GEC television channels and OTT platforms, while building an owned-IP library for licensing.",
+      "notable_credits_or_scale": "40+ projects, 6,500+ episodes, 3,000+ hours of content, and 33+ networks/OTT partners; 24 original IPs developed; FY26 sales ₹10.15 Cr, PAT ₹0.37 Cr; ₹32.71 Cr content inventory/WIP (Mar 2026).",
+      "website": "https://inspirefilms.in",
+      "source_urls": [
+        "https://www.screener.in/company/INSPIRE/"
+      ],
+      "notes": "NSE Emerge listing date 05-Oct-2023 (series ST); ISIN verified from raw/nse_emerge.csv. Dec 21, 2026 Screener MCap ₹16.5 Cr (CMP ₹12.1)."
+    },
+    {
+      "company_name": "V R Films & Studios Limited",
+      "brand_or_dba": "V R Films & Studios / VROTT",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": ["BSE"],
+      "nse_symbol": "",
+      "bse_code": "542654",
+      "isin": "INE06LG01010",
+      "market_cap_inr_cr": 12.6,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Post-Production, Labs & Studio Facilities",
+      "secondary_verticals": ["Film Distribution & Syndication", "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"],
+      "film_industries": ["Pan-Indian", "Hollywood / International", "Hindi", "Regional"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (V R Films & Studios)",
+      "key_subsidiaries_or_brands": ["V R Films & Studios", "VROTT (OTT)", "Krismicbon AI Tech Pvt Ltd"],
+      "business_summary": "Incorporated in 2007; specialises in film/series dubbing, regional language localisation, and post-production (82% of FY25 revenue), alongside acquiring/distributing licensed international films and operating the VROTT OTT platform and 4 YouTube channels.",
+      "notable_credits_or_scale": "10 marquee clients, 4 YouTube channels, FY26 consolidated revenue ₹11.85 Cr and PAT ₹0.96 Cr; Q2 FY27 sales ₹0.72 Cr (loss ₹1.28 Cr).",
+      "website": "https://vrfilms.in",
+      "source_urls": [
+        "https://www.screener.in/company/542654/consolidated/",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/cfcefb03-9487-4eea-a409-2c5807f79b8d.pdf",
+        "https://www.bseindia.com/bseplus/annualreport/542654/5426540319.pdf"
+      ],
+      "notes": "Listed on BSE SME on 30-Apr-2019 (₹61/share), subsequently migrated to BSE Main Board (Group B/T+1) per FY23-24 Annual Report. Verified NOT duplicated in listed_mainboard_core.json; classified 1_pure_play_mainboard here for accuracy."
+    },
+    {
+      "company_name": "SDC Techmedia Limited",
+      "brand_or_dba": "SDC Techmedia (formerly Onesource Techmedia)",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["BSE SME"],
+      "nse_symbol": "",
+      "bse_code": "535647",
+      "isin": "INE807O01011",
+      "market_cap_inr_cr": 11.7,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Digital Cinema & Film Technology",
+      "secondary_verticals": [],
+      "film_industries": ["Pan-Indian", "South Indian"],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (SDC Techmedia)",
+      "key_subsidiaries_or_brands": ["SDC Techmedia", "Sony 4K Cinema Roll-out", "Sharp NEC Cinema Projectors"],
+      "business_summary": "Incorporated in 2008 (formerly Onesource Techmedia Ltd, renamed Oct 2019); digital cinema projection technology provider collaborating exclusively with Sony Corporation (Hong Kong) for Sony 4K digital cinema projector roll-out across India, Sri Lanka, and Nepal, plus Sharp NEC 4K and 2K laser cinema projectors.",
+      "notable_credits_or_scale": "FY26 revenue ₹9.44 Cr (net loss ₹2.12 Cr); H1 FY27 sales ₹5.21 Cr (+2.8% YoY, net loss ₹0.29 Cr); negative book value (-₹0.34/share).",
+      "website": "https://www.sdctech.in",
+      "source_urls": [
+        "https://www.screener.in/company/535647/",
+        "https://www.chittorgarh.com/ipo/onesource_techmedia_ipo/378/",
+        "https://idbidirect.in/Markets/CompanyInformation/Director-Report/SDC_Techmedia"
+      ],
+      "notes": "BSE SME listing date 05-Jun-2013 (₹2.80 Cr IPO at ₹14/share); paid BSE SME listing fees for FY26 and FY27. Screener flags 100% promoter pledge, auditor receivables qualification, SDD non-compliant tag, and last close 12-May-2026 (CMP ₹18.05)."
+    },
+    {
+      "company_name": "Picturepost Studios Limited",
+      "brand_or_dba": "Picturepost Studios",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["NSE Emerge"],
+      "nse_symbol": "PPSL",
+      "bse_code": "",
+      "isin": "INE0YAL01017",
+      "market_cap_inr_cr": 7.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Post-Production, Labs & Studio Facilities",
+      "secondary_verticals": ["Animation & VFX"],
+      "film_industries": ["Hindi", "Pan-Indian"],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Picturepost Studios)",
+      "key_subsidiaries_or_brands": ["Picturepost Studios"],
+      "business_summary": "Incorporated in 2019 (as Prodace Solutions LLP); TPN-certified post-production, DI/colour grading, CGI, VFX, editing, and mastering studio serving commercials (84.7% of FY26 revenue) as well as films and OTT web series (~15.3%).",
+      "notable_credits_or_scale": "1,000+ cumulative projects delivered (Mar 2025); 40 staff; FY26 revenue ₹20 Cr (down 45% YoY) with TTM loss; latest half-year sales ₹3 Cr (-73% YoY), net loss ₹3.61 Cr.",
+      "website": "",
+      "source_urls": [
+        "https://www.screener.in/company/IDENTICAL/",
+        "https://www.screener.in/company/DIGIKORE/consolidated/",
+        "https://www.ipoplatform.com/ipo/review/picture-post-studios-ipo/2888"
+      ],
+      "notes": "NSE Emerge listing date 09-Aug-2024 (series SM, face value ₹1); ISIN verified from raw/nse_emerge.csv. ₹18.72 Cr IPO at ₹24/share. Screener peer tables Dec 23, 2026 show MCap ₹7 Cr (CMP ₹2.45). Note commercial-ad skew (84.7%). Official website URL omitted because not directly verified in returned snippets."
+    },
+    {
+      "company_name": "P. B. Films Limited",
+      "brand_or_dba": "P. B. Films",
+      "listing_tier": "2_pure_play_sme",
+      "exchanges": ["BSE SME"],
+      "nse_symbol": "",
+      "bse_code": "539352",
+      "isin": "INE212Q01019",
+      "market_cap_inr_cr": 1.91,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": ["Bengali", "Hindi"],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Independent (P. B. Films)",
+      "key_subsidiaries_or_brands": ["P. B. Films"],
+      "business_summary": "Incorporated in 2007; Kolkata-based BSE SME film production house focused on commercial and art films. Currently operating at near-dormant revival scale while actively trading on BSE SME.",
+      "notable_credits_or_scale": "Produced debut film 'Mr. Fantoosh'; FY26 revenue ₹0.15 Cr, PAT ₹0.10 Cr (driven by cost cuts/other income), 3 employees, negative reserves -₹4.48 Cr; acquired 6.3 lakh Wardwizard Healthcare warrants for ₹63 lakh in Nov 2026.",
+      "website": "https://pbfilms.co.in",
+      "source_urls": [
+        "https://www.screener.in/company/539352/",
+        "https://www.chittorgarh.com/ipo/pb_films_limited/496/"
+      ],
+      "notes": "BSE SME listing date 22-Sep-2015 (₹5 Cr fixed-price IPO). Actively traded on 21-Dec-2026 (CMP ₹1.32, MCap ₹1.91 Cr, security ID PBFL). Near-dormant operating revenue."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "company_name": "Thinking Hats Entertainment Solutions Limited",
+      "ticker_or_code": "NSE Emerge: THESL (INE0SHE01019)",
+      "reason": "97.7% of FY26 revenue comes from event management (51.85%) and retail visual merchandising (45.89%); Film/Music/Content was only ~2.3% of FY26 revenue (though it carries a ₹20.81 Cr content pipeline). Flagged as borderline for coordinator awareness."
+    },
+    {
+      "company_name": "Maxposure Limited",
+      "ticker_or_code": "NSE Emerge: MAXPOSURE (INE0ECC01022)",
+      "reason": "Aviation/inflight entertainment media, print magazines (Discover India), AeroHub moving-map software, content marketing, and advertising agency — not a movie production, exhibition, or VFX studio."
+    },
+    {
+      "company_name": "B.A.G. Convergence Limited",
+      "ticker_or_code": "NSE Emerge: BAGDIGITAL (INE17CQ01015)",
+      "reason": "Digital news and Bollywood entertainment publisher (News24, News24 Sports, E24 portals and YouTube channels) — digital news media, not movie production/exhibition/VFX."
+    },
+    {
+      "company_name": "City Pulse Multiventures Limited (formerly City Pulse Multiplex Ltd)",
+      "ticker_or_code": "BSE SME: 542727 (INE056001014)",
+      "reason": "Historically a Gujarat multiplex operator (and still owns WOWPLEX OTT and announced a 100-miniplex-screen franchise target), but diversified heavily into non-cinema subsidiaries (tech, renewables, education, fuel retail, e-payments); H1 FY27 consolidated revenue exploded to ₹1,613.75 Cr vs ₹5.02 Cr FY26. Flagged for coordinator review (possible Tier 3 diversified)."
+    },
+    {
+      "company_name": "Net Pix Shorts Digital Media Limited (renamed Namastika Limited)",
+      "ticker_or_code": "BSE SME: 543247 (INE0D5F01013)",
+      "reason": "Reverse-takeover/shell pivot OUT of digital short films: Sep 2026 AGM altered entire Main Object Clause to clothing/garments manufacturing & trading, shifted registered office from Maharashtra to Rajasthan, and renamed to Namastika Limited effective Nov 19, 2026 (last traded Jun 8, 2026)."
+    },
+    {
+      "company_name": "Encash Entertainment Limited",
+      "ticker_or_code": "BSE SME: 538684 (INE552Q01018)",
+      "reason": "Suspended on BSE due to non-payment of Annual Listing Fees (ALF) dues (last traded 23-Mar-2026); dual entertainment & garments mandate with near-zero FY26 revenue (₹0.05 Cr). Belongs in Tier 4 (listed-bse-legacy) if tracked."
+    },
+    {
+      "company_name": "Channel Nine Entertainment Limited",
+      "ticker_or_code": "BSE: 535142",
+      "reason": "Compulsorily delisted by BSE effective 15-Dec-2025 (zero sales since FY19; last traded 07-Oct-2024). Belongs in Tier 4 (listed-bse-legacy)."
+    },
+    {
+      "company_name": "Spicy Entertainment & Media Limited",
+      "ticker_or_code": "BSE: Spicy Entertain. (id/1273499)",
+      "reason": "Compulsorily delisted by BSE on 24-Sep-2024; under CIRP insolvency (SAT appeal dismissed 05-May-2025; NCLT Kolkata order 20-Nov-2026; last traded 27-Feb-2023). Belongs in Tier 4 (listed-bse-legacy)."
+    },
+    {
+      "company_name": "Diksat Transworld Limited",
+      "ticker_or_code": "BSE SME: 540151",
+      "reason": "Pure regional satellite TV broadcaster (4 Tamil/Hindi channels: WIN TV, Aseervatham TV, WIN TV UP, Cuisine TV — news, devotional, cuisine), not movie production/exhibition/VFX."
+    },
+    {
+      "company_name": "Sungold Media & Entertainment Limited",
+      "ticker_or_code": "BSE SME: 541799 (INE266S01011)",
+      "reason": "Former farmhouse/resort company (Shree Krishna Holiday Home & Farms, renamed 2017); now micro-scale digital marketing, web/graphic design, photography, events, and MLM/network marketing (₹0.88 Cr FY26 sales, 47 shareholders, P/E 1,153x)."
+    },
+    {
+      "company_name": "Gretex Industries Limited",
+      "ticker_or_code": "NSE Emerge: GRETEX (INE985P01012)",
+      "reason": "Wholesale/retail distributor of Yamaha musical instruments and pro-audio/AV equipment (23 brands, 3 retail stores) — not film music or movie production."
+    },
+    {
+      "company_name": "Pro FX Tech Limited",
+      "ticker_or_code": "NSE Emerge: PROFX (listed 03-Jul-2025)",
+      "reason": "Consumer-electronics distributor & integrator for home theatres, turntables, home automation, and corporate AV (Denon, 7 showrooms, 850 dealers) — not commercial cinema tech or movie production."
+    },
+    {
+      "company_name": "3B Films Limited",
+      "ticker_or_code": "BSE SME: 544412 (listed 06-Jun-2025)",
+      "reason": "Packaging false positive: manufactures Cast Polypropylene (CPP) and Cast Polyethylene (CPE) plastic packaging films (added agro/food products to objects in Jun 2026)."
+    },
+    {
+      "company_name": "Barflex Polyfilms Limited",
+      "ticker_or_code": "NSE Emerge: BARFLEX (listed 20-Jan-2025)",
+      "reason": "Packaging false positive: flexible packaging polyfilms, laminates, and pouches."
+    },
+    {
+      "company_name": "Essen Speciality Films Limited",
+      "ticker_or_code": "NSE: ESFL (Mainboard 13-Nov-2026)",
+      "reason": "Packaging/plastic false positive: specialty plastic films and home improvement plastic products."
+    },
+    {
+      "company_name": "Recode Studios Limited",
+      "ticker_or_code": "BSE SME (IPO May 2026)",
+      "reason": "Name false positive: D2C beauty, skincare, and cosmetics brand, not a film/animation studio."
+    },
+    {
+      "company_name": "Forcas Studio Limited",
+      "ticker_or_code": "NSE Emerge: FORCAS (listed 26-Aug-2024)",
+      "reason": "Name false positive: men's apparel brand."
+    },
+    {
+      "company_name": "Eventions Limited",
+      "ticker_or_code": "NSE Emerge: EVENTIONS (listed 08-Oct-2026)",
+      "reason": "Corporate MICE event management agency (91.29% MICE), not movie/film entertainment."
+    },
+    {
+      "company_name": "Propshop Events and Exhibitions Limited",
+      "ticker_or_code": "NSE Emerge: PROPSHOP (listed 03-Aug-2026)",
+      "reason": "Exhibition booth design, stalls, and trade-show fabrication, not film exhibition."
+    },
+    {
+      "company_name": "Chatterbox Technologies Limited",
+      "ticker_or_code": "BSE SME: 544546",
+      "reason": "Pure-play influencer marketing agency (QYOU subsidiary, chtrbox.com)."
+    },
+    {
+      "company_name": "Century Business Media Limited",
+      "ticker_or_code": "BSE SME: 544928",
+      "reason": "Out-of-Home (OOH) advertising across airports, railways, metros, and urban hoardings."
+    },
+    {
+      "company_name": "Liqvd Digital India Limited",
+      "ticker_or_code": "BSE SME: 544946",
+      "reason": "Creative digital marketing and media-buying agency."
+    },
+    {
+      "company_name": "Apar Advertisers Limited",
+      "ticker_or_code": "BSE SME (listing tentative 28-Dec-2026)",
+      "reason": "Outdoor advertising (OOH), mall/kiosk/cinema branding agency; also not yet listed as of 24-Dec-2026."
+    },
+    {
+      "company_name": "Utazzo Services Limited",
+      "ticker_or_code": "BSE SME (IPO opens 28-Dec-2026)",
+      "reason": "Holiday planning and travel solutions company — not media/VFX/entertainment, and not yet listed."
+    },
+    {
+      "company_name": "Vision Time India Limited",
+      "ticker_or_code": "BSE SME DRHP (30-Sep-2025)",
+      "reason": "Not yet listed as of Dec 2026 (DRHP-stage Chennai TV/media content & agency company; no listing date announced)."
+    },
+    {
+      "company_name": "Amagi Media Labs Limited",
+      "ticker_or_code": "NSE: AMAGI / BSE: 544679 (listed 21-Jan-2026)",
+      "reason": "2026 Mainboard IPO in cloud-native SaaS / FAST / Connected TV broadcast & adtech infrastructure — IT/media-tech SaaS, not a movie production/exhibition/VFX company."
+    },
+    {
+      "company_name": "Bright Outdoor Media Limited",
+      "ticker_or_code": "NSE: BRIGHTOUTD (Mainboard 06-Nov-2026)",
+      "reason": "Out-of-Home (OOH) hoarding/billboard advertising company."
+    },
+    {
+      "company_name": "Signpost India Limited",
+      "ticker_or_code": "NSE: SIGNPOST (listed 14-Feb-2024)",
+      "reason": "Out-of-Home (OOH) / digital transit advertising company."
+    },
+    {
+      "company_name": "Cyber Media Research & Services Limited",
+      "ticker_or_code": "NSE Emerge: CMRSL (listed 10-Oct-2022)",
+      "reason": "Digital marketing, media research, and adtech services — not movie/cinema."
+    },
+    {
+      "company_name": "Madhya Pradesh Today Media Limited",
+      "ticker_or_code": "NSE Emerge: MPTODAY (listed 29-Sep-2017)",
+      "reason": "Print newspaper publisher (Pradesh Today)."
+    },
+    {
+      "company_name": "Sar Televenture Limited",
+      "ticker_or_code": "NSE Emerge: SARTELE (listed 08-Nov-2023)",
+      "reason": "Telecom tower infrastructure & FTTH broadband provider."
+    },
+    {
+      "company_name": "Medi Assist Healthcare Services Limited",
+      "ticker_or_code": "NSE: MEDIASSIST (listed 23-Jan-2024)",
+      "reason": "Health insurance TPA (keyword false positive on 'MEDIA')."
+    },
+    {
+      "company_name": "Spectrum Talent Management Limited",
+      "ticker_or_code": "NSE: SPECTSTM (Mainboard 01-Dec-2026)",
+      "reason": "Recruitment and staffing/HR services (not film talent management)."
+    },
+    {
+      "company_name": "Media Matrix Worldwide Limited",
+      "ticker_or_code": "NSE: MMWL (listed 20-Apr-2026)",
+      "reason": "Mobile handset trading (nexG Devices) and digital VAS; already evaluated and excluded by listed-mainboard-core."
+    },
+    {
+      "company_name": "Sunshine Pictures Limited",
+      "ticker_or_code": "NSE: SUNSHINE / BSE: 544881 (listed 25-Aug-2026)",
+      "reason": "Deduplicated: confirmed Aug 2026 Mainboard IPO (₹282.14 Cr issue, Mumbai HQ); already included in listed_mainboard_core.json."
+    },
+    {
+      "company_name": "Panorama Studios International Limited",
+      "ticker_or_code": "NSE: PANORAMA / BSE: 539469 (NSE MB 17-Aug-2026)",
+      "reason": "Deduplicated: upgraded/listed on NSE Mainboard 17-Aug-2026; already included in listed_mainboard_core.json. (Note: signed Delhi-UP distribution JV with Cinepolis India on 18-Dec-2026.)"
+    },
+    {
+      "company_name": "Bodhi Tree Multimedia Limited",
+      "ticker_or_code": "NSE: BTML / BSE: 543767 (migrated 15-Feb-2023)",
+      "reason": "Deduplicated: migrated from NSE Emerge to NSE Mainboard Feb 2023; already included in listed_mainboard_core.json."
+    },
+    {
+      "company_name": "Cresto Techno Limited (formerly Silly Monks Entertainment Ltd)",
+      "ticker_or_code": "NSE: CRESTO (INE203Y01012, migrated 08-Jul-2020)",
+      "reason": "Deduplicated: migrated from NSE Emerge to NSE Mainboard Jul 2020 and renamed Jun 2026; already included in listed_mainboard_core.json."
+    },
+    {
+      "company_name": "Gradiente Infotainment Limited",
+      "ticker_or_code": "NSE: GRADIENTE (INE361K01017, NSE MB 08-May-2026)",
+      "reason": "Deduplicated: listed on NSE Mainboard May 2026; already included in listed_mainboard_core.json."
+    }
+  ]
+}

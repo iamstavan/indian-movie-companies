@@ -1,0 +1,833 @@
+{
+  "worker": "auditor-listed",
+  "generated_at": "2026-12-25",
+  "add": [
+    {
+      "company_name": "DQ Entertainment (International) Limited",
+      "brand_or_dba": "DQE / DQ Entertainment",
+      "listing_tier": "4_listed_suspended_delisted_insolvent",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "DQE",
+      "bse_code": "533176",
+      "isin": "INE656K01010",
+      "market_cap_inr_cr": 8.17,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Insolvent/CIRP",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production & Distribution"
+      ],
+      "film_industries": [
+        "International / Co-Production",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent (Tapaas Chakravarti)",
+      "key_subsidiaries_or_brands": [
+        "DQ Entertainment",
+        "House of Animation"
+      ],
+      "business_summary": "Hyderabad-based animation production, co-production, and IP licensing studio (CIN L92113TG2007PLC053585) that produced global 3D/2D animated series and feature film IP before entering CIRP and liquidation under IBC.",
+      "notable_credits_or_scale": "Produced/co-produced The Jungle Book (series & 3D feature IP), Peter Pan, and international kids' animation; FY19 revenue ₹153 Cr prior to insolvency. Screener reflects ~₹8.17 Cr MCap at ₹1.03 reference price.",
+      "website": "",
+      "source_urls": [
+        "https://www.bseindia.com/stock-share-price/dq-entertainment-international-ltd/DQE/533176",
+        "https://www.screener.in/company/DQE/consolidated/",
+        "https://tracxn.com/d/legal-entities/india/dq-entertainment-international-limited/__yhAf1RRja-029XBh9c1WLnFbi4tJJ0b_X0IKen8cHiQ"
+      ],
+      "notes": "Added in Wave 3 audit (missed from Wave 1). CoC voted Sec 33(1a) liquidation in Sep 2023; NCLT Hyderabad allowed liquidation initiation Dec 20, 2023; MCA status Under Liquidation (active BSE exchange disclosures continue, incl. Dec 2026 flagged in Wave 2B #21). Active IP spin-out PowerKids Entertainment is tracked separately in unlisted_vfx_animation.json."
+    },
+    {
+      "company_name": "Pentamedia Graphics Limited",
+      "brand_or_dba": "Pentamedia Graphics / Pentafour Software",
+      "listing_tier": "4_listed_suspended_delisted_insolvent",
+      "exchanges": [
+        "BSE",
+        "NSE"
+      ],
+      "nse_symbol": "PENTSFWARE",
+      "bse_code": "500329",
+      "isin": "INE202A01022",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Delisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Tamil (Kollywood)",
+        "International / Co-Production"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Pentamedia Group (Dr. V. Chandrasekaran)",
+      "key_subsidiaries_or_brands": [
+        "Pentamedia Graphics",
+        "Media Dreams (legacy)"
+      ],
+      "business_summary": "Pioneering Chennai-based Indian 3D animation, CGI, and motion-capture film studio (CIN L74210TN1976PLC007142; formerly Pentafour Software) that produced early Indian animated theatrical features.",
+      "notable_credits_or_scale": "Produced Sinbad: Beyond the Veil of Mists (2000), Pandavas: The Five Warriors (2000), Alibaba (2002), Son of Aladdin (2003), and The Legend of Buddha (2004).",
+      "website": "",
+      "source_urls": [
+        "https://www.angelone.in/announcements/market/delisting-of-30-companies-from-bse",
+        "https://www.nirmalbang.com/company/pentamedia-graphics/100329",
+        "https://www.jmfinancialservices.in/company-information/pentamedia-graphics-ltd"
+      ],
+      "notes": "Added in Wave 3 audit (missed from Wave 1). Suspended on BSE vide Notice 20200303-40 dated Mar 3, 2020 (Reg 27(2) non-compliance) and compulsorily delisted by BSE effective Feb 24, 2023 (ex-date); NSE symbol PENTSFWARE also suspended/legacy. Some broker portals still display stale ₹0.29 quotes."
+    },
+    {
+      "company_name": "Encash Entertainment Limited",
+      "brand_or_dba": "Encash Entertainment",
+      "listing_tier": "4_listed_suspended_delisted_insolvent",
+      "exchanges": [
+        "BSE SME"
+      ],
+      "nse_symbol": "",
+      "bse_code": "538684",
+      "isin": "INE552Q01018",
+      "market_cap_inr_cr": 10.2,
+      "market_cap_as_of": "2026-03",
+      "trading_status": "Suspended",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Bengali",
+        "Hindi (Bollywood)"
+      ],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Encash Group",
+      "key_subsidiaries_or_brands": [
+        "Encash Entertainment"
+      ],
+      "business_summary": "Kolkata-based BSE SME company engaged in feature film production, acquisition of film/music copyrights, and distribution, alongside fashion garments activities.",
+      "notable_credits_or_scale": "Near-dormant scale: FY26 revenue ₹0.05 Cr (net loss ₹0.35 Cr); H1 FY27 (Sep 2026) sales ₹0.02 Cr (net loss ₹0.17 Cr). Last traded price ₹26.18 on Mar 23, 2026 (MCap ₹10.2 Cr).",
+      "website": "https://encashentertainment.com",
+      "source_urls": [
+        "https://www.bseindia.com/stock-share-price/encash-entertainment-ltd/encash-entertainment-ltd/538684/brsr",
+        "https://www.screener.in/company/538684/",
+        "https://www.moneyworks4me.com/indianstocks/small-cap/media/film-production-distribution-entertainment/encash-entertainment/company-info?from=checkbeforeyouinvest"
+      ],
+      "notes": "Added in Wave 3 audit (flagged in Wave 1 #8). Officially suspended on BSE due to non-payment of Annual Listing Fees (ALF) dues; last traded Mar 23, 2026; continues filing half-yearly results (Nov 14, 2026 filing for H1 FY27)."
+    },
+    {
+      "company_name": "Channel Nine Entertainment Limited",
+      "brand_or_dba": "Channel Nine Entertainment",
+      "listing_tier": "4_listed_suspended_delisted_insolvent",
+      "exchanges": [
+        "BSE SME"
+      ],
+      "nse_symbol": "",
+      "bse_code": "535142",
+      "isin": "INE437O01025",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Delisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi (Bollywood)",
+        "Regional"
+      ],
+      "hq_city": "New Delhi, Delhi",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Channel Nine Entertainment"
+      ],
+      "business_summary": "New Delhi-based film and entertainment production and distribution company (CIN L92132DL2002PLC116330) previously listed on BSE SME.",
+      "notable_credits_or_scale": "Zero sales since FY19; last traded Oct 7, 2024 prior to compulsory delisting. Original BSE SME IPO raised ₹11.72 Cr (46.86 lakh shares).",
+      "website": "",
+      "source_urls": [
+        "https://beta.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars.aspx?page=20251211-62",
+        "https://www.bseindia.com/stock-share-price/channel-nine-entertainment-ltd/cnel/535142/shp",
+        "https://www.zaubacorp.com/CHANNEL-NINE-ENTERTAINMENT-LIMITED-L92132DL2002PLC116330"
+      ],
+      "notes": "Added in Wave 3 audit (flagged in Wave 1 #8). Compulsorily delisted by BSE vide Notice 20251211-62 (Dec 11, 2025), effective Dec 15, 2025; SDD non-compliant."
+    },
+    {
+      "company_name": "Spicy Entertainment and Media Limited",
+      "brand_or_dba": "Spicy Entertainment",
+      "listing_tier": "4_listed_suspended_delisted_insolvent",
+      "exchanges": [
+        "BSE SME"
+      ],
+      "nse_symbol": "",
+      "bse_code": "540084",
+      "isin": "INE592O01019",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Delisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Bengali",
+        "Hindi (Bollywood)"
+      ],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Independent (formerly Lahoti Entertainment & Media)",
+      "key_subsidiaries_or_brands": [
+        "Spicy Entertainment"
+      ],
+      "business_summary": "Kolkata-based media, entertainment, and film production/distribution company (CIN L22219WB2012PLC188312; formerly Lahoti Entertainment & Media Ltd) previously listed on BSE SME.",
+      "notable_credits_or_scale": "Last traded Feb 27, 2023 on BSE SME prior to compulsory delisting and insolvency proceedings.",
+      "website": "https://www.spiceent.com",
+      "source_urls": [
+        "https://www.bseindia.com/stock-share-price/spicy-entertainment-and-media-ltd/spicy/540084/intermediaries-ERP",
+        "https://indiankanoon.org/docfragment/193863871/?formInput=%22delist%22",
+        "https://www.zaubacorp.com/SPICY-ENTERTAINMENT-AND-MEDIA-LIMITED-L22219WB2012PLC188312"
+      ],
+      "notes": "Added in Wave 3 audit (flagged in Wave 1 #8). Compulsorily delisted by BSE on Sep 24, 2024 (SAT appeal vs BSE dismissed May 5, 2025). Also under CIRP: NCLT Kolkata Bench II appointed IRP Deepak Saruparia vide order dated Nov 5, 2024 (NCLT Kolkata proceedings continuing through Nov 20, 2026 per Wave 1 #8)."
+    }
+  ],
+  "update": [
+    {
+      "match_company_name": "Landmarc Leisure Corporation Limited",
+      "match_bse_code": "532275",
+      "fields": {
+        "isin": "INE394C01023",
+        "source_urls": [
+          "https://www.screener.in/company/532275/",
+          "https://www.moneyworks4me.com/check-before-you-invest/landmarc"
+        ],
+        "notes": "BSE-only Mainboard; flagged by listed-parents worker for listed-bse-legacy batch. | [Audit 2026-12-25]: Verified ISIN INE394C01023; Dec 2025 results filing confirms Packaged Bottle & Motion Pictures segments plus consultancy."
+      },
+      "reason": "Backfilled BSE ISIN INE394C01023; Dec 2025 filing confirms Packaged Bottle & Motion Pictures segments (FY26 rev Rs 0.07 Cr)."
+    },
+    {
+      "match_company_name": "G V Films Limited",
+      "match_bse_code": "523277",
+      "fields": {
+        "isin": "INE395B01048",
+        "source_urls": [
+          "https://www.screener.in/company/523277/consolidated/",
+          "https://upstox.com/stocks/gv-films-ltd-share-price/"
+        ]
+      },
+      "reason": "Backfilled current BSE ISIN INE395B01048 (post-split/restructuring; superseded INE395B01030)."
+    },
+    {
+      "match_company_name": "Picturehouse Media Limited",
+      "match_bse_code": "532355",
+      "fields": {
+        "isin": "INE448B01029",
+        "source_urls": [
+          "https://www.screener.in/company/532355/consolidated/",
+          "https://www.icicidirect.com/stocks/picturehouse-media-ltd-share-price"
+        ]
+      },
+      "reason": "Backfilled current BSE ISIN INE448B01029 (equity shares of Rs 10 after capital reduction)."
+    },
+    {
+      "match_company_name": "Thinkink Picturez Limited",
+      "match_bse_code": "539310",
+      "fields": {
+        "isin": "INE365S01045",
+        "source_urls": [
+          "https://www.screener.in/company/539310/",
+          "https://www.nirmalbang.com/company/think-ink-studio/278157"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE365S01045."
+    },
+    {
+      "match_company_name": "Mediaone Global Entertainment Limited",
+      "match_bse_code": "503685",
+      "fields": {
+        "isin": "INE828I01019",
+        "source_urls": [
+          "https://www.screener.in/company/503685/",
+          "https://scanx.trade/stock-market-news/companies/sebi-bars-mediaone-global-from-markets-for-fund-diversion/44618371",
+          "https://www.livelawbiz.com/securities-law/sebi/securities-and-exchange-board-of-india-imposes-99-lakh-penalty-on-mediaone-global-525005",
+          "https://www.kotakneo.com/stocks/mediaone-global-entertainment-share-price/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE828I01019."
+    },
+    {
+      "match_company_name": "Shalimar Productions Limited",
+      "match_bse_code": "512499",
+      "fields": {
+        "isin": "INE435E01020",
+        "source_urls": [
+          "https://www.screener.in/company/512499/",
+          "https://upstox.com/stocks/shalimar-productions-ltd-share-price/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE435E01020."
+    },
+    {
+      "match_company_name": "Starbeam Ventures Limited",
+      "match_bse_code": "539175",
+      "fields": {
+        "isin": "INE924N01024",
+        "source_urls": [
+          "https://www.screener.in/company/539175/",
+          "https://www.bseindia.com/xml-data/corpfiling/AttachLive/c8ed35dc-9165-4885-b22c-e3f525de758f.pdf"
+        ],
+        "notes": "BSE-only Mainboard penny stock (₹0.27); promoter holding dropped from 35.25% (Mar 2024) to 0.00%. Four directors (incl. 3 IDs) resigned Nov 24, 2026. | [Audit 2026-12-25]: Current BSE ISIN INE924N01024 verified via Dec 24, 2026 BSE filing (symbol STARBEAM; superseded Indra Industries ISIN INE924N01016)."
+      },
+      "reason": "Backfilled current BSE ISIN INE924N01024 per Dec 24, 2026 BSE filing (symbol STARBEAM; superseded former Indra Industries ISIN INE924N01016)."
+    },
+    {
+      "match_company_name": "JMD Ventures Limited",
+      "match_bse_code": "511092",
+      "fields": {
+        "isin": "INE047E01031",
+        "source_urls": [
+          "https://www.screener.in/company/511092/",
+          "https://www.kotakneo.com/stocks/jmd-ventures-share-price/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE047E01031."
+    },
+    {
+      "match_company_name": "Colorchips New Media Limited",
+      "match_bse_code": "540023",
+      "fields": {
+        "isin": "INE621I01042",
+        "source_urls": [
+          "https://www.screener.in/company/540023/",
+          "https://www.5paisa.com/stocks/mient-share-price"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE621I01042."
+    },
+    {
+      "match_company_name": "Orient Tradelink Limited",
+      "match_bse_code": "531512",
+      "fields": {
+        "isin": "INE681D01039",
+        "source_urls": [
+          "https://www.screener.in/company/531512/",
+          "https://www.kotakneo.com/stocks/orient-tradelink-share-price/"
+        ]
+      },
+      "reason": "Backfilled current BSE ISIN INE681D01039 (post-subdivision; superseded INE681D01021)."
+    },
+    {
+      "match_company_name": "Filmcity Media Limited",
+      "match_bse_code": "531486",
+      "fields": {
+        "isin": "INE600B01033",
+        "source_urls": [
+          "https://www.screener.in/company/531486/",
+          "https://beta.bseindia.com/stock-share-price/filmcity-media-ltd/filme/531486/upsi/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE600B01033."
+    },
+    {
+      "match_company_name": "Padmalaya Telefilms Limited",
+      "match_bse_code": "532350",
+      "fields": {
+        "isin": "INE243B01016",
+        "source_urls": [
+          "https://www.screener.in/company/532350/",
+          "https://upstox.com/stocks/padmalaya-telefilms-ltd-share-price/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE243B01016."
+    },
+    {
+      "match_company_name": "Interworld Digital Limited",
+      "match_bse_code": "532072",
+      "fields": {
+        "isin": "INE177D01020",
+        "source_urls": [
+          "https://www.screener.in/company/532072/",
+          "https://www.bseindia.com/stock-share-price/interworld-digital-ltd/interworld-digital-ltd/532072/corp-information"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE177D01020."
+    },
+    {
+      "match_company_name": "BGIL Films & Technologies Limited",
+      "match_bse_code": "511664",
+      "fields": {
+        "isin": "INE443D01018",
+        "source_urls": [
+          "https://www.screener.in/company/511664/",
+          "https://www.nirmalbang.com/company/bgil-films-technologies-ltd/111664"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE443D01018."
+    },
+    {
+      "match_company_name": "Vision Cinemas Limited",
+      "match_bse_code": "526441",
+      "fields": {
+        "isin": "INE515B01025",
+        "source_urls": [
+          "https://www.screener.in/company/526441/consolidated/",
+          "https://www.icicidirect.com/stocks/vision-cinemas-ltd-share-price"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE515B01025."
+    },
+    {
+      "match_company_name": "Vision Corporation Limited",
+      "match_bse_code": "531668",
+      "fields": {
+        "isin": "INE661D01015",
+        "source_urls": [
+          "https://www.screener.in/company/531668/",
+          "https://www.moneyworks4me.com/check-before-you-invest/visionco"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE661D01015."
+    },
+    {
+      "match_company_name": "BMB Music & Magnetics Limited",
+      "match_bse_code": "531420",
+      "fields": {
+        "isin": "INE644K01016",
+        "source_urls": [
+          "https://www.screener.in/company/531420/",
+          "https://upstox.com/stocks/bmb-music-magnetics-ltd-share-price/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE644K01016."
+    },
+    {
+      "match_company_name": "Universal Arts Limited",
+      "match_bse_code": "532378",
+      "fields": {
+        "isin": "INE464B01018",
+        "source_urls": [
+          "https://www.screener.in/company/532378/consolidated/",
+          "https://beta.bseindia.com/stock-share-price/universal-arts-ltd/univarts/532378/qtrid/92.00/shareholding-pattern/Dec-2016/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE464B01018."
+    },
+    {
+      "match_company_name": "52 Weeks Entertainment Limited",
+      "match_bse_code": "531925",
+      "fields": {
+        "isin": "INE545N01019",
+        "source_urls": [
+          "https://www.screener.in/company/531925/",
+          "https://www.business-standard.com/markets/52-weeks-entertainment-ltd-share-price-7376.html"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE545N01019."
+    },
+    {
+      "match_company_name": "Zinema Media & Entertainment Limited",
+      "match_bse_code": "538579",
+      "fields": {
+        "isin": "INE641Q01019",
+        "source_urls": [
+          "https://www.screener.in/company/538579/",
+          "https://beta.bseindia.com/stock-share-price/zinema-media-and-entertainment-ltd/zinema/538579/Centralizeddb-Regulationsixtydetails/"
+        ]
+      },
+      "reason": "Backfilled BSE ISIN INE641Q01019."
+    },
+    {
+      "match_company_name": "City Pulse Multiventures Limited",
+      "match_bse_code": "542727",
+      "fields": {
+        "listing_tier": "3_listed_parent_conglomerate",
+        "isin": "INE056001014",
+        "market_cap_inr_cr": 159.0,
+        "market_cap_as_of": "2026-12",
+        "notable_credits_or_scale": "MCap ₹159 Cr (CMP ₹106, Dec 24, 2026 close on BSE SME). Consolidated H1 FY27 (ended Sep 30, 2026) revenue jumped to ₹1,613.75 Cr (PAT ₹23.49 Cr, OPM ~2.0%) vs standalone ₹13.27 Cr (₹1,326.90 lakh, PAT ₹1.66 Cr) and FY26 consolidated revenue ₹5.02 Cr — driven by newly consolidated non-cinema technology/diversified subsidiaries. Still targets 100 miniplex screens under 'Har Ghar Cinema Ghar'.",
+        "source_urls": [
+          "https://www.screener.in/company/542727/",
+          "https://www.screener.in/company/542727/consolidated/",
+          "https://beta.bseindia.com/stock-share-price/city-pulse-multiventures-ltd/cpml/542727/corp-information/",
+          "https://www.cruxal.in/news/city-pulse-multiventures-q2-fy27-standalone-revenue-rs-1326-90-lakh-0a090c27"
+        ],
+        "notes": "Reclassified from 2_pure_play_sme to 3_listed_parent_conglomerate on 2026-12-25 audit: still trades on BSE SME (542727, ISIN INE056001014), renamed from City Pulse Multiplex Ltd in FY25, and retains WOWPLEX OTT + miniplex expansion target, but diversified heavily via technology subsidiaries and an Aug 2026 98% stake in an e-payment LLP so non-cinema subsidiaries now dominate consolidated revenue (H1 FY27 ₹1,613.75 Cr consol vs ₹13.27 Cr standalone; Oct 26, 2026 press release confirmed crores, not lakhs). Promoter holding 11.98% (Sep 2026)."
+      },
+      "reason": "Cross-batch resolution: H1 FY27 consolidated revenue ₹1,613.75 Cr (vs ₹13.27 Cr standalone / ₹5.02 Cr FY26) makes City Pulse a diversified parent/holding entity owning WOWPLEX/miniplexes, best placed in 3_listed_parent_conglomerate; also backfilled ISIN INE056001014 and Dec 24, 2026 MCap ₹159 Cr."
+    },
+    {
+      "match_company_name": "Tips Films Limited",
+      "match_bse_code": "543614",
+      "fields": {
+        "source_urls": [
+          "https://www.screener.in/company/TIPSFILMS/",
+          "https://tipsfilms.in/contact/",
+          "https://www.stockscans.in/company/NSE:TIPSFILMS/concall/q1-fy24",
+          "https://www.bseindia.com/xml-data/corpfiling/AttachLive/67574542-ee24-4cd9-9daa-3afea4add65c.pdf",
+          "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9bb051e1-6921-430a-b7c0-4a25c0edb278.pdf",
+          "https://scanx.trade/stock-market-news/companies/tips-films-appoints-d-kamat-co-delisting-due-diligence/57239666",
+          "https://www.livemint.com/market/stock-market-news/tips-films-shares-jump-4-as-promoters-push-for-delisting-stock-gains-15-in-3-months-what-lies-ahead-for-small-cap-co-11797221321811.html"
+        ],
+        "notes": "Listed on NSE/BSE on 06-Oct-2022 following NCLT-sanctioned demerger from Tips Industries (effective Mar 23, 2022). Promoter-related sister entity to Tips Music Ltd, not a subsidiary. | [Audit 2026-12-25]: DELISTING PROPOSAL — On Dec 7, 2026, the board approved a promoter voluntary delisting proposal at a fixed delisting price of ₹400/share (18.34% premium to ₹338 floor price). Postal ballot notice issued Dec 11, 2026 (cut-off Dec 4, 2026; EVSN 261208001); remote e-voting runs Dec 12, 2026 to Jan 10, 2027. Shareholder-vote outcome pending as of Dec 25, 2026; remains Active."
+      },
+      "reason": "Added Dec 7, 2026 board-approved promoter voluntary delisting proposal at ₹400/share and Dec 11, 2026 postal ballot e-voting window (Dec 12, 2026 – Jan 10, 2027)."
+    },
+    {
+      "match_company_name": "Sunshine Pictures Limited",
+      "match_bse_code": "544881",
+      "fields": {
+        "market_cap_inr_cr": 1040.0,
+        "market_cap_as_of": "2026-12",
+        "source_urls": [
+          "https://www.screener.in/company/SUNSHINE/",
+          "https://www.bseindia.com/xml-data/corpfiling/AttachHis//e6bc4e29-06b8-46d0-b941-cca3be962476.pdf",
+          "https://www.indiainfoline.com/news/ipo/sunshine-pictures-ipo-listing-shares-list-at-9-97-premium-on-nse-fall-short-of-grey-market-hopes",
+          "https://www.kotakneo.com/stocks/sunshine-pictures-share-price/",
+          "https://trendlyne.com/equity/3622608/SUNSHINE/sunshine-pictures-ltd/",
+          "https://www.nuvamawealth.com/stocks/SUNSHINE-share-price-NSE"
+        ],
+        "notes": "Mainboard IPO listed 25-Aug-2026 (NOT SME). Registered office at Andheri (West), Mumbai. | [Audit 2026-12-25]: Reconciled MCap discrepancy — stock fell sharply (~42% in 3 sessions) from ₹579.95 close on Dec 18, 2026 (₹1,806.47 Cr MCap cited in Wave 1 #8) and ₹578.15 on Dec 21, 2026 to ₹333.80 close on Dec 24, 2026 (₹1,039.75 Cr / ₹1,040 Cr MCap per Kotak Neo & Screener standalone; NSE/BSE sought price-movement clarification on Dec 24, 2026)."
+      },
+      "reason": "Updated MCap to Dec 24, 2026 close (₹1,040 Cr at ₹333.80) and documented reconciliation vs Dec 18, 2026 ₹1,806.47 Cr MCap cited in Wave 1 #8."
+    },
+    {
+      "match_company_name": "Insomnia Media and Content Services Limited",
+      "match_bse_code": "",
+      "fields": {
+        "notable_credits_or_scale": "CIN U59120MH2024PLC428633. Key projects per DRHP: Janhit Mein Jaari (2022), Sirf Ek Bandaa Kaafi Hain (2023), Sab Moh Maya Hain (2023), Vrushabha, and Haq (Nov 2025, with Junglee Pictures & Baweja Studios). Restated consolidated FY24 Total Income ₹23.42 Cr, PAT ₹7.98 Cr.",
+        "source_urls": [
+          "https://gyrcapitaladvisors.com/wp-content/uploads/2024/09/IMCS_DRHP_30.08.2024_.pdf",
+          "https://www.chittorgarh.com/ipo/insomnia-media-and-content-services-ipo/2405/",
+          "https://www.miraeassetmaps.in/ipo/insomnia-media-and-content-services-ltd/ipo777",
+          "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2025"
+        ],
+        "notes": "[Audit 2026-12-25]: NOT listed on NSE Emerge as of Dec 25, 2026 (absent from raw/nse_emerge.csv). CORRECTION: The earlier note claiming '₹184–194 price band, closed Dec 17, 2026' was a misread of the 'Ongoing IPO' sidebar on Mirae Asset (those dates/prices belonged to Dasra Healthcare Ltd). Per Chittorgarh (updated Dec 11, 2026) and Mirae Asset, Insomnia's Aug 30, 2024 NSE SME DRHP (48,00,000 shares) shows IPO Date/Price Band/Listing Date all TBA / 'Not announced yet', and Chittorgarh marks 'Offer document withdrawn'. Remains 5_unlisted_indian."
+      },
+      "reason": "Verified NOT listed as of Dec 25, 2026 and corrected Mirae Asset sidebar misread (Dasra Healthcare Ltd ₹184–194 / Dec 17, 2026 was misattributed to Insomnia; Insomnia's Aug 2024 DRHP has no IPO/listing date and is flagged withdrawn on Chittorgarh)."
+    }
+  ],
+  "remove": [
+    {
+      "company_name": "Sungold Media & Entertainment Limited",
+      "reason": "Non-movie micro-cap removed on 2026-12-25 audit (BSE SME: 541799, ISIN INE266S01011, CIN L22100GJ1995PLC024944, Rajpipla, Gujarat). Official website (sungoldmediaent.com) and 31st Annual Report (FY26) confirm core business is graphics design, video editing, web/app development, digital marketing, photo/videography, EV Vahan digital portal/newspaper, Sociallize photo-editing app, and beauty-pageant events (prior batch also noted MLM/network marketing heritage from Shree Krishna Holiday Home & Farms). FY26 revenue ₹0.88 Cr, PAT ₹0.02 Cr, 47 shareholders; only a stalled/unmade 'Dream Big Hindi Biopic Movie' is listed with no active theatrical movie release."
+    }
+  ],
+  "promote_to_listed": [],
+  "exclusions_verified": [
+    {
+      "company_name": "Simca Advertising Limited",
+      "ticker_or_code": "NSE SME: SIMCA",
+      "source": "screener",
+      "reason": "OOH/DOOH advertising agency (Mumbai/Maharashtra billboards, transit media, LED displays; ₹127 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Pelatro Limited",
+      "ticker_or_code": "NSE SME: PELATRO",
+      "source": "screener",
+      "reason": "Telecom & BFSI customer-engagement/martech software (46 telcos, campaign monetisation; ₹138 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Value 360 Communications Limited",
+      "ticker_or_code": "VALUE360",
+      "source": "screener",
+      "reason": "PR-led communications group (87.5% PR services, 12.5% digital ads; ClanConnect influencer platform; ₹65.65–69 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Yaap Digital Limited",
+      "ticker_or_code": "YAAP",
+      "source": "screener",
+      "reason": "Digital-first marketing, content & influencer agency (77% public-sector FY25 revenue; ₹185 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Cash UR Drive Marketing Limited",
+      "ticker_or_code": "NSE SME: CUDML",
+      "source": "screener",
+      "reason": "OOH & transit media advertising (vehicle wraps on cabs/buses/EV charging stations; ₹187 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Pramara Promotions Limited",
+      "ticker_or_code": "NSE SME: PRAMARA",
+      "source": "screener",
+      "reason": "Promotional merchandise, toys & corporate gifts manufacturer/licensing agency (₹112 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Crayons Advertising Limited",
+      "ticker_or_code": "NSE SME: CRAYONS",
+      "source": "screener",
+      "reason": "Integrated advertising & media-buying agency (print ~50%, digital ~20%, events/TV ~20%; ₹313 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Graphisads Limited",
+      "ticker_or_code": "NSE SME: GRAPHISAD",
+      "source": "screener",
+      "reason": "Integrated advertising agency & OOH asset owner (230 railway LED screens, 530 static hoardings; ₹141 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Radiowalla Network Limited",
+      "ticker_or_code": "NSE SME: RADIOWALLA",
+      "source": "screener",
+      "reason": "B2B in-store radio, corporate audio, digital signage & DOOH advertising tech (₹20.38 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Veritaas Advertising Limited",
+      "ticker_or_code": "NSE SME: VERITAAS",
+      "source": "screener",
+      "reason": "Kolkata street-furniture OOH advertising & brand activations (police booths, pole kiosks, bus shelters; ₹14.75 Cr FY26 sales). Non-movie."
+    },
+    {
+      "company_name": "Sungold Media & Entertainment Limited",
+      "ticker_or_code": "BSE SME: 541799 (INE266S01011)",
+      "source": "screener",
+      "reason": "Removed from draft Tier 2: micro-scale digital marketing, graphic/web/app design, photo/videography, EV Vahan digital portal, and beauty-pageant events firm (₹0.88 Cr FY26 sales, 47 shareholders, Rajpipla GJ); only a stalled/unmade 'Dream Big Hindi Biopic Movie' with no theatrical movie business."
+    },
+    {
+      "company_name": "Art Nirman Limited",
+      "ticker_or_code": "ARTNIRMAN",
+      "source": "nse_kw",
+      "reason": "Real estate & construction developer (Ahmedabad). Keyword false positive ('Art')."
+    },
+    {
+      "company_name": "Arvind SmartSpaces Limited",
+      "ticker_or_code": "ARVSMART",
+      "source": "nse_kw",
+      "reason": "Lalbhai Group residential/commercial/industrial real estate developer. Keyword false positive ('Art')."
+    },
+    {
+      "company_name": "Aditya Vision Limited",
+      "ticker_or_code": "AVL",
+      "source": "nse_kw",
+      "reason": "Consumer electronics retail chain (Bihar/Eastern India). Keyword false positive ('Vision')."
+    },
+    {
+      "company_name": "Creative Newtech Limited",
+      "ticker_or_code": "CNL",
+      "source": "nse_kw",
+      "reason": "IT peripherals, consumer electronics & brand-licensing distributor (formerly Creative Peripherals). Keyword false positive ('Creative')."
+    },
+    {
+      "company_name": "DJ Mediaprint & Logistics Limited",
+      "ticker_or_code": "DJML",
+      "source": "nse_kw",
+      "reason": "Integrated commercial printing, records management & logistics provider. Keyword false positive ('Media')."
+    },
+    {
+      "company_name": "Avenue Supermarts Limited",
+      "ticker_or_code": "DMART",
+      "source": "nse_kw",
+      "reason": "DMart supermarket/hypermarket retail chain. Keyword false positive ('Art')."
+    },
+    {
+      "company_name": "Exicom Tele-Systems Limited",
+      "ticker_or_code": "EXICOM",
+      "source": "nse_kw",
+      "reason": "EV chargers & telecom critical power systems manufacturer. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "India Motor Parts and Accessories Limited",
+      "ticker_or_code": "IMPAL",
+      "source": "nse_kw",
+      "reason": "Automotive spare parts distribution & trading. Keyword false positive ('Art')."
+    },
+    {
+      "company_name": "Infomedia Press Limited",
+      "ticker_or_code": "INFOMEDIA",
+      "source": "nse_kw",
+      "reason": "Network18-controlled shell/dormant company (former Yellow Pages & magazine printing press) with no operating movie business. Keyword false positive ('Media')."
+    },
+    {
+      "company_name": "Innovision Limited",
+      "ticker_or_code": "INNOVISION",
+      "source": "nse_kw",
+      "reason": "Manpower services, toll plaza management & skill development training (listed Mar 23, 2026). Keyword false positive ('Vision')."
+    },
+    {
+      "company_name": "Mahanagar Telephone Nigam Limited",
+      "ticker_or_code": "MTNL",
+      "source": "nse_kw",
+      "reason": "PSU telecom operator (Delhi/Mumbai fixed-line & mobile). Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Munjal Showa Limited",
+      "ticker_or_code": "MUNJALSHOW",
+      "source": "nse_kw",
+      "reason": "Automotive shock absorbers & suspension manufacturer (Hero/Showa). Keyword false positive ('Show')."
+    },
+    {
+      "company_name": "Orient Electric Limited",
+      "ticker_or_code": "ORIENTELEC",
+      "source": "nse_kw",
+      "reason": "FMEG electrical appliances, fans, lighting & switchgear manufacturer. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Patel Engineering Limited",
+      "ticker_or_code": "PATELENG",
+      "source": "nse_kw",
+      "reason": "Civil EPC infrastructure contractor (dams, tunnels, bridges, hydro). Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Shyam Telecom Limited",
+      "ticker_or_code": "SHYAMTEL",
+      "source": "nse_kw",
+      "reason": "Mobile accessories & home appliances trading / legacy telecom RF equipment. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Sreeleathers Limited",
+      "ticker_or_code": "SREEL",
+      "source": "nse_kw",
+      "reason": "Leather footwear & accessories retailer (Kolkata). Keyword false positive ('Reel')."
+    },
+    {
+      "company_name": "Surana Telecom and Power Limited",
+      "ticker_or_code": "SURANAT&P",
+      "source": "nse_kw",
+      "reason": "Solar module manufacturing & solar/wind power generation. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Suyog Telematics Limited",
+      "ticker_or_code": "SUYOG",
+      "source": "nse_kw",
+      "reason": "Telecom tower, pole & optical-fiber passive infrastructure provider. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "TechNVision Ventures Limited",
+      "ticker_or_code": "TECHNVISN",
+      "source": "nse_kw",
+      "reason": "Enterprise IT products, software & data services (listed Apr 20, 2026). Keyword false positive ('Vision')."
+    },
+    {
+      "company_name": "Tamilnadu Telecommunication Limited",
+      "ticker_or_code": "TNTELE",
+      "source": "nse_kw",
+      "reason": "Optical fiber telecom cable manufacturer (TCIL/TIDCO JV). Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Tata Teleservices (Maharashtra) Limited",
+      "ticker_or_code": "TTML",
+      "source": "nse_kw",
+      "reason": "Enterprise telecom & connectivity services provider. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Uniinfo Telecom Services Limited",
+      "ticker_or_code": "UNIINFO",
+      "source": "nse_kw",
+      "reason": "Telecom network rollout & engineering services provider. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Uniparts India Limited",
+      "ticker_or_code": "UNIPARTS",
+      "source": "nse_kw",
+      "reason": "Agricultural 3-point linkage systems, hydraulic & precision machined parts manufacturer. Keyword false positive ('Art')."
+    },
+    {
+      "company_name": "Vindhya Telelinks Limited",
+      "ticker_or_code": "VINDHYATEL",
+      "source": "nse_kw",
+      "reason": "Telecom, railway, solar & specialty cables and FRP manufacturer (MP Birla Group). Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Aditya Creative Ornaments Limited",
+      "ticker_or_code": "ACOL",
+      "source": "nse_kw",
+      "reason": "B2B lightweight gold jewellery manufacturer (Rajkot; listed NSE Emerge Dec 16, 2026). Keyword false positive ('Creative')."
+    },
+    {
+      "company_name": "Rama Telecom Limited",
+      "ticker_or_code": "RTL",
+      "source": "nse_kw",
+      "reason": "End-to-end telecom & datacom networking solutions provider. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "HP Telecom India Limited",
+      "ticker_or_code": "HPTL",
+      "source": "nse_kw",
+      "reason": "Mobile phones, accessories & home appliances distributor. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Vision Infra Equipment Solutions Limited",
+      "ticker_or_code": "VIESL",
+      "source": "nse_kw",
+      "reason": "Road construction equipment leasing, renting, refurbishing & trading (Pune). Keyword false positive ('Vision')."
+    },
+    {
+      "company_name": "Creative Graphics Solutions India Limited",
+      "ticker_or_code": "CGRAPHICS",
+      "source": "nse_kw",
+      "reason": "Flexographic printing plates & pre-press packaging solutions (Noida). Keyword false positive ('Creative')."
+    },
+    {
+      "company_name": "Konstelec Engineers Limited",
+      "ticker_or_code": "KONSTELEC",
+      "source": "nse_kw",
+      "reason": "Electrical EPC, instrumentation, automation & O&M contractor. Keyword false positive ('Tele')."
+    },
+    {
+      "company_name": "Shubhlaxmi Jewel Art Limited",
+      "ticker_or_code": "SHUBHLAXMI",
+      "source": "nse_kw",
+      "reason": "Jewellery retail & trading. Keyword false positive ('Art')."
+    },
+    {
+      "company_name": "Jio Platforms Limited",
+      "ticker_or_code": "NSE: JPL | BSE: 545004 (INE0BJO01010)",
+      "source": "ipo_check",
+      "reason": "Listed Oct 28, 2026 (MCap ₹12,54,178 Cr at ₹1,362 Dec 24 close; RIL 64.48% post-IPO vs 66.43% pre-IPO). Pure telecom/digital-services holding company (Reliance Jio Infocomm, Jio Space Tech, Radisys, enterprise IT/AI, consumer apps). Movie/media assets — Jiostar India Pvt. Ltd. (JioHotstar; RIL 63.2% = 16.3% direct + 46.8% via Viacom18; Disney 36.8%), Jio Studios, and Network18 — are held directly by RELIANCE outside JPL and reported separately. RELIANCE and NETWORK18 are already in Tier 3."
+    },
+    {
+      "company_name": "Harit Industries Limited",
+      "ticker_or_code": "NSE SME: HARITIND (INE1OFO01027)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 24, 2026. Home textiles manufacturer (ready-made curtains & curtain fabric). Non-movie."
+    },
+    {
+      "company_name": "Alps Digital Devices Limited",
+      "ticker_or_code": "NSE SME: ADD (INE1XFU01025)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 22, 2026. Distribution & stockist business for digital/electronic devices. Non-movie."
+    },
+    {
+      "company_name": "Dasra Healthcare Limited",
+      "ticker_or_code": "NSE SME: DASRA (INE0XR701016)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 22, 2026. Healthcare IPO (₹184–194, closed Dec 17, 2026 — note Mirae Asset sidebar misattributed this IPO to Insomnia Media). Non-movie."
+    },
+    {
+      "company_name": "Shreyas Fabtech Limited",
+      "ticker_or_code": "NSE SME: SFABTECH (INE0QB701013)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 14, 2026. Iron & steel B2B products manufacturer. Non-movie."
+    },
+    {
+      "company_name": "Shree Balajee Tapes and Packaging Limited",
+      "ticker_or_code": "NSE SME: SBTAPES (INE2HP701016)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 11, 2026. Packaging & adhesive tapes manufacturer. Non-movie."
+    },
+    {
+      "company_name": "A J Packaging Limited",
+      "ticker_or_code": "NSE SME: AJPACK (INE0HTK01014)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 8, 2026. Packaging manufacturer. Non-movie."
+    },
+    {
+      "company_name": "Airpro Technology India Limited",
+      "ticker_or_code": "NSE SME: AIRPRO (INE2DGI01010)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 4, 2026. Networking/IT hardware & technology equipment (non-movie)."
+    },
+    {
+      "company_name": "Shree Siddhivinayak Greentech Industries Limited",
+      "ticker_or_code": "NSE SME: SHREESIDHI (INE1NVJ01026)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 2, 2026. Greentech/industrial manufacturing (non-movie)."
+    },
+    {
+      "company_name": "Travelstack Tech Limited",
+      "ticker_or_code": "NSE: TRAVELPLUS (INE077301021)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 11, 2026. Travel-tech / corporate hotel booking platform (FabHotels/TravelPlus). Non-movie."
+    },
+    {
+      "company_name": "Tieramet Limited",
+      "ticker_or_code": "NSE: TIERAMET (INE2S5801018)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 11, 2026. Copper products / Bhagyanagar India demerger entity. Non-movie."
+    },
+    {
+      "company_name": "Oravel Stays Limited",
+      "ticker_or_code": "NSE: PRISMOYO (INE561T01021)",
+      "source": "ipo_check",
+      "reason": "Listed Dec 18, 2026. OYO hospitality platform. Non-movie."
+    }
+  ]
+}

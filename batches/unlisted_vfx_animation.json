@@ -1,0 +1,3764 @@
+{
+  "worker": "unlisted-vfx-animation",
+  "generated_at": "2026-12-24",
+  "companies": [
+    {
+      "company_name": "Industrial Light & Magic India (ILM Mumbai)",
+      "brand_or_dba": "ILM Mumbai / Industrial Light & Magic",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Lucasfilm Ltd. / The Walt Disney Company (NYSE: DIS)",
+      "key_subsidiaries_or_brands": [
+        "ILM Mumbai",
+        "StageCraft",
+        "ILM Art",
+        "ILM Immersive"
+      ],
+      "business_summary": "Indian VFX production studio of Lucasfilm's Industrial Light & Magic, delivering high-end visual effects, computer graphics, creature/environment animation, and virtual production workflows for Disney and global theatrical/streaming slates.",
+      "notable_credits_or_scale": "Opened Oct 2022 as ILM's 5th global studio (San Francisco, Vancouver, London, Sydney, Mumbai); absorbed staff relocating after ILM Singapore closed in 2023; global ILM team ~3,500 (2025) with 15 Best VFX Oscars through 2026.",
+      "website": "https://www.ilm.com/",
+      "source_urls": [
+        "https://www.ilm.com/careers/",
+        "https://www.lucasfilm.com/careers/",
+        "https://en.wikipedia.org/wiki/Industrial_Light_%26_Magic",
+        "https://www.animationxpress.com/latest-news/indian-vfx-industry-in-2025-leading-studios-reflect-on-a-year-of-contrasts-consolidation-and-quiet-resurgence/"
+      ],
+      "notes": "Foreign parent: The Walt Disney Company (NYSE: DIS) via Lucasfilm Ltd. Active in Mumbai as of 2026; scaling ML/AI upskilling workflows alongside global theatrical volume recovery."
+    },
+    {
+      "company_name": "Framestore India Private Limited",
+      "brand_or_dba": "Framestore Mumbai / Framestore India",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Guidedraw Limited / Framestore (Cultural Investment Holdings Co., Ltd., SSE: 600715)",
+      "key_subsidiaries_or_brands": [
+        "Framestore Mumbai",
+        "Framestore Film & Episodic",
+        "Framestore Advertising"
+      ],
+      "business_summary": "Indian VFX and computer animation subsidiary of London-based Framestore, delivering creature animation, CG environments, look development, and compositing for international tentpole films, episodic series, and advertising.",
+      "notable_credits_or_scale": "CIN U74999MH2019FTC333907 (inc. Dec 3, 2019); FY25 revenue INR 149.49 Cr (+8.97% YoY), profitable, ~513 EPFO employees (May 2026); 90,000 sq ft Mumbai studio opened Nov 2021.",
+      "website": "https://en.wikipedia.org/wiki/Framestore",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/framestore-india-private-limited/U74999MH2019FTC333907",
+        "https://en.wikipedia.org/wiki/Framestore",
+        "https://vfxvoice.com/the-indian-vfx-industry-a-major-global-force/"
+      ],
+      "notes": "Majority stake (75%) in UK parent Framestore acquired Nov 2016 by Cultural Investment Holdings Co., Ltd. (SSE: 600715, China). Common directors William Sargent and Melanie Sullivan with Anibrain Digital Technologies Pvt Ltd (Pune)."
+    },
+    {
+      "company_name": "Anibrain Digital Technologies Private Limited",
+      "brand_or_dba": "Anibrain",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Framestore Group (Cultural Investment Holdings Co., Ltd., SSE: 600715)",
+      "key_subsidiaries_or_brands": [
+        "Anibrain VFX",
+        "Anibrain Pune"
+      ],
+      "business_summary": "Pune-based VFX and animation studio acquired by Framestore in January 2018 to expand global visual effects capacity across feature films, episodic television, and immersive/mobile media.",
+      "notable_credits_or_scale": "Founded 2006; ~700 employees per PitchBook profile; operating subsidiary at Cerebrum IT Park, Kalyani Nagar, Pune.",
+      "website": "https://www.anibrain.com",
+      "source_urls": [
+        "https://pitchbook.com/profiles/company/142509-07",
+        "https://www.thecompanycheck.com/company/framestore-india-private-limited/U74999MH2019FTC333907",
+        "https://vfxvoice.com/south-and-east-asian-vfx-studios-meet-local-and-global-demand/"
+      ],
+      "notes": "Acquired Jan 7, 2018 by Framestore; shares directors William Sargent and Melanie Sullivan with Framestore India Pvt Ltd. Ultimate parent Cultural Investment Holdings Co., Ltd. (SSE: 600715)."
+    },
+    {
+      "company_name": "Company3 Studios India Private Limited",
+      "brand_or_dba": "Company 3 India / Company 3 / Method Studios / SDFX Studios",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "C3M India Holdings 1 LLC / Framestore Group (Cultural Investment Holdings Co., Ltd., SSE: 600715)",
+      "key_subsidiaries_or_brands": [
+        "Company 3 Pune",
+        "Method Studios India",
+        "SDFX Studios",
+        "Stereo D (legacy)"
+      ],
+      "business_summary": "Indian creative post-production and VFX delivery hub combining Company 3 color/finishing support with Method Studios/SDFX visual effects, stereoscopy, and 3D conversion operations serving global studios.",
+      "notable_credits_or_scale": "CIN U09213PN2002FTC199668 (inc. Jul 17, 2002); FY26 revenue INR 175.32 Cr (+9.9% YoY), profitable (PAT INR 10–100 Cr band), ~1,349 EPFO employees (Dec 2026); 300+ Hollywood blockbusters contributed by global teams.",
+      "website": "https://www.company3.com/",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/company3-studios-india-private-limited/U09213PN2002FTC199668",
+        "https://event.animationxpress.com/vam-2025/",
+        "https://en.wikipedia.org/wiki/Framestore",
+        "https://jobvfx.com/studios/deluxe"
+      ],
+      "notes": "Formed from Deluxe's former creative services divisions (Company 3, Method Studios, Stereo D, Encore) sold to Framestore in Nov 2020. Separate from Platinum Equity-owned Deluxe Entertainment Distribution India Pvt Ltd (Bengaluru). Reported ~300 layoffs in India in Oct 2024 during global VFX slowdown."
+    },
+    {
+      "company_name": "Method Studios India (Company3 Method India)",
+      "brand_or_dba": "Method Studios India / SDFX Studios",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Merged",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Framestore Group (Cultural Investment Holdings Co., Ltd., SSE: 600715)",
+      "key_subsidiaries_or_brands": [
+        "Method Studios",
+        "SDFX Studios"
+      ],
+      "business_summary": "Former Deluxe creative VFX and stereo-conversion operation in Pune consolidated with Company 3 under Framestore Group ownership as Company3 Studios India Private Limited.",
+      "notable_credits_or_scale": "Operated alongside Pune 1,500+ artist creative pool under Company 3 / Method Studios banner; historical VFX/3D conversion credits on major Hollywood tentpoles.",
+      "website": "https://www.company3.com/",
+      "source_urls": [
+        "https://event.animationxpress.com/vfxandmore-2024/",
+        "https://jobvfx.com/studios/deluxe",
+        "https://en.wikipedia.org/wiki/Framestore"
+      ],
+      "notes": "Sold by Deluxe to Framestore in Nov 2020 and merged operationally with Company 3 Pune (Company3 Studios India Pvt Ltd, CIN U09213PN2002FTC199668). Parent ultimately controlled by Cultural Investment Holdings Co., Ltd. (SSE: 600715)."
+    },
+    {
+      "company_name": "Digital Domain India (Hyderabad)",
+      "brand_or_dba": "Digital Domain Hyderabad",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Hindi / Bollywood",
+        "Telugu / Tollywood"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Digital Domain Holdings Limited (HKEX: 0547)",
+      "key_subsidiaries_or_brands": [
+        "Digital Domain Hyderabad",
+        "DDAI (gen-AI pipeline, 2026)",
+        "Masquerade / Charlatan"
+      ],
+      "business_summary": "Indian visual effects production hub of Oscar-winning Digital Domain, handling photorealistic creature/digital human work, FX, animation, compositing, and AI-assisted VFX pipelines for global and Indian films.",
+      "notable_credits_or_scale": "Opened Hyderabad studio in 2017; co-delivered 418 final shots (~400 artists across North America & Hyderabad) as lead vendor on Steven Spielberg's Disclosure Day (Jun 2026). Parent FY25 revenue HK$777M (up from HK$626M FY24); 1H26 rev HK$394.6M.",
+      "website": "https://www.3dart.it/en/digital-domain-history-timeline/",
+      "source_urls": [
+        "https://www.3dart.it/en/digital-domain-history-timeline/",
+        "https://vfxvoice.com/south-and-east-asian-vfx-studios-meet-local-and-global-demand/",
+        "https://www1.hkexnews.hk/listedco/listconews/sehk/2021/0827/2021082702696.pdf",
+        "https://simplywall.st/stocks/hk/media/hkg-547/digital-domain-holdings-shares/future"
+      ],
+      "notes": "Foreign parent: Digital Domain Holdings Limited (HKEX: 0547, Hong Kong/Bermuda). Launched DDAI generative-AI pipeline Jun 2026. Longtime India/global studio builder Sudhir Reddy passed away Oct 2026."
+    },
+    {
+      "company_name": "Eyeline Studios India (formerly Scanline VFX India)",
+      "brand_or_dba": "Eyeline Studios / Scanline VFX",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities",
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Netflix, Inc. (NASDAQ: NFLX)",
+      "key_subsidiaries_or_brands": [
+        "Eyeline Studios Hyderabad",
+        "Eyeline Mumbai (ex-Scanline)",
+        "Eyeline VFX",
+        "Eyeline Labs",
+        "Flowline"
+      ],
+      "business_summary": "Netflix's integrated visual effects, virtual production, volumetric capture, and VFX R&D hub in India, formed by uniting Scanline VFX (acquired by Netflix 2022) and Eyeline Studios under the Eyeline brand in Oct 2025.",
+      "notable_credits_or_scale": "Scanline opened Mumbai (2022) and Hyderabad (Mar 2025); Netflix inaugurated the 32,000 sq ft Eyeline Studios Hyderabad hub on Mar 12, 2026 (5th global hub). Credits: Stranger Things, Wednesday S2, Andor S2 (Emmy win), Happy Gilmore 2, Daredevil: Born Again, The Eternaut.",
+      "website": "https://www.eyelinestudios.com/",
+      "source_urls": [
+        "https://www.screendaily.com/news/netflix-launches-vfx-facility-eyeline-studios-in-india/5214740.article",
+        "https://www.business-standard.com/industry/news/netflix-launches-eyeline-studios-in-hyderabad-its-fifth-global-vfx-hub-126031200686_1.html",
+        "https://www.animationxpress.com/vfx/netflix-launches-eyeline-studios-in-hyderabad/",
+        "https://www.screenglobalproduction.com/news/2025/10/16/netflix-eyeline-studios-scanline-vfx-merge"
+      ],
+      "notes": "Foreign parent: Netflix, Inc. (NASDAQ: NFLX). Note: Netflix's streaming/content entity in India is covered separately by unlisted-exh-music-post; this record covers Netflix's dedicated VFX/VP studio hub."
+    },
+    {
+      "company_name": "Accenture Song Content India (formerly Mackevision India)",
+      "brand_or_dba": "Mackevision India / Accenture Song Content",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Accenture plc (NYSE: ACN)",
+      "key_subsidiaries_or_brands": [
+        "Accenture Song Content VFX",
+        "Mackevision (legacy brand)"
+      ],
+      "business_summary": "Indian VFX and CGI production capability of Stuttgart-origin Mackevision, acquired by Accenture and integrated into Accenture Song Content, contributing digital environments, creature effects, and CGI for global series and brand visualizations.",
+      "notable_credits_or_scale": "Global VFX unit (founded 2013) won Game of Thrones S4 Emmy and worked on Stranger Things S4, Lost in Space, Watchmen, and Foundation; Mumbai studio cited in VFX Voice Oct 2022 Asia survey.",
+      "website": "https://fmx.de/en/program-2023/detail/27149",
+      "source_urls": [
+        "https://vfxvoice.com/south-and-east-asian-vfx-studios-meet-local-and-global-demand/",
+        "https://fmx.de/en/program-2023/detail/27149"
+      ],
+      "notes": "Foreign parent: Accenture plc (NYSE: ACN). Acquired Mackevision and rebranded VFX practice under Accenture Song Content."
+    },
+    {
+      "company_name": "Technicolor India Private Limited",
+      "brand_or_dba": "Technicolor India / Technicolor Creative Studios India",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Technicolor Group S.A. (formerly Euronext Paris: TCHCS; insolvent Feb 2025)",
+      "key_subsidiaries_or_brands": [
+        "MPC Bangalore / Mumbai (former)",
+        "The Mill India (former)",
+        "Mikros Animation India (former)",
+        "Technicolor Games (sold to TransPerfect)"
+      ],
+      "business_summary": "Former flagship Indian production campus of French VFX giant Technicolor Group, operating MPC, The Mill, Mikros Animation, and Technicolor Games from ITPL Whitefield (Bengaluru) and Mumbai before abruptly shutting down in Feb 2025.",
+      "notable_credits_or_scale": "CIN U32202KA2004PTC080416 (legacy U92132KA2006PTC041326 amalgamated); ~3,200 Indian staff impacted (~3,000 in Bengaluru) in Feb 2025 abrupt shutdown without notice/Feb salary remittance. Delivered 70%+ of VFX on Mufasa: The Lion King ($700M+ WW).",
+      "website": "https://en.wikipedia.org/wiki/Technicolor_Group",
+      "source_urls": [
+        "https://www.thehindu.com/business/technicolor-shuts-india-operations-over-3000-staff-lose-jobs/article69271088.ece",
+        "https://www.indiatoday.in/business/story/technicolor-india-shuts-down-over-3000-employees-affected-2687013-2025-02-28",
+        "https://www.thecompanycheck.com/company/technicolor-india-private-limited/U32202KA2004PTC080416",
+        "https://lei.bloomberg.com/leis/view/3358005XKRH1G65HF779"
+      ],
+      "notes": "2025-2026 STATUS: SHUT DOWN Feb 2025 following Technicolor Group receivership (France) and UK administration. Subsequent asset rescues split units: Technicolor Games -> TransPerfect (Mar 2025); Mikros Animation -> Rodeo FX (Mar 2025, new Bengaluru hub Apr 2026); The Mill -> TransPerfect (Apr/Oct 2025)."
+    },
+    {
+      "company_name": "Moving Picture Company India (MPC India)",
+      "brand_or_dba": "MPC Bangalore / MPC Mumbai / MPC Film India",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Technicolor Group S.A. (formerly Euronext Paris: TCHCS; insolvent Feb 2025)",
+      "key_subsidiaries_or_brands": [
+        "MPC Film",
+        "MPC Episodic",
+        "MPC Advertising (merged into The Mill 2022)"
+      ],
+      "business_summary": "Former Indian feature-film VFX hub of British-origin Moving Picture Company (opened Bengaluru Oct 2010, later expanded to Mumbai), providing CG creature work, environments, and software tools for global tentpoles until Technicolor's Feb 2025 collapse.",
+      "notable_credits_or_scale": "Academy Award-winning global brand (Life of Pi, The Jungle Book, 1917); delivered major share of Mufasa: The Lion King (2024) from Bengaluru before shutting down in Feb 2025.",
+      "website": "https://www.mpcvfx.com/en/",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Moving_Picture_Company",
+        "https://www.thehindu.com/business/technicolor-shuts-india-operations-over-3000-staff-lose-jobs/article69271088.ece",
+        "https://80.lv/articles/vfx-studio-mpc-its-parent-technicolor-are-getting-closed"
+      ],
+      "notes": "CRITICAL DISTINCTION: Unrelated to delisted BSE Indian company Moving Picture Company (India) Ltd (BSE: 590011, New Delhi, Wave 1 Tier 4). TransPerfect acquired only MPC Paris & Liège (Mar 2025) and announced in Jun 2026 they are being absorbed into The Mill brand; India offices were excluded and closed Feb 2025."
+    },
+    {
+      "company_name": "Trace VFX Solutions India Private Limited",
+      "brand_or_dba": "Trace VFX (Technicolor Mumbai)",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Technicolor Group S.A. (formerly Euronext Paris: TCHCS)",
+      "key_subsidiaries_or_brands": [
+        "Trace VFX Mumbai"
+      ],
+      "business_summary": "Mumbai-based prep, rotoscopy, paint, and matchmove VFX subsidiary integrated into Technicolor's global production pipeline and impacted by Technicolor Group's Feb 2025 collapse.",
+      "notable_credits_or_scale": "CIN U74120MH2011PTC213750 (inc. Feb 18, 2011); operated out of One International Center, Prabhadevi West, Mumbai; last MCA balance sheet Mar 31, 2022.",
+      "website": "",
+      "source_urls": [
+        "https://www.zaubacorp.com/TRACE-VFX-SOLUTIONS-INDIA-PRIVATE-LIMITED-U74120MH2011PTC213750",
+        "https://sudarsonvfx.com/"
+      ],
+      "notes": "MCA contact email listed as @technicolor.com; operated as Trace VFX — Technicolor Mumbai until consolidation/collapse of Technicolor Group in Feb 2025."
+    },
+    {
+      "company_name": "Mr. X India (VFX)",
+      "brand_or_dba": "MR. X India / MR. X",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Merged",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Technicolor Group S.A. (formerly Euronext Paris: TCHCS)",
+      "key_subsidiaries_or_brands": [
+        "MR. X"
+      ],
+      "business_summary": "Former Technicolor episodic and feature VFX brand integrated alongside MPC Film and MPC Episodic under the unified Moving Picture Company (MPC) banner in Jan 2022.",
+      "notable_credits_or_scale": "Historical Hollywood film and TV VFX credits under Technicolor Creative Studios prior to the Jan 2022 MPC consolidation and Feb 2025 Technicolor shutdown.",
+      "website": "https://mrxfx.com/",
+      "source_urls": [
+        "https://www.cgw.com/Press-Center/News/2022/MPC-Film-MPC-Episodic-Mr-X-Integrated-Under-MPC-.aspx",
+        "https://www.mpcvfx.com/en/news/mpc-film-and-mpc-episodic-integrate-with-mr-x-under-the-mpc-brand/"
+      ],
+      "notes": "Absorbed into MPC brand Jan 2022; Indian operations subsequently ended with Technicolor India's Feb 2025 closure."
+    },
+    {
+      "company_name": "Paprikaas Animation Studios",
+      "brand_or_dba": "Paprikaas Interactive Services (later Technicolor India)",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Merged",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Technicolor Group S.A. (formerly Euronext Paris: TCHCS)",
+      "key_subsidiaries_or_brands": [
+        "Paprikaas"
+      ],
+      "business_summary": "Pioneer Bengaluru animation and games studio acquired by Technicolor and rebranded as Technicolor India, forming the original nucleus of Technicolor's Bengaluru animation, games, and VFX hub.",
+      "notable_credits_or_scale": "Historic Indian animation outsource house that became Technicolor India's core Bengaluru studio (later collapsed Feb 2025).",
+      "website": "",
+      "source_urls": [
+        "https://www.awn.com/tag/india?page=2",
+        "https://www.verbolabs.com/top-15-animation-studios-in-india/"
+      ],
+      "notes": "Legacy entity rebranded into Technicolor India Private Limited, which ceased operations in Feb 2025."
+    },
+    {
+      "company_name": "DreamWorks Dedicated Unit (DDU)",
+      "brand_or_dba": "DDU / DreamWorks Animation India",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "DreamWorks Animation / NBCUniversal (Comcast Corporation, NASDAQ: CMCSA)",
+      "key_subsidiaries_or_brands": [
+        "DreamWorks Dedicated Unit"
+      ],
+      "business_summary": "Former dedicated feature-animation production unit established by DreamWorks Animation inside Technicolor's Whitefield, Bengaluru campus, operating as a full-service arm on DreamWorks theatrical films until closure.",
+      "notable_credits_or_scale": "Announced shutdown Nov 2016 and ceased India operations in early 2017 after Comcast acquired DreamWorks Animation (2016); alumni later founded studios including 88 Pictures.",
+      "website": "",
+      "source_urls": [
+        "https://www.cartoonbrew.com/business/breaking-dreamworks-animation-ceasing-operations-india-144799.html",
+        "https://www.animationxpress.com/latest-news/dreamworks-animation-to-cease-india-operations-early-next-year/"
+      ],
+      "notes": "Foreign ultimate parent: Comcast Corporation (NASDAQ: CMCSA). Shut down early 2017; listed here for historical completeness of major foreign animation hubs in India."
+    },
+    {
+      "company_name": "Sony Pictures Imageworks India",
+      "brand_or_dba": "SPI India / Sony Pictures Imageworks",
+      "listing_tier": "6_foreign_listed_indian_subsidiary",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Sony Group Corporation (NYSE: SONY)",
+      "key_subsidiaries_or_brands": [
+        "Sony Pictures Imageworks (global HQ now Vancouver)"
+      ],
+      "business_summary": "Former Indian satellite studio of Sony Pictures Imageworks providing VFX and animation production support prior to Sony's 2014 consolidation into Vancouver, Canada.",
+      "notable_credits_or_scale": "Closed May 2014 as part of Sony cost-cutting consolidation, laying off ~100 employees in India; no active SPI production hub in India as of Dec 2026.",
+      "website": "https://www.sonypictures.com/",
+      "source_urls": [
+        "https://us-wiki-collection.fandom.com/wiki/Sony_Pictures_Imageworks",
+        "https://www.sonypicturesjobs.com/search-jobs/India/"
+      ],
+      "notes": "Foreign parent: Sony Group Corporation (NYSE: SONY). Listed as Defunct (India hub closed May 2014); Sony corporate Mumbai jobs exist under Sony Pictures Entertainment (covered by peer unlisted-exh-music-post)."
+    },
+    {
+      "company_name": "Rodeo FX & Mikros Animation Bengaluru",
+      "brand_or_dba": "Rodeo FX Bengaluru / Mikros Animation India",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Rodeo FX (private, Montreal, Canada)",
+      "key_subsidiaries_or_brands": [
+        "Mikros Animation Bengaluru",
+        "Rodeo FX Bengaluru"
+      ],
+      "business_summary": "Consolidated international VFX and CG feature/episodic animation hub established in Bengaluru after Canadian studio Rodeo FX acquired Mikros Animation from insolvent Technicolor Group in March 2025.",
+      "notable_credits_or_scale": "Rodeo FX acquired Mikros Animation on Mar 27, 2025; officially opened new consolidated Bengaluru studio on Apr 16, 2026 (Level 06, Navigator Building, ITPL Whitefield). Prior Mikros credits: PAW Patrol movies, Orion and the Dark, Thelma the Unicorn; Rodeo FX: Dune: Prophecy, Sandman.",
+      "website": "https://www.rodeofx.com/office/bengaluru",
+      "source_urls": [
+        "https://www.rodeofx.com/news/rodeo-fx-opens-new-studio-in-bangalore",
+        "https://www.mikrosanimation.com/en/news/new-studio-in-bangalore/",
+        "https://www.animationmagazine.net/2026/05/mikros-animation-unveils-new-synergy-between-canada-france-india-for-2026/",
+        "https://www.rodeofx.com/news/mikros-animation-joining-creative-company-rodeo-fx"
+      ],
+      "notes": "Foreign private parent: Rodeo FX (Canada). Note: In Apr 2025, Assemblage Entertainment hired a separate group of Mikros India's legacy core executives post-Technicolor collapse, while Rodeo FX relaunched Mikros India operations at ITPL Whitefield in Apr 2026."
+    },
+    {
+      "company_name": "Technicolor Games (a TransPerfect Studio)",
+      "brand_or_dba": "Technicolor Games / TransPerfect Gaming India",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Gaming & Interactive"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "TransPerfect (private, New York, USA)",
+      "key_subsidiaries_or_brands": [
+        "Technicolor Games",
+        "TransPerfect Gaming"
+      ],
+      "business_summary": "Interactive art, 3D modeling, animation, VFX, and cinematics studio whose core creative production team is based in Bengaluru, rescued from Technicolor Group's bankruptcy by US language/AI firm TransPerfect.",
+      "notable_credits_or_scale": "Acquired Mar 1, 2025 by TransPerfect; all Technicolor Games India employees welcomed back to become core division of TransPerfect Gaming, serving AAA game, film, TV, and advertising clients.",
+      "website": "https://www.technicolorgames.com/",
+      "source_urls": [
+        "https://www.prnewswire.com/news-releases/transperfect-acquires-technicolor-games-302389331.html",
+        "https://www.awn.com/news/transperfect-acquires-technicolor-games",
+        "https://www.technicolorgames.com/"
+      ],
+      "notes": "Foreign private parent: TransPerfect (USA). Formerly part of Technicolor Group S.A. (Euronext Paris: TCHCS) until Mar 1, 2025 buyout."
+    },
+    {
+      "company_name": "The Mill India",
+      "brand_or_dba": "The Mill VFX (Bengaluru & Mumbai)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "TransPerfect (private, New York, USA)",
+      "key_subsidiaries_or_brands": [
+        "The Mill",
+        "Mill+ (legacy)",
+        "MPC Paris/Liège (integrated Jun 2026)"
+      ],
+      "business_summary": "VFX, colour grading, design, and commercial animation studio originally owned by Technicolor Group, shut down in India in Feb 2025 and acquired/relaunched globally by TransPerfect in Oct 2025 with planned Indian restarts.",
+      "notable_credits_or_scale": "TransPerfect acquired French Mill assets (Mar/Apr 2025) and relaunched The Mill VFX on Oct 29, 2025 announcing Bengaluru reopening and Mumbai restart plans; Jun 2026 absorbed MPC Paris/Liège into The Mill brand.",
+      "website": "https://www.themill.com/",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/The_Mill_(company)",
+        "https://www.themill.com/",
+        "https://fabric.so/best/vfx-los-angeles"
+      ],
+      "notes": "Foreign private parent: TransPerfect (USA). Note: themill.com live masthead lists Paris, London & Liège; restart of Bengaluru/Mumbai was announced in Oct 2025 relaunch and should be monitored for full headcount restoration."
+    },
+    {
+      "company_name": "FOLKS VFX Mumbai",
+      "brand_or_dba": "FOLKS Mumbai / FOLKS Artistes VFX (incl. former FuseFX)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Pitch Black Company (private, Canada / PE-backed)",
+      "key_subsidiaries_or_brands": [
+        "FOLKS Mumbai",
+        "FuseFX (rebranded to FOLKS Feb 2025)"
+      ],
+      "business_summary": "Mumbai studio of Montreal-origin visual effects network FOLKS (part of Pitch Black), delivering episodic TV and feature film VFX, compositing, and digital augmentation for Hollywood and Indian productions.",
+      "notable_credits_or_scale": "35,000+ sq ft Mumbai facility (launched 2022–2023); ~915 global artists across 10 cities (2026). Credited on Kalki 2898 AD (2024) and Emmy-nominated 2026 episodic VFX.",
+      "website": "https://folksvfx.com/",
+      "source_urls": [
+        "https://folksvfx.com/about-folks/our-story/",
+        "https://folksvfx.com/about-folks/our-team/",
+        "https://www.animationxpress.com/latest-news/technicolor-creative-studios-to-have-mumbai-office-soon-will-create-immense-job-opportunities/",
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD"
+      ],
+      "notes": "Foreign private parent: Pitch Black Company (rebranded FuseFX under FOLKS banner Feb 2025). Head of Studio Mumbai: Griboshin Vellanthrov Chandran."
+    },
+    {
+      "company_name": "Outpost Visual Effects Private Limited",
+      "brand_or_dba": "Outpost VFX Mumbai",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Outpost VFX Limited (private, Bournemouth, UK)",
+      "key_subsidiaries_or_brands": [
+        "Outpost VFX Mumbai"
+      ],
+      "business_summary": "Indian subsidiary of UK-headquartered Outpost VFX delivering feature-film and prestige episodic visual effects, FX, lighting, and compositing integrated into the 'One Outpost' cloud pipeline.",
+      "notable_credits_or_scale": "CIN U92490MH2021FTC367089 (inc. Sep 6, 2021); FY25 revenue INR 35.02 Cr (-21.19% YoY), profitable; ~225 EPFO employees (Dec 2026); located Goregaon East, Mumbai.",
+      "website": "https://www.outpost-vfx.com/en/news/iwd-2025-women-who-lead-at-outpost-vfx",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/outpost-visual-effects-private-limited/U92490MH2021FTC367089",
+        "https://tracxn.com/d/legal-entities/india/outpost-visual-effects-private-limited/__9x-gnYLSEmDQfslXitNdjIJza8X9MNZEBNgR5JnDxhg",
+        "https://www.animationxpress.com/latest-news/indian-vfx-industry-in-2025-leading-studios-reflect-on-a-year-of-contrasts-consolidation-and-quiet-resurgence/"
+      ],
+      "notes": "Foreign private parent: Outpost VFX Limited (UK). Active in Dec 2025–2026 with returning episodic/feature slate despite 2024–25 global VFX downturn."
+    },
+    {
+      "company_name": "Jellyfish Pictures Private Limited",
+      "brand_or_dba": "Jellyfish Pictures Mumbai",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Insolvent/CIRP",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Jellyfish Pictures Limited (private, London, UK — in administration Mar 2025)",
+      "key_subsidiaries_or_brands": [
+        "Jellyfish Pictures India"
+      ],
+      "business_summary": "Indian subsidiary of London-based VFX and feature animation house Jellyfish Pictures (Dog Man), launched in Goregaon East, Mumbai in 2023 using a cloud-based USD pipeline before parent collapse in Mar 2025.",
+      "notable_credits_or_scale": "CIN U92490MH2023FTC398004 (inc. Jan 20, 2023); FY25 revenue INR 17 Cr (+31% YoY); hired 100+ Mumbai artists; UK parent entered administration Mar 2025 (Interpath Advisory).",
+      "website": "",
+      "source_urls": [
+        "https://www.zaubacorp.com/JELLYFISH-PICTURES-PRIVATE-LIMITED-U92490MH2023FTC398004",
+        "https://www.broadcastnow.co.uk/post-and-vfx/jellyfish-appoints-administrator/5203227.article",
+        "https://www.animationxpress.com/latest-news/jellyfish-pictures-ceases-operations-globally-amid-financial-struggles/",
+        "https://tracxn.com/d/legal-entities/india/jellyfish-pictures-private-limited/__54AEjDKP8QRQ7PMRayaKiTZGoG5ebxhtnPxuwVdUFvc"
+      ],
+      "notes": "2026 STATUS: Under Liquidation on MCA/ZaubaCorp (registered Commerz II, Goregaon East, Mumbai) after UK parent ceased operations globally and appointed administrators Mar 2025."
+    },
+    {
+      "company_name": "Deluxe Entertainment Distribution India Private Limited",
+      "brand_or_dba": "Deluxe India / Deluxe Media",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Post-Production, Labs & Studio Facilities",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology",
+        "Animation & VFX"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Deluxe Media Inc. / Platinum Equity (private, USA)",
+      "key_subsidiaries_or_brands": [
+        "Deluxe One",
+        "WebWatch",
+        "Identifeye"
+      ],
+      "business_summary": "Indian media-services, localization, mastering, DCP digital cinema packaging, QC, and cloud fulfillment hub for Platinum Equity-owned Deluxe Media Inc., serving global theatrical exhibitors and OTT streamers.",
+      "notable_credits_or_scale": "CIN U72900KA2020FTC135557 (inc. Jul 4, 2020); paid-up capital INR 24.3 Cr; Global Technology Park, Outer Ring Road, Bellandur, Bengaluru.",
+      "website": "https://bydeluxe.com",
+      "source_urls": [
+        "https://www.tofler.in/deluxe-entertainment-distribution-india-private-limited/company/U72900KA2020FTC135557",
+        "https://www.thecompanycheck.com/company/deluxe-entertainment-distribution-india-private-limited/U72900KA2020FTC135557",
+        "https://jobvfx.com/studios/deluxe"
+      ],
+      "notes": "Foreign private PE parent: Platinum Equity (acquired Deluxe distribution/localization Jul 2020). Distinct from Company 3 & Method Studios creative VFX assets sold separately to Framestore (Nov 2020)."
+    },
+    {
+      "company_name": "Digital District India",
+      "brand_or_dba": "Digital District",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Digital District (private, Paris, France)",
+      "key_subsidiaries_or_brands": [
+        "Digital District India"
+      ],
+      "business_summary": "Indian studio of Paris-based visual effects house Digital District, providing CGI, VFX production, supervision, and episodic/feature delivery for global streaming and theatrical clients.",
+      "notable_credits_or_scale": "Led in India by CEO Rutul Patel (also Chair of VES India); won Best VFX Producer (International & Editorial Choice) at VAM Awards 2026 for Netflix's The Witcher Season 4.",
+      "website": "",
+      "source_urls": [
+        "https://event.animationxpress.com/vamawards/2025/",
+        "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/"
+      ],
+      "notes": "Foreign private parent: Digital District (Paris, France)."
+    },
+    {
+      "company_name": "Assemblage Entertainment Private Limited",
+      "brand_or_dba": "Assemblage Entertainment / MAD Assemblage",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Cinesite Group (private, UK / Canada)",
+      "key_subsidiaries_or_brands": [
+        "Assemblage Animation",
+        "Assemblage VFX"
+      ],
+      "business_summary": "Premier Mumbai CGI feature-animation and VFX studio acquired (majority stake) by Cinesite Group in Nov 2022; delivers animated features, streaming series, and domestic feature VFX.",
+      "notable_credits_or_scale": "Founded 2013 by CEO Arjun Madhavan; 450+ staff (2026); absorbed Mikros Animation India core leadership team in Apr 2025. Credits: Wolf King (Netflix), Sneaks, Stitch Head (2025), Rocketry, Chhaava (2025; 2026 VFX award).",
+      "website": "https://www.madassemblage.com/",
+      "source_urls": [
+        "https://cinesite.com/cinesite-acquires-assemblage/",
+        "https://www.awn.com/news/assemblage-entertainment-expands-mikros-india-leadership-team",
+        "https://www.animationxpress.com/latest-news/assemblage-entertainment-welcomes-mikros-indias-core-talent-expanding-its-global-footprint/"
+      ],
+      "notes": "Foreign private parent: Cinesite Group (acquired controlling stake Nov 2022). Cinesite also disclosed involvement on S.S. Rajamouli's Varanasi (2027) lineup in Mar 2026."
+    },
+    {
+      "company_name": "Lakshya Digital Private Limited",
+      "brand_or_dba": "Lakshya Digital",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Gaming & Interactive"
+      ],
+      "hq_city": "Gurugram, Haryana",
+      "parent_or_group": "Keywords Studios (EQT-led private consortium; formerly LON: KWS)",
+      "key_subsidiaries_or_brands": [
+        "Lakshya Digital",
+        "inGame Academy"
+      ],
+      "business_summary": "India's largest AAA game art, 2D/3D asset, rigging, animation, VFX, and cinematics outsourcing studio, acquired by Dublin-based Keywords Studios in 2014 and serving global publishers.",
+      "notable_credits_or_scale": "CIN U72200DL2004PTC127540 (inc. Jul 13, 2004); FY25 revenue INR 228 Cr (+17% YoY); 1,031 employees (Nov 2026); 175+ AAA titles (WWE, Luigi's Mansion 2 HD, Palworld, Microsoft Flight Simulator).",
+      "website": "https://lakshyadigital.com/",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/lakshya-digital-private-limited/__1udfTFM0PA-wJdr-mkaubin708eB6ESoey1os8ITvl0",
+        "https://sunstrikestudios.com/en/blog/top_game_art_outsourcing_studios/",
+        "https://lakshyadigital.com/"
+      ],
+      "notes": "Parent Keywords Studios was taken private in Oct 2024 by an EQT-led consortium (with CPP Investments & Temasek) at ~GBP 2.2B EV, so categorized as 5_unlisted_indian with foreign PE ownership disclosed."
+    },
+    {
+      "company_name": "Paperboat Design Studios",
+      "brand_or_dba": "Paperboat Design Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Vistas Media (private, Singapore)",
+      "key_subsidiaries_or_brands": [
+        "Paperboat Animation",
+        "Occult VFX Studios (affiliate)"
+      ],
+      "business_summary": "Mumbai-based animation, CGI, VFX, and design studio producing animated series, live-action VFX, commercials, and children's content; acquired by Singapore's Vistas Media in Nov 2021.",
+      "notable_credits_or_scale": "Founded 2011; ~139 employees (PitchBook); co-founded by Aashish Mall (also Co-Founder of Occult VFX Studios); Mira Road East, Mumbai.",
+      "website": "",
+      "source_urls": [
+        "https://pitchbook.com/profiles/company/483739-75",
+        "https://www.animationandmoresummit.com/",
+        "https://www.animationxpress.com/latest-news/ann-awards-2026-unveils-winners-across-animation-digital-content-and-creative-storytelling/"
+      ],
+      "notes": "Acquired Nov 10, 2021 by Vistas Media (private Singapore-headquartered media group)."
+    },
+    {
+      "company_name": "Toonz Animation India Private Limited",
+      "brand_or_dba": "Toonz Media Group / Toonz Animation",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production & Distribution"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Malayalam / Mollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Thiruvananthapuram, Kerala",
+      "parent_or_group": "Toonz Entertainment Pte Ltd (private, Singapore)",
+      "key_subsidiaries_or_brands": [
+        "Toonz Animation",
+        "Telegael (Ireland, sister)",
+        "Toonz Academy",
+        "Imira Entertainment"
+      ],
+      "business_summary": "Flagship Indian animation studio of Singapore-headquartered Toonz Media Group, operating out of Technopark Thiruvananthapuram to produce 2D/3D animated features, TV series, and co-productions worldwide.",
+      "notable_credits_or_scale": "CIN U72100KL2006PTC019358 (inc. Apr 13, 2006; legacy U72900KL1999PTC013096 amalgamated); FY25 revenue INR 20.6 Cr (-16% YoY; FY24 INR 24.65 Cr profitable); ~166 EPFO staff.",
+      "website": "https://toonzmediagroup.com/",
+      "source_urls": [
+        "https://toonzmediagroup.com/awards-recognitions/",
+        "https://tracxn.com/d/legal-entities/india/toonz-animation-india-private-limited/__aRMpmbi-nyymZ9LASuSa1vo62uJ23tMphiyRUINbLtg",
+        "https://www.thecompanycheck.com/company/toonz-animation-india-private-limited/U72100KL2006PTC019358"
+      ],
+      "notes": "Subsidiary of Toonz Entertainment Pte Ltd (private Singapore parent). Note: Toonz Media Group CEO P. Jayakumar; showcased at WAVES 2025."
+    },
+    {
+      "company_name": "Rhythm & Hues Studios India",
+      "brand_or_dba": "R&H India (Mumbai & Hyderabad)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "34x118 Holdings, LLC / Prana Studios affiliate (former)",
+      "key_subsidiaries_or_brands": [
+        "R&H Mumbai",
+        "R&H Hyderabad"
+      ],
+      "business_summary": "Former Indian facilities of three-time Oscar-winning American VFX house Rhythm & Hues (Babe, The Golden Compass, Life of Pi), acquired out of bankruptcy by Prana Studios affiliate 34x118 Holdings in 2013 before permanently shutting in 2020.",
+      "notable_credits_or_scale": "Operated hubs in Mumbai and Hyderabad (plus Delhi historically); shut down in 2020 during COVID-19 pandemic after massive post-2013 restructuring.",
+      "website": "https://en.wikipedia.org/wiki/Rhythm_%26_Hues_Studios",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Rhythm_%26_Hues_Studios",
+        "https://www.awn.com/tag/india?page=2",
+        "https://www.latimes.com/entertainment/envelope/la-xpm-2013-mar-29-la-et-ct-rhythm-hues-prana-20130329-story.html"
+      ],
+      "notes": "Historical landmark VFX house in India; shut down 2020. Parent Prana Studios Pvt Ltd is separately listed Under Liquidation."
+    },
+    {
+      "company_name": "Legend3D India",
+      "brand_or_dba": "Legend 3D / Legend VFX Pune",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Legend 3D, Inc. (bankrupt Dec 2021, USA)",
+      "key_subsidiaries_or_brands": [
+        "Legend Pune"
+      ],
+      "business_summary": "Former Pune stereoscopic 2D-to-3D conversion and VFX hub of US firm Legend 3D, occupying 40,000 sq ft at Suzlon One Earth, Hadapsar before the parent filed for bankruptcy in Dec 2021.",
+      "notable_credits_or_scale": "Opened Nov 2017 targeting 400–500 artists; contributed stereo 3D conversion to Captain Marvel, Spider-Man: Homecoming, The LEGO Ninjago Movie, King Arthur; closed 2021.",
+      "website": "https://legend3d.com/3d/",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Legend3D",
+        "https://jobvfx.com/studios/legend3d",
+        "https://www.animationmagazine.net/2017/10/legend-3d-grows-with-india-studios-opening-nov-13/"
+      ],
+      "notes": "Closed 2021 upon US parent Legend 3D bankruptcy filing (Dec 2021)."
+    },
+    {
+      "company_name": "Redchillies.vfx",
+      "brand_or_dba": "Red Chillies VFX / rc.vfx",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Red Chillies Entertainments Private Limited (Wave 2A Bollywood batch)",
+      "key_subsidiaries_or_brands": [
+        "redchillies.vfx",
+        "redchillies.color",
+        "Red Chillies Motion Control",
+        "Red Chillies DIT"
+      ],
+      "business_summary": "Leading Indian feature-film VFX studio founded in 2006 under Shah Rukh Khan & Gauri Khan's Red Chillies Entertainment; led by Haresh Hingorani and Keitan Yadav with companion colour-grading (redchillies.color) and DIT units.",
+      "notable_credits_or_scale": "Won FICCI BAF Awards 2026 Indian VFX in Film for Tere Ishk Mein; Keitan Yadav won Best VFX Producer (VAM 2026); prior Filmfare/National Award wins include Ra.One, Fan, Zero, Jawan (2023). Parent FY24 rev ~INR 832 Cr.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Red_Chillies_Entertainment",
+        "https://ficci.in/press_release_details/5261",
+        "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/"
+      ],
+      "notes": "VFX operating division of Red Chillies Entertainments Pvt Ltd (parent production entity covered in Wave 2A unlisted_bollywood_national.json). Included separately here per Wave 2B VFX brief (#17)."
+    },
+    {
+      "company_name": "yFX Studios",
+      "brand_or_dba": "yFX / YRF VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Yash Raj Films Private Limited (Wave 2A Bollywood batch)",
+      "key_subsidiaries_or_brands": [
+        "yFX Studios"
+      ],
+      "business_summary": "Visual effects studio established in 2016 inside Yash Raj Films' Andheri West complex, serving YRF's Spy Universe tentpoles alongside select third-party Bollywood features.",
+      "notable_credits_or_scale": "250+ artists, 60+ projects, 54,497+ VFX shots delivered; credits include Pathaan, Tiger 3, War 2 (2025), Saiyaara (2025), Mardaani 3 (2026), Uri, and Bharat.",
+      "website": "https://www.yashrajfilms.com/",
+      "source_urls": [
+        "https://fabric.so/best/vfx-mumbai",
+        "https://www.yashrajfilms.com/",
+        "https://m.economictimes.com/industry/media/entertainment/pathaan-helps-yash-raj-films-post-blockbuster-rs-1508-crore-top-line/articleshow/106359220.cms"
+      ],
+      "notes": "VFX division of Yash Raj Films Pvt Ltd (parent covered in Wave 2A unlisted_bollywood_national.json). Studio head Sherry Bharda (2024–25)."
+    },
+    {
+      "company_name": "NY VFXWAALA LLP",
+      "brand_or_dba": "NY VFXWAALA",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Pan-India",
+        "Telugu / Tollywood"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Devgn Films / Ajay Devgn Group (Wave 2A Bollywood batch)",
+      "key_subsidiaries_or_brands": [
+        "NY VFXWAALA Mumbai",
+        "NY VFXWAALA Hyderabad LLP"
+      ],
+      "business_summary": "Standalone VFX partnership co-founded by Ajay Devgn and Naveen Paul delivering large-scale visual effects for Hindi, Telugu, and pan-India theatrical features.",
+      "notable_credits_or_scale": "LLPIN AAK-0263 (inc. Jul 17, 2017); FY25 revenue INR 65.1 Cr (+18% YoY; FY24 INR 55.37 Cr profitable); National Award (Shivaay); VAM Awards 2026 Best VFX Feature (Editorial Choice) for Maa; Bajirao Mastani, Padmaavat, Dangal.",
+      "website": "",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/ny-vfxwaala-llp/__TGY9zNJtmBVx7-_X605NekU8VGkXNcMys9HPOkoAeUE",
+        "https://www.thecompanycheck.com/company/ny-vfxwaala-llp/AAK-0263",
+        "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/"
+      ],
+      "notes": "Separate standalone LLP from Devgn Films (in Wave 2A unlisted_bollywood_national.json). Affiliate NY VFXWAALA Hyderabad LLP also active; NY Studios LLP (AAM-5470) struck off."
+    },
+    {
+      "company_name": "Makuta Effects Private Limited",
+      "brand_or_dba": "Makuta VFX / Makuta Visual Effects",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Tamil / Kollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Makuta Inc. (founded by Pete Draper, Adel Adili, R.C. Kamalakannan)",
+      "key_subsidiaries_or_brands": [
+        "Makuta VFX"
+      ],
+      "business_summary": "Iconic Hyderabad visual effects studio founded in 2010 that pioneered large-scale Indian CG environments, creatures, and LiDAR scanning for SS Rajamouli's epics before winding down studio production in 2022.",
+      "notable_credits_or_scale": "4,000+ shots across Baahubali 1 & 2, 740+ shots on RRR, plus Eega, 2.0, Saaho, Sye Raa; first Indian VFX studio to invest in Faro LiDAR scanning (2013).",
+      "website": "",
+      "source_urls": [
+        "https://jobvfx.com/studios/makuta/",
+        "https://en.wikipedia.org/wiki/Pushpa_2:_The_Rule",
+        "https://www.sacnilk.com/news/vfx-budget-in-indian-movies-who-pays-and-when-it-pays-back"
+      ],
+      "notes": "STATUS NOTE: JobVFX (2026) documents studio operations concluded in 2022 post-RRR though Makuta Effects Pvt Ltd remains active in MCA registry; note Pushpa 2: The Rule (Dec 2024) Wikipedia credits Makuta VFX / R.C. Kamalakannan — legacy brand/entity status mixed."
+    },
+    {
+      "company_name": "Firefly Creative Studio Private Limited",
+      "brand_or_dba": "Firefly Creative Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Hindi / Bollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent (Phani Kumar Eggone & Sanath Pilleri Cheleri)",
+      "key_subsidiaries_or_brands": [
+        "Firefly Creative Studio"
+      ],
+      "business_summary": "Long-running Hyderabad VFX studio offering concept design, asset building, matchmove, lighting, compositing, and digital environments for Telugu, Hindi, and pan-India theatrical features.",
+      "notable_credits_or_scale": "CIN U92114TG2003PTC041520 (inc. Aug 14, 2003); FY24 revenue INR 3.65 Cr (+9% YoY), profitable; credits include Baahubali: The Beginning and Deva (2025).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/firefly-creative-studio-private-limited/U92114TG2003PTC041520",
+        "https://en.wikipedia.org/wiki/Deva_(2025_film)",
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ],
+      "notes": "Distinct from Firefly Films & Arts (Malayalam production house in Wave 2A unlisted_malayalam_kannada.json)."
+    },
+    {
+      "company_name": "Rotomaker India Private Limited",
+      "brand_or_dba": "Rotomaker / Rotomaker VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Telugu / Tollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent (Janardhan Itikalapati Reddy & Yashoda Reddy)",
+      "key_subsidiaries_or_brands": [
+        "Rotomaker VFX",
+        "Rotomaker Academy of Advanced Visual Effects"
+      ],
+      "business_summary": "Major Hyderabad TPN/MPAA-audited VFX outsourcing studio specializing in rotoscopy, paint/prep, matchmove, and compositing for Hollywood studios and major Indian theatrical productions.",
+      "notable_credits_or_scale": "CIN U72400TG2014PTC096272 (inc. Nov 7, 2014); FY25 revenue INR 41.7 Cr (-18% YoY; FY24 INR 50.8 Cr, profitable); 317 EPFO staff (706 peak Feb 2024); 1,000+ movie credits incl. Baahubali.",
+      "website": "",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/rotomaker-india-private-limited/__L2aERNjzTQWOjhPhcbYJhW3rhsqgO85NJyxhGu4TwQ0",
+        "https://www.thecompanycheck.com/company/rotomaker-india-private-limited/U72400TG2014PTC096272",
+        "https://fmx.de/en/partners/job-ads-2023/rotomaker"
+      ],
+      "notes": "Active; also operates VFX training academies in Hyderabad."
+    },
+    {
+      "company_name": "FutureWorks Media Limited",
+      "brand_or_dba": "FutureWorks / FWX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (MD Gaurav Gupta)",
+      "key_subsidiaries_or_brands": [
+        "FWX VFX",
+        "FutureWorks Post (DI/Sound)",
+        "FutureWorks Camera & Lens Rental"
+      ],
+      "business_summary": "Integrated set-to-screen Indian VFX, DI/colour grading, sound mixing, and camera/lens rental house serving Indian theatrical tentpoles, streaming originals, and international series.",
+      "notable_credits_or_scale": "400+ artists and technologists; 2,000+ projects delivered; credits include Heeramandi, Rana Naidu S2, Kesari Chapter 2, War 2, Dune: Prophecy, Panchayat S4, Kaalidhar Laapata, Baahubali mixing.",
+      "website": "https://www.futureworks.in/",
+      "source_urls": [
+        "https://www.futureworks.in/",
+        "https://vfxvoice.com/the-indian-vfx-industry-a-major-global-force/",
+        "https://www.thecontenthub.in/prevent.php"
+      ],
+      "notes": "Active; operates integrated facilities across Mumbai and Chennai with dedicated R&D team (CTO Krishna Prasad)."
+    },
+    {
+      "company_name": "Knack Studios Media Private Limited",
+      "brand_or_dba": "Knack Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Tamil / Kollywood",
+        "Telugu / Tollywood",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (promoter-funded)",
+      "key_subsidiaries_or_brands": [
+        "Knack VFX",
+        "Knack DI / Color",
+        "Knack Sound"
+      ],
+      "business_summary": "Chennai-headquartered full-service post-production and VFX house delivering visual effects, digital intermediate colour grading, ADR/sound mixing, and mastering/QC for major South Indian and Hindi films.",
+      "notable_credits_or_scale": "CIN U92100TN2020PTC138795 (est. 2016/2017, inc. 2020); FY24 revenue INR 20.14 Cr (+16% YoY), ~205 staff. Credits: Leo, Dasara, Pushpa 2: The Rule, Game Changer, War 2, Jana Nayagan (2026).",
+      "website": "https://knackstudios.in",
+      "source_urls": [
+        "https://www.aicatech.in/company/knack-studios-media-private-limited/",
+        "https://en.wikipedia.org/wiki/Jana_Nayagan",
+        "https://vitrina.ai/blog/top-vfx-companies-asia/"
+      ],
+      "notes": "Located at Dr. Radhakrishnan Salai, Mylapore, Chennai."
+    },
+    {
+      "company_name": "BOT VFX",
+      "brand_or_dba": "BOT VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (India / Atlanta, USA)",
+      "key_subsidiaries_or_brands": [
+        "BOT VFX Chennai",
+        "BOT VFX Coimbatore",
+        "BOT VFX Pune",
+        "BOT VFX Hyderabad",
+        "BOT VFX Atlanta"
+      ],
+      "business_summary": "Emmy-nominated visual effects studio with primary production hubs in Chennai, Coimbatore, Pune, and Hyderabad (front office in Atlanta), partnering directly with ILM, Digital Domain, Wētā FX, and global studios.",
+      "notable_credits_or_scale": "FICCI BAF 2026 Best VFX TV/OTT (Twisted Metal S2); VAM 2026 Best VFX Feature Intl (Send Help); VAM 2025 (Bad Boys: Ride or Die); VFX Studio of the Year (VAM 2022 & 2024); credits incl. Wicked: For Good, Reacher S4, All The Light We Cannot See.",
+      "website": "https://botvfx.com/",
+      "source_urls": [
+        "https://botvfx.com/",
+        "https://vfxvoice.com/the-indian-vfx-industry-a-major-global-force/",
+        "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/"
+      ],
+      "notes": "One of India's most decorated mid-tier global VFX vendors."
+    },
+    {
+      "company_name": "Pixstone Images Private Limited",
+      "brand_or_dba": "PixStone Images",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Telugu / Tollywood",
+        "Tamil / Kollywood"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (MD John Devasahayam & Sherene John)",
+      "key_subsidiaries_or_brands": [
+        "PixStone Images"
+      ],
+      "business_summary": "Chennai-based VFX outsourcing studio providing rotoscopy, paint/prep, matchmove, compositing, and emerging AI-assisted production services for Hollywood and Indian tentpoles.",
+      "notable_credits_or_scale": "CIN U72900TN2011PTC080483 (inc. May 5, 2011); FY24 revenue INR 36.39 Cr (-55% YoY), profitable; ~106 EPFO staff (May 2026); credited on Kalki 2898 AD (2024).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/pixstone-images-private-limited/U72900TN2011PTC080483",
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+        "https://www.thecontenthub.in/prevent.php"
+      ],
+      "notes": "CEO Srinivasan S represented PixStone on The Content Hub 2026 VFX panel; active AI department hiring in 2026–27."
+    },
+    {
+      "company_name": "Fractal Picture Private Limited",
+      "brand_or_dba": "Fractal Picture",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Founder & CEO Anish Mulani; angel-backed)",
+      "key_subsidiaries_or_brands": [
+        "Fractal Picture"
+      ],
+      "business_summary": "Boutique high-end VFX studio in Goregaon West, Mumbai delivering CG, compositing, environments, and shot production for global streaming, Hollywood features, and Indian cinema.",
+      "notable_credits_or_scale": "CIN U74999MH2020PTC340191 (inc. Jun 2, 2020); FY25 revenue INR 33.1 Cr (-11% YoY); 110 employees (Jan 2025); credited on Disney's Snow White (2025) and major episodic work.",
+      "website": "",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/fractal-picture-private-limited/__neeTg4kGci0cR51YsH5MDxxl8zQWyQmBcrPJveqlMqs",
+        "https://www.thecontenthub.in/",
+        "https://www.frameboxx.in/"
+      ],
+      "notes": "Angels hold 34%, founders 33%, others 33% per Tracxn cap table."
+    },
+    {
+      "company_name": "Resonance Digital LLP",
+      "brand_or_dba": "Resonance Digital",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Grover Family (Abhyuday Grover, Utsarg Grover, Ravindra Grover, Udayan Grover)",
+      "key_subsidiaries_or_brands": [
+        "Resonance Digital VFX",
+        "Resonance Motion Pictures"
+      ],
+      "business_summary": "Goregaon East, Mumbai VFX and creative technology studio spanning feature/episodic CGI, environments, FX simulations, generative AI, commercials, architectural digital twins, and original series.",
+      "notable_credits_or_scale": "LLPIN AAG-6118 (inc. Jun 8, 2016); FY25 revenue INR 19.6 Cr (+18% YoY). Won VAM Awards 2026 Best VFX Feature & Chetak Screen Awards 2026 Best Special Effects for Dhurandhar; credits incl. Pathaan, KGF 2, Extraction 2, The Sandman, Squid Game S3, The Last of Us.",
+      "website": "",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/resonance-digital-llp/__cwRyw5UDErqZKGieJurDYcr-nlpnAj52aJH4IpFybbE",
+        "https://jobvfx.com/studios/resonance-digital",
+        "https://indianexpress.com/article/entertainment/bollywood/chetak-screen-awards-2026-dhurandhar-wins-best-special-effects-10617179/",
+        "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/"
+      ],
+      "notes": "Major breakout winner of 2026 Indian VFX award season for Dhurandhar."
+    },
+    {
+      "company_name": "Divinity Pictures LLP",
+      "brand_or_dba": "Divinity Pictures VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Abhijeet Deshpande, Gokul Mahajan, Kapil More)",
+      "key_subsidiaries_or_brands": [
+        "Divinity Pictures VFX"
+      ],
+      "business_summary": "TPN-audited Mumbai visual effects studio in Andheri West using AI-enhanced VFX pipelines for theatrical features, OTT web originals, television, and commercials.",
+      "notable_credits_or_scale": "LLPIN ABA-7284 (inc. Feb 21, 2022); won Aspect Filmfare OTT Awards 2026 Best VFX (Web Original Film) for Baramulla (shared w/ Identical Brains) and FICCI BAF Awards 2026 International VFX in Film for Starbright.",
+      "website": "",
+      "source_urls": [
+        "https://www.zaubacorp.com/DIVINITY-PICTURES-LLP-ABA-7284",
+        "https://www.timesnownews.com/entertainment-news/web-series/aspect-filmfare-ott-awards-2026-winner-list-out-satluj-leads-with-10-wins-kohrra-season-2-gets-8-awards-bads-of-bollywood-follows-6-article-156694341",
+        "https://ficci.in/press_release_details/5261"
+      ],
+      "notes": "Back-to-back 2026 awards wins across FICCI BAF (Sep 2026) and Filmfare OTT (Dec 2026)."
+    },
+    {
+      "company_name": "Old Monk Studio",
+      "brand_or_dba": "OldMonk Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Old Monk Studio"
+      ],
+      "business_summary": "Andheri West, Mumbai visual effects studio delivering compositing, digital matte painting, FX, and AI-integrated hybrid filmmaking for Bollywood features, streaming series, and commercials.",
+      "notable_credits_or_scale": "Won VAM Awards 2026 Best VFX Feature for The Diplomat; credited on Deva (2025) and Heropanti 2; Bronze at Good Ads Matter 2026 (AI-integrated film).",
+      "website": "https://oldmonkstudio.com/",
+      "source_urls": [
+        "https://oldmonkstudio.com/",
+        "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/",
+        "https://en.wikipedia.org/wiki/Deva_(2025_film)"
+      ],
+      "notes": "Active in Mumbai (6+ years operating history)."
+    },
+    {
+      "company_name": "Envision VFX Private Limited",
+      "brand_or_dba": "Envision VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Independent (Pankaj Ganatra & Aniruddha Mukherjee)",
+      "key_subsidiaries_or_brands": [
+        "Envision VFX"
+      ],
+      "business_summary": "Fast-growing DPIIT-recognized Pune VFX studio delivering high-volume visual effects, compositing, and shot production for Indian theatrical blockbusters and international releases.",
+      "notable_credits_or_scale": "CIN U72500PN2022PTC210660 (inc. Apr 22, 2022); FY25 revenue INR 12.53 Cr (+43.97% YoY), profitable; ~143 EPFO employees (Dec 2026); co-won Chetak Screen Awards 2026 Best Special Effects for Dhurandhar.",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/envision-vfx-private-limited/U72500PN2022PTC210660",
+        "https://indianexpress.com/article/entertainment/bollywood/chetak-screen-awards-2026-dhurandhar-wins-best-special-effects-10617179/",
+        "https://www.animationxpress.com/latest-news/exclusive-6000-shots-zero-room-for-error-dhruti-ranjan-sahoo-breaks-down-the-high-stakes-vfx-of-dhurandhar/"
+      ],
+      "notes": "One of five core partner VFX studios on Dhurandhar and Dhurandhar: The Revenge (2025–26)."
+    },
+    {
+      "company_name": "Spellbound Visual Effects & Animation Private Limited",
+      "brand_or_dba": "Spellbound VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Tamil / Kollywood"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (Dinesh Anbazhagan & Jaikishan Hariram)",
+      "key_subsidiaries_or_brands": [
+        "Spellbound VFX"
+      ],
+      "business_summary": "Chennai-based VFX outsourcing studio specializing in compositing, matchmove, paint/prep, and high-definition rotoscopy for global studios and domestic cinema.",
+      "notable_credits_or_scale": "CIN U74999TN2015PTC102447 (inc. Oct 5, 2015); FY25 revenue INR 12.53 Cr (-18.24% YoY); ~165 EPFO staff; Guindy/Ekkaduthangal, Chennai.",
+      "website": "https://spellboundvfx.com/",
+      "source_urls": [
+        "https://spellboundvfx.com/",
+        "https://www.thecompanycheck.com/company/spellbound-visual-effects-animation-private-limited/U74999TN2015PTC102447"
+      ],
+      "notes": "Active Chennai VFX service vendor."
+    },
+    {
+      "company_name": "Labyrinth Cinematic Solutions",
+      "brand_or_dba": "Labyrinth Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Telugu / Tollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (co-founders Sid Jayakar & Shauharat Mehta)",
+      "key_subsidiaries_or_brands": [
+        "Labyrinth Cinematic Solutions"
+      ],
+      "business_summary": "Andheri West, Mumbai full-service visual effects company providing on-set supervision, compositing, and digital environments across Bollywood, pan-India epics, and Hollywood films/series.",
+      "notable_credits_or_scale": "Est. 2008/2017; credits include Kalki 2898 AD (2024), Sitaare Zameen Par (2025), Sacred Games, Crakk (2024), John Wick: Chapter 3, Lion, Stranger Things.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+        "https://grokipedia.com/page/Sid_Jayakar",
+        "https://www.youtube.com/watch?v=gNAjUNt15cE"
+      ],
+      "notes": "Co-founder Sid Jayakar is a VES Award-winning supervisor; served as VFX Creative Head on Kalki 2898 AD."
+    },
+    {
+      "company_name": "Mihira Visual Labs",
+      "brand_or_dba": "Mihira Visual Labs / A&M MoCap Lab JV",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities",
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Pan-India",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Shobu Yarlagadda (Arka Media Works promoter group)",
+      "key_subsidiaries_or_brands": [
+        "Mihira Visual Labs",
+        "A&M MoCap Lab (JV w/ Annapurna Studios & Animatrik)"
+      ],
+      "business_summary": "Research-driven CGI, AI/ML, animation, and VFX lab launched in 2024 by Baahubali producer Shobu Yarlagadda; co-built India's largest motion-capture stage (A&M MoCap Lab) with Annapurna Studios and Animatrik Film Design.",
+      "notable_credits_or_scale": "A&M MoCap Lab (60x40x30 ft, 60+ Vicon Valkyrie VK26 cameras, Unreal Engine live preview) operational mid-2025, formally inaugurated Feb 25, 2026 by SS Rajamouli for Varanasi (25-min MoCap sequence) & Baahubali: The Eternal War.",
+      "website": "",
+      "source_urls": [
+        "https://www.thehindu.com/entertainment/movies/heres-where-ss-rajamoulis-team-filmed-motion-capture-sequences-for-varanasi/article70694276.ece",
+        "https://en.wikipedia.org/wiki/Varanasi_(film)",
+        "https://inc42.com/company/mihira-visual-labs/latest/"
+      ],
+      "notes": "Standalone entity distinct from Arka Media Works and Annapurna Studios (both in Wave 2A unlisted_telugu_tamil.json)."
+    },
+    {
+      "company_name": "Astra Studios",
+      "brand_or_dba": "Astra Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Kannada / Sandalwood",
+        "Pan-India",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Hombale Films (strategic backer; Founder/CBO RK Chand)",
+      "key_subsidiaries_or_brands": [
+        "Astra Studios"
+      ],
+      "business_summary": "Next-generation creative-tech, VFX, animation, immersive, and Gen-AI/ML studio launched at Brigade Tech Park, Whitefield, Bengaluru with backing from Hombale Films and veteran talent from MPC, The Mill, and Technicolor India.",
+      "notable_credits_or_scale": "Recruited senior artists displaced by Feb 2025 Technicolor India closure; showcased at VAM Summit 2026 on VFX business & ethics panel.",
+      "website": "https://theastrastudios.com/",
+      "source_urls": [
+        "https://theastrastudios.com/",
+        "https://event.animationxpress.com/vam/"
+      ],
+      "notes": "Distinct VFX/tech venture backed by Hombale Films (parent film banner covered in Wave 2A unlisted_malayalam_kannada.json)."
+    },
+    {
+      "company_name": "WRC Studios LLP",
+      "brand_or_dba": "WRC Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Head of Production Samridhi Khurana)",
+      "key_subsidiaries_or_brands": [
+        "WRC Studios"
+      ],
+      "business_summary": "Mumbai visual effects, colour grading, editing, and visual promotions studio servicing theatrical features, OTT originals, and advertising.",
+      "notable_credits_or_scale": "Delivered ~700 VFX shots for Bhooth Bangla (2026); featured on The Content Hub x VFX & More Summit 2026.",
+      "website": "https://wrcstudios.in/",
+      "source_urls": [
+        "https://wrcstudios.in/",
+        "https://wrcstudios.in/press",
+        "https://www.thecontenthub.in/"
+      ],
+      "notes": "Active boutique Mumbai VFX studio."
+    },
+    {
+      "company_name": "Capsule VFX (OPC) Private Limited",
+      "brand_or_dba": "Capsule VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Nitesh Kumar; VFX Supervisor Niraj Sinha)",
+      "key_subsidiaries_or_brands": [
+        "Capsule VFX"
+      ],
+      "business_summary": "Goregaon East, Mumbai visual effects studio providing digital compositing, CGI, and VFX supervision for Bollywood films and web series.",
+      "notable_credits_or_scale": "CIN U72900MH2017OPC292717 (inc. Mar 20, 2017); FY25 revenue INR 1.79 Cr (-14% YoY); featured at The Content Hub 2026.",
+      "website": "",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/capsule-vfx-opc-private-limited/__VQOfn0neTVp5GnOEHYRN0Ip5P7XoH84Vc5jgeRG_fYE",
+        "https://www.zaubacorp.com/CAPSULE-VFX-OPC-PRIVATE-LIMITED-U72900MH2017OPC292717",
+        "https://www.thecontenthub.in/"
+      ],
+      "notes": "Active One Person Company registered at Royal Palms, Goregaon East, Mumbai."
+    },
+    {
+      "company_name": "VFX Pick Studio Private Limited",
+      "brand_or_dba": "VFXPick / VFX Pick",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Tamil / Kollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (Head of Production Praveen Kumar)",
+      "key_subsidiaries_or_brands": [
+        "VFXPICK Studio"
+      ],
+      "business_summary": "Post-production visual effects outsourcing house offering roto, matchmove, prep, compositing, simulation, matte painting, and pre-visualization for films, commercials, and games.",
+      "notable_credits_or_scale": "Actively hiring VFX roto and matchmove artists in Chennai (2026–27 campus placements); Head of Production serves on VES India Board of Managers.",
+      "website": "https://vfxpick.com/about-us/",
+      "source_urls": [
+        "https://vfxpick.com/about-us/",
+        "https://davincimediacollege.com/course/b-sc-visual-effects-vfx/",
+        "https://www.goodfirms.co/animation-multimedia/animation?sort_by=matrix&page=26"
+      ],
+      "notes": "Active Chennai VFX service studio."
+    },
+    {
+      "company_name": "Ek Number Studios",
+      "brand_or_dba": "Ek Number Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Founder & CEO Vrushank Joshi)",
+      "key_subsidiaries_or_brands": [
+        "Ek Number Studios"
+      ],
+      "business_summary": "Mumbai VFX, compositing, title design, and broadcast-grade motion graphics studio serving films, OTT platforms, and global brands.",
+      "notable_credits_or_scale": "Featured on The Content Hub x VFX & More Summit 2026 VFX entrepreneurship panel.",
+      "website": "https://www.eknumberstudios.com/",
+      "source_urls": [
+        "https://www.eknumberstudios.com/",
+        "https://www.thecontenthub.in/"
+      ],
+      "notes": "Active boutique Mumbai studio."
+    },
+    {
+      "company_name": "Plexus Motion",
+      "brand_or_dba": "Plexus Motion Pictures",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Malayalam / Mollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Vijesh Rajan & Yashoda Parthasarthy)",
+      "key_subsidiaries_or_brands": [
+        "Plexus"
+      ],
+      "business_summary": "Mumbai motion-design, title-sequence, and VFX lab creating main-title design, trailer graphics, and visual effects for streaming originals, feature films, and commercials.",
+      "notable_credits_or_scale": "Designed title sequences for Netflix's Sacred Games (2018), Solo (SXSW 2018 nominee), and Guilty (Kyoorius Blue Elephant); advisory member Animation & More Summit 2026.",
+      "website": "https://www.youtube.com/c/PlexusMotionPictures/about",
+      "source_urls": [
+        "https://www.youtube.com/c/PlexusMotionPictures/about",
+        "https://www.animationandmoresummit.com/"
+      ],
+      "notes": "Active Mumbai design-led VFX house."
+    },
+    {
+      "company_name": "Studio Blo",
+      "brand_or_dba": "Studio Blo",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Co-Founder & CEO Dipankar Mukherjee)",
+      "key_subsidiaries_or_brands": [
+        "Kubrick",
+        "Faimous",
+        "Grid",
+        "Fat Pixel"
+      ],
+      "business_summary": "AI-native filmmaking lab and hybrid VFX studio building proprietary generative-AI production tools (script-to-film, licensed celebrity cloning, performance capture, and pixel restoration) for films and brand campaigns.",
+      "notable_credits_or_scale": "Produced hybrid AI film directed by Karan Malhotra (Dec 2026), Punjab Kings IPL 2027 squad AI film (Dec 2026), and Almost Gods x FILA campaign; featured at The Content Hub 2026.",
+      "website": "https://www.studioblo.com/",
+      "source_urls": [
+        "https://www.studioblo.com/",
+        "https://www.adgully.com/post/25256/studio-blo-and-punjab-kings-bring-ai-powered-storytelling-to-the-world-of-sport",
+        "https://www.thecontenthub.in/"
+      ],
+      "notes": "Representative of India's 2025–26 wave of AI-native VFX/filmmaking labs."
+    },
+    {
+      "company_name": "LittleBlackStar Visual Effects Private Limited",
+      "brand_or_dba": "LittleBlackStar VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Guntur, Andhra Pradesh",
+      "parent_or_group": "Independent (Co-Founder Meghana Tirumalasetty)",
+      "key_subsidiaries_or_brands": [
+        "LittleBlackStar VFX"
+      ],
+      "business_summary": "Andhra Pradesh/Hyderabad-region visual effects and animation service studio serving Telugu and international entertainment clients.",
+      "notable_credits_or_scale": "Featured on VAM Summit 2026 panel ('The Business & Ethics of VFX Today').",
+      "website": "",
+      "source_urls": [
+        "https://event.animationxpress.com/vam/",
+        "https://www.justdial.com/Guntur/Littleblackstar-Visual-Effects-Pvt-Ltd-Autonagar-Mangalagiri/9999PX863-X863-210921024742-D4Q9_BZDET"
+      ],
+      "notes": "Located Autonagar-Mangalagiri, Guntur (Amaravati region); active 2026."
+    },
+    {
+      "company_name": "Srushti VFX",
+      "brand_or_dba": "Srushti VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Srushti VFX"
+      ],
+      "business_summary": "Madhapur, Hyderabad digital visual effects and CGI studio contributing digital battle sequences, compositing, and animated content for Telugu cinema.",
+      "notable_credits_or_scale": "Credited on SS Rajamouli's Baahubali: The Beginning (2015) war sequence CGI alongside Firefly and Makuta.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning",
+        "https://www.justdial.com/Hyderabad/Srushti-Vfx-Madhapur/040PXX40-XX40-171223200848-A6I2_BZDET"
+      ],
+      "notes": "Active regional Telugu VFX vendor in Madhapur/HITEC City."
+    },
+    {
+      "company_name": "Vertex Volt",
+      "brand_or_dba": "Vertex Volt / Vertex School",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Television / OTT"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (founded by producer Nikhil Sinha)",
+      "key_subsidiaries_or_brands": [
+        "Vertex Volt",
+        "Vertex School"
+      ],
+      "business_summary": "Andheri West, Mumbai VFX and animation house delivering matte painting, wire removal, 2D/3D compositing, and heavy-VFX mythological television and film graphics.",
+      "notable_credits_or_scale": "Launched 2011 for Devon Ke Dev... Mahadev; expanded into Chandrakanta and ongoing Indian film/TV/OTT VFX projects.",
+      "website": "",
+      "source_urls": [
+        "https://indiantelevision.com/news-headline/chandranandini-vfx-creator-nikhil-sinha-steps-into-training-starts-vertex-school-170419/",
+        "https://www.framemakerzzz.com/top-vfx-studios-in-mumbai/"
+      ],
+      "notes": "Long-standing Mumbai TV/film VFX shop."
+    },
+    {
+      "company_name": "Justvfx Studios Private Limited",
+      "brand_or_dba": "Justvfx Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Justvfx Studios"
+      ],
+      "business_summary": "Hyderabad-based visual effects studio and VFX pipeline services provider working across regional Indian and international film projects.",
+      "notable_credits_or_scale": "FY24 revenue INR 9.24 Cr (-49% YoY per The Company Check peer benchmark).",
+      "website": "https://justvfxstudios.com",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/double-barrel-communications-private-limited/U74900DL2014PTC272480",
+        "https://revenuebase.ai/companies/visual-effects-companies/india"
+      ],
+      "notes": "Verified active FY24–26 revenue/HQ record."
+    },
+    {
+      "company_name": "Bhoomi Creative Works Private Limited",
+      "brand_or_dba": "Bhoomi Creative Works",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent (Anil Rao Yadagiri & Rani Maryada)",
+      "key_subsidiaries_or_brands": [
+        "Bhoomi Creative Works"
+      ],
+      "business_summary": "Hyderabad creative production, visual effects, and post-production studio incorporated in 2022.",
+      "notable_credits_or_scale": "CIN U92419TG2022PTC160883 (inc. Mar 24, 2022); FY24 revenue INR 12.06 Cr (+130% YoY).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/bhoomi-creative-works-private-limited/U92419TG2022PTC160883"
+      ],
+      "notes": "Rapidly scaled post-2022 Hyderabad studio in Yella Reddy Guda."
+    },
+    {
+      "company_name": "Post Busters Media Labs Private Limited",
+      "brand_or_dba": "Post Office Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Post Busters Media Labs Pvt Ltd)",
+      "key_subsidiaries_or_brands": [
+        "Post Office Studios"
+      ],
+      "business_summary": "Worli, Mumbai design, animation, VFX, and immersive-experience studio creating title sequences, motion design, and CGI storytelling for streaming, brands, and entertainment.",
+      "notable_credits_or_scale": "Located Nehru Centre, Worli, Mumbai; copyright active through 2025–26.",
+      "website": "https://www.postofficestudios.com/",
+      "source_urls": [
+        "https://www.postofficestudios.com/"
+      ],
+      "notes": "Legal entity: Post Busters Media Labs Private Limited."
+    },
+    {
+      "company_name": "Vensat Tech Services Private Limited",
+      "brand_or_dba": "VenSat / Vensat Tech",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Tamil / Kollywood",
+        "Telugu / Tollywood",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent (co-founder Satyanarayana Mudunuri; historical RMW/IndoUS tie-up)",
+      "key_subsidiaries_or_brands": [
+        "VenSat America (historical)",
+        "Vensat Chennai & Hyderabad"
+      ],
+      "business_summary": "Animation, visual effects, and 2D-to-3D stereo conversion services studio operating in Hyderabad and Chennai, historically partnered with Reliance MediaWorks and Annapurna Studios.",
+      "notable_credits_or_scale": "Est. 2010; early credits on blockbuster Indian films including Dabangg, Enthiran (Robo), Bodyguard, and Ra.One.",
+      "website": "",
+      "source_urls": [
+        "https://www.techcircle.in/2011/12/01/reliance-mediaworks-ties-up-with-vensat-to-expand-services/",
+        "https://www.awn.com/tag/india?page=2",
+        "https://www.justdial.com/Hyderabad/Vensat-Tech-Services-PVT-LTD-Jubilee-Hills/040PXX40-XX40-100604143951-Z1A3_BZDET"
+      ],
+      "notes": "Jubilee Hills, Hyderabad; historic milestone firm in South Indian stereo/VFX outsourcing."
+    },
+    {
+      "company_name": "Tau Films India Private Limited",
+      "brand_or_dba": "Tau Films India",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Telugu / Tollywood"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Tau Films LLC (private, USA/Global)",
+      "key_subsidiaries_or_brands": [
+        "Tau Films India"
+      ],
+      "business_summary": "Indian operating arm of visual effects studio Tau Films (founded by former Rhythm & Hues veterans), known for creature animation, modeling, prelighting, and CG work on Indian and international tentpoles.",
+      "notable_credits_or_scale": "CIN U92490MH2016PTC285528 (inc. Sep 5, 2016); FY23 revenue INR 8.73 Cr (+6% YoY), ~25 EPFO staff (Hyderabad GSTIN active); credited for CGI bison in Baahubali: The Beginning.",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/tau-films-india-private-limited/U92490MH2016PTC285528",
+        "https://en.wikipedia.org/wiki/Baahubali:_The_Beginning"
+      ],
+      "notes": "Registered ROC Mumbai with active Telangana/Hyderabad GSTIN."
+    },
+    {
+      "company_name": "Lorven Studios Private Limited",
+      "brand_or_dba": "Lorven Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Tamil / Kollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Lorven Studios"
+      ],
+      "business_summary": "Chennai-incorporated visual effects and media production studio delivering digital post-production and VFX services.",
+      "notable_credits_or_scale": "CIN U92490TN2022PTC152631 (inc. May 27, 2022); FY25 revenue INR 5.16 Cr (-10% YoY).",
+      "website": "",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/lorven-studios-private-limited/__TQ5G7M2RGoFTMn98jNjJt9Pe7Ig2txDGAnHqcMP62Fo"
+      ],
+      "notes": "Active ROC Chennai entity."
+    },
+    {
+      "company_name": "White Apple LLP",
+      "brand_or_dba": "White Apple",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Founder & MD Rajeev Rastogi)",
+      "key_subsidiaries_or_brands": [
+        "White Apple"
+      ],
+      "business_summary": "Mumbai visual effects studio specializing in roto, paint, AI-assisted prep, and VFX compositing for Indian and international productions.",
+      "notable_credits_or_scale": "Featured on The Content Hub x VFX & More Summit 2026 'State of Play in Indian VFX Industry' panel; actively hiring VFX/AI artists (2026).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecontenthub.in/prevent.php",
+        "https://animationandvfxjobs.com/vfx-artist-roto-paint-ai-prod-co-ordinator-jobs-mumbai/"
+      ],
+      "notes": "Active Mumbai mid-tier VFX house."
+    },
+    {
+      "company_name": "Xeon VFX Studios",
+      "brand_or_dba": "Xeon VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Xeon VFX"
+      ],
+      "business_summary": "Goregaon East (Royal Palms), Mumbai outsourcing studio providing VFX, stereoscopic 3D conversion, and animation services to film production and media houses.",
+      "notable_credits_or_scale": "Reports 100+ VFX projects delivered over a 10-year span.",
+      "website": "",
+      "source_urls": [
+        "https://dreamengine.in/the-top-10-vfx-studios-in-mumbai/"
+      ],
+      "notes": "Independent Mumbai VFX/stereo vendor."
+    },
+    {
+      "company_name": "Pixel Digital Studios",
+      "brand_or_dba": "Pixel Digital Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Pixel Digital Studios"
+      ],
+      "business_summary": "Andheri West, Mumbai visual effects, 3D animation, DI, and commercial post-production house serving Indian and overseas production clients.",
+      "notable_credits_or_scale": "Located Nimbus Center, Off Link Road, Andheri West, Mumbai.",
+      "website": "",
+      "source_urls": [
+        "https://dreamengine.in/the-top-10-vfx-studios-in-mumbai/"
+      ],
+      "notes": "Active Mumbai VFX/DI shop."
+    },
+    {
+      "company_name": "After Studios",
+      "brand_or_dba": "After Studios Mumbai",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "After Studios"
+      ],
+      "business_summary": "Mumbai post-production house delivering digital intermediates, colour grading, visual effects, and online editorial services for Hindi films and advertising.",
+      "notable_credits_or_scale": "Operates international-talent DI/VFX suites in Mumbai.",
+      "website": "",
+      "source_urls": [
+        "https://postperspective.com/colorist-chat/"
+      ],
+      "notes": "Mumbai DI + VFX boutique."
+    },
+    {
+      "company_name": "Prana Studios Private Limited",
+      "brand_or_dba": "Prana Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Insolvent/CIRP",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Prana Studios, Inc. (backed historically by Reliance Industries & Mahindra Group)",
+      "key_subsidiaries_or_brands": [
+        "Prana Studios Mumbai",
+        "Rhythm & Hues Studios (2013–2020 affiliate)"
+      ],
+      "business_summary": "Once-flagship Indo-US 3D feature animation and VFX studio that produced Disney's Tinker Bell & Planes series and acquired bankrupt Rhythm & Hues in 2013 before collapsing and entering liquidation.",
+      "notable_credits_or_scale": "CIN U92199MH2001PTC130974 (inc. 2001); historically 500–800 staff in Goregaon/Malad East, Mumbai; credits: Planes: Fire & Rescue, Tinker Bell, Transformers: Dark of the Moon, Thor: The Dark World.",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/prana-studios-private-limited/U92199MH2001PTC130974",
+        "https://en.wikipedia.org/wiki/Prana_Studios",
+        "https://www.latimes.com/entertainment/envelope/la-xpm-2013-mar-29-la-et-ct-rhythm-hues-prana-20130329-story.html"
+      ],
+      "notes": "2026 STATUS: Under Liquidation (confirmed Dec 2026 registry status); Goregaon East facility closed down. Alumni founded 88 Pictures and other leading Indian studios."
+    },
+    {
+      "company_name": "Pixion Media Private Limited",
+      "brand_or_dba": "Pixion VFX / Century Communications Group",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Insolvent/CIRP",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Century Communications / P.K. Tewari Group (former)",
+      "key_subsidiaries_or_brands": [
+        "Pixion",
+        "Pearl Vision Pvt Ltd (sister)"
+      ],
+      "business_summary": "Defunct/liquidating Mumbai visual effects and post-production company from the Century Communications group, once a prominent Bollywood VFX house before bank-loan fraud investigations and liquidation.",
+      "notable_credits_or_scale": "In Jan 2025, Enforcement Directorate (ED) restored ~INR 100 Cr of attached PMLA assets to the liquidator of Pixion Media Pvt Ltd and Pearl Vision Pvt Ltd on behalf of creditor banks.",
+      "website": "",
+      "source_urls": [
+        "https://enforcementdirectorate.gov.in/media/press-release-documents/e51cac57-e598-4d91-b27c-b44a1de08f04_Press%20Release%20Pixion%20media%20restoration%2030012025%202.pdf"
+      ],
+      "notes": "2025–2026 STATUS: Under Liquidation; ED asset restoration milestone Jan 30, 2025."
+    },
+    {
+      "company_name": "Green Gold Animation Private Limited",
+      "brand_or_dba": "Green Gold Animation / Chhota Bheem",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production & Distribution",
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Independent (Founder & MD Rajiv Chilaka)",
+      "key_subsidiaries_or_brands": [
+        "Chhota Bheem",
+        "Mighty Little Bheem",
+        "Green Gold Studios Pvt Ltd",
+        "Green Gold Stores"
+      ],
+      "business_summary": "India's largest homegrown IP-led animation studio, creating, producing, and licensing hit animated franchises, theatrical films, Netflix originals, retail merchandise, and digital content.",
+      "notable_credits_or_scale": "CIN U92114TG2004PTC042718 (inc. Feb 23, 2004); FY25 revenue INR 131 Cr (+13% YoY), 371 staff (Aug 2025); Dec 2025 reported seeking INR 250 Cr growth funding at INR 800 Cr valuation.",
+      "website": "https://www.greengold.tv/",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/green-gold-animation-private-limited/__Qxgk4W1XAX1DjkFocEXpv4PPLOLgQvZ5qngnxbjBXmM",
+        "https://m.economictimes.com/industry/media/entertainment/chhota-bheem-maker-seeks-to-raise-rs-250-cr-at-rs-800-cr-tag/articleshow/125726633.cms",
+        "https://www.tofler.in/green-gold-animation-private-limited/company/U92114TG2004PTC042718"
+      ],
+      "notes": "Gachibowli, Hyderabad; sister entity Green Gold Studios Pvt Ltd (CIN U92120TG2013PTC089497)."
+    },
+    {
+      "company_name": "Cosmos Maya India Private Limited",
+      "brand_or_dba": "Cosmos-Maya / WowKidz",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production",
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "NewQuest Capital Partners (TPG NewQuest majority; founded by Ketan Mehta & Deepa Sahi)",
+      "key_subsidiaries_or_brands": [
+        "Motu Patlu",
+        "WowKidz",
+        "Maya Digital Studios (acquired 2017)",
+        "Selfie with Bajrangi",
+        "Titoo"
+      ],
+      "business_summary": "One of Asia's largest IP-led animation studios producing 2D/3D television and streaming series, operating the massive WowKidz YouTube kids network, and providing animation/VFX services worldwide.",
+      "notable_credits_or_scale": "CIN U93000MH2011PTC212553 (inc. Jan 20, 2011); FY25 operating revenue INR 1–100 Cr band (active; AGM Sep 29, 2025); NewQuest took majority stake Jun 2021 at >$90M valuation; WowKidz 76M+ YouTube subscribers (2026).",
+      "website": "https://cosmos-maya.com/about-us/",
+      "source_urls": [
+        "https://www.tofler.in/cosmos-maya-india-private-limited/company/U93000MH2011PTC212553",
+        "https://www.animationmagazine.net/2021/06/intl-animation-studio-cosmos-maya-acquired-by-newquest-capital/",
+        "https://vitrina.ai/blog/top-animation-companies-mumbai/"
+      ],
+      "notes": "Acquired from KKR-backed Emerald Media by NewQuest Capital Partners (later TPG NewQuest) in Jun 2021. Goregaon East, Mumbai."
+    },
+    {
+      "company_name": "Maya Digital Studios",
+      "brand_or_dba": "Maya Entertainment / Maya Digital Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Acquired",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Hindi / Bollywood",
+        "Animation / Kids"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Cosmos Maya India Private Limited",
+      "key_subsidiaries_or_brands": [
+        "Maya Digital Studios"
+      ],
+      "business_summary": "Pioneer Indian computer-animation, VFX, and stereoscopic 3D conversion studio founded by Ketan Mehta and Deepa Sahi in 1996 (with early investment from Mukta Arts), absorbed into Cosmos-Maya in 2017.",
+      "notable_credits_or_scale": "Founded 1996; acquired Aug 22, 2017 by Cosmos-Maya; formed the production backbone behind Motu Patlu and early Bollywood digital animation.",
+      "website": "https://cosmos-maya.com/about-us/",
+      "source_urls": [
+        "https://pitchbook.com/profiles/company/130174-57",
+        "https://www.verbolabs.com/top-15-animation-studios-in-india/"
+      ],
+      "notes": "Acquired by Cosmos-Maya on Aug 22, 2017; listed as Acquired for historical completeness."
+    },
+    {
+      "company_name": "Xentrix Studios Private Limited",
+      "brand_or_dba": "Xentrix Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Gaming & Interactive"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Independent (Dommallur Shivanna Nandish & Nishita Nandish)",
+      "key_subsidiaries_or_brands": [
+        "Xentrix Studios"
+      ],
+      "business_summary": "Major Bengaluru-headquartered 3D/CGI animation, visual effects, and game-art studio producing high-end episodic series, animated features, and gaming assets for global studios.",
+      "notable_credits_or_scale": "CIN U74900KA2010PTC054156 (inc. Jun 22, 2010); FY25 revenue INR 86.21 Cr (-18.66% YoY), profitable; ~151 EPFO staff (larger flex production base across India).",
+      "website": "https://xentrixstudios.com",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/xentrix-studios-private-limited/U74900KA2010PTC054156",
+        "https://www.verbolabs.com/top-15-animation-studios-in-india/"
+      ],
+      "notes": "Top-tier independent Bengaluru animation house serving Hollywood/streaming clients."
+    },
+    {
+      "company_name": "88 Pictures",
+      "brand_or_dba": "EightyEight Pictures / 88 Pictures",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Founder & CEO Milind D. Shinde; Co-founder Aby John)",
+      "key_subsidiaries_or_brands": [
+        "88 Pictures Mumbai",
+        "88 Pictures Bengaluru",
+        "88 Pictures Toronto",
+        "88 Pictures Hyderabad / Kolkata"
+      ],
+      "business_summary": "Rapidly scaling Indian CG feature-animation and VFX studio founded by DreamWorks veteran Milind D. Shinde, delivering global streaming series, theatrical animated features, and live-action VFX.",
+      "notable_credits_or_scale": "Founded Aug 2016; signed long-term CG partnership with WildBrain (TSX: WILD) on Nov 4, 2026. Credits: Star Wars: Visions Vol. 2, Pushpa 2: The Rule (2024), Fast & Furious Spy Racers Pt 2 (2025), Carmen Sandiego Christmas (Dec 2026), Baahubali: The Eternal War – Part 1 (2027).",
+      "website": "https://88.pictures",
+      "source_urls": [
+        "https://avgcxr.in/stories/wildbrain-keeps-creative-lead-and-production-oversight-in-canada-and-t-7844a3",
+        "https://mib.gov.in/sites/default/files/2025-06/a-studio-called-india_0.pdf",
+        "https://www.animationandmoresummit.com/",
+        "https://us-wiki-collection.fandom.com/wiki/88_Pictures"
+      ],
+      "notes": "Flagship Indian animation studio expanding into Kolkata & Hyderabad alongside Mumbai, Bengaluru, Toronto, and London."
+    },
+    {
+      "company_name": "Motion Philm CGI Private Limited",
+      "brand_or_dba": "philmCGI",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Independent (Anand Shyamji Bhanushali & Arpan Ramesh Gaglani)",
+      "key_subsidiaries_or_brands": [
+        "philmCGI Pune",
+        "philmCGI Mumbai"
+      ],
+      "business_summary": "Award-winning Pune-headquartered animation and VFX studio delivering international 3D animated series, original IP development, and major Indian theatrical visual effects.",
+      "notable_credits_or_scale": "CIN U92412MH2013PTC250231 (inc. Nov 20, 2013); FY26 revenue INR 18.4 Cr (filed Nov 2026). Won FICCI BAF 2026 Best 3D Animation Series – Intl (Piggy Builders), VAM 2026 & Chetak Screen Awards 2026 Best VFX Feature (Dhurandhar).",
+      "website": "",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/motion-philm-cgi-private-limited/__qNdPjEJqkFFUZJbGsL3yhF1B5BQH9A-FZVznSnorPug",
+        "https://ficci.in/press_release_details/5261",
+        "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/",
+        "https://indianexpress.com/article/entertainment/bollywood/chetak-screen-awards-2026-dhurandhar-wins-best-special-effects-10617179/"
+      ],
+      "notes": "Rare dual powerhouse winning both top 2026 animation (Piggy Builders) and live-action VFX (Dhurandhar) awards."
+    },
+    {
+      "company_name": "Zebu Animation Studios Private Limited",
+      "brand_or_dba": "Zebu Animation / Zebu FX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Pan-India"
+      ],
+      "hq_city": "Thiruvananthapuram, Kerala",
+      "parent_or_group": "Independent (Veerendra Patil & Sanjee Krone Gupta)",
+      "key_subsidiaries_or_brands": [
+        "Zebu Animation",
+        "Zebu FX"
+      ],
+      "business_summary": "DPIIT-recognized animation and VFX studio with operations in Thiruvananthapuram and Bengaluru, producing 3D animation, game cinematics, and visual effects for global clients.",
+      "notable_credits_or_scale": "CIN U92419KL2019PTC058066 (inc. May 21, 2019); FY25 revenue INR 33.7 Cr (-20.48% YoY), profitable; ~158 EPFO employees (May 2026). Also operates Zebu FX (VAM Summit 2026).",
+      "website": "https://zebuanimation.com",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/zebu-animation-studios-private-limited/U92419KL2019PTC058066",
+        "https://www.animationandmoresummit.com/",
+        "https://event.animationxpress.com/vam/"
+      ],
+      "notes": "Fast-growing South Indian animation & FX studio."
+    },
+    {
+      "company_name": "Digitoonz Media & Entertainment",
+      "brand_or_dba": "Digitoonz",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Animation / Kids"
+      ],
+      "hq_city": "Noida, Uttar Pradesh",
+      "parent_or_group": "Independent (CEO Vikas Kumar)",
+      "key_subsidiaries_or_brands": [
+        "Digitoonz Noida",
+        "Digitoonz Kolkata",
+        "DGX (JV w/ Citrus Ink Studios)"
+      ],
+      "business_summary": "Noida and Kolkata 2D/3D animation studio specializing in international children's series, co-productions, and streaming features; formed DGX JV with Citrus Ink Studios in late 2024 for VFX, animation, and games.",
+      "notable_credits_or_scale": "Contributed to 12-time Emmy-nominated Tales From Outer Suburbia (Dec 2026, Flying Bark); DreamWorks' Fright Krewe; Atchoo! S2 Italian co-production.",
+      "website": "https://digitoonz.com/latest-buzz/",
+      "source_urls": [
+        "https://digitoonz.com/latest-buzz/",
+        "https://fabric.so/pt/best/animation-delhi"
+      ],
+      "notes": "Leading North/East India international 2D/3D animation studio."
+    },
+    {
+      "company_name": "Hitech Animation Private Limited",
+      "brand_or_dba": "Hi-Tech Animation / HiTech Animation",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Bengali / Tollywood",
+        "Animation / Kids"
+      ],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Independent (Subrata Roy, Saurav Dugar; CEO Ashish Thapar)",
+      "key_subsidiaries_or_brands": [
+        "HiTech Animation Studio",
+        "Zealous Animation Studio Pvt Ltd (subsidiary)"
+      ],
+      "business_summary": "Eastern India's largest commercial animation production studio and training institute in Kolkata, producing 2D/3D animated television series, broadcast packages, and kids' IPs.",
+      "notable_credits_or_scale": "CIN U74999WB2011PTC162350 (inc. May 6, 2011); FY25 revenue INR 29.57 Cr (-15.58% YoY); ~188 EPFO employees.",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/hitech-animation-private-limited/U74999WB2011PTC162350",
+        "https://www.animationandmoresummit.com/"
+      ],
+      "notes": "Operates subsidiary Zealous Animation Studio Private Limited."
+    },
+    {
+      "company_name": "Graphiti Multimedia Private Limited",
+      "brand_or_dba": "Graphiti Studios / Graphiti Multimedia",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Hollywood / Global",
+        "Animation / Kids"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (co-founders Munjal Shroff & Tilakraj Shetty)",
+      "key_subsidiaries_or_brands": [
+        "Graphiti Studios",
+        "Graphiti School of Animation"
+      ],
+      "business_summary": "Veteran Mumbai animation studio established in 1995/1997 producing animated series, original IP, Bollywood VFX, advertising animation, and operating Graphiti School of Animation.",
+      "notable_credits_or_scale": "CIN U99999MH1997PTC108192 (inc. May 23, 1997); FY24 revenue INR 12.21 Cr (+183% YoY), profitable; Andheri West, Mumbai.",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/graphiti-multimedia-private-limited/U99999MH1997PTC108192",
+        "https://www.animationxpress.com/latest-news/ann-awards-2026-honours-indias-animation-trailblazers-with-ram-mohan-arnab-chaudhuri-ramoji-and-digicon6-awards/",
+        "https://vitrina.ai/blog/top-animation-companies-mumbai/"
+      ],
+      "notes": "Founders play key leadership roles in FICCI/ANN Awards ecosystem."
+    },
+    {
+      "company_name": "Vaibhav Studios",
+      "brand_or_dba": "Vaibhav Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Animation / Kids",
+        "Hindi / Bollywood",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Founder Vaibhav Kumaresh)",
+      "key_subsidiaries_or_brands": [
+        "Lamput",
+        "Return of the Jungle"
+      ],
+      "business_summary": "Acclaimed Mumbai boutique 2D, stop-motion, mixed-media, and CGI animation studio creating original series, commercials (Vodafone ZooZoos), and India's self-financed animated feature Return of the Jungle.",
+      "notable_credits_or_scale": "Founded 2003; 2x International Emmy Award nominee for Cartoon Network APAC's Lamput (4 seasons); Return of the Jungle slated 2026.",
+      "website": "https://vaibhavstudios.com/",
+      "source_urls": [
+        "https://vaibhavstudios.com/",
+        "https://vaibhavstudios.com/about/",
+        "https://fabric.so/best/animation-mumbai"
+      ],
+      "notes": "Only Indian animation studio with two International Emmy nominations for an original series (Lamput)."
+    },
+    {
+      "company_name": "Reliance Animation Studios Private Limited",
+      "brand_or_dba": "Reliance Animation (formerly BIG Animation)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Reliance Entertainment Group (Anil Ambani / ADAG)",
+      "key_subsidiaries_or_brands": [
+        "Little Singham",
+        "Little Krishna",
+        "Golmaal Jr.",
+        "Smashing Simmba",
+        "Sammy & Raj",
+        "Reliance Animation Academy"
+      ],
+      "business_summary": "Major IP-driven Indian 2D/3D animation studio with legacy roots in BIG Animation (est. 2005), delivering theatrical animated films, domestic kids' franchises, international Nickelodeon US series, and academy centres.",
+      "notable_credits_or_scale": "CIN U22300MH2020PTC335509 (inc. Jan 6, 2020; legacy BIG Animation (India) Pvt Ltd CIN U92113KA2005PTC036818); 18,000+ minutes across 1,500+ episodes delivered since 2018; Baby Little Singham won Asian Academy Creative Award 2023.",
+      "website": "https://www.relianceanimation.com/",
+      "source_urls": [
+        "https://www.relianceanimation.com/media-releases.php/",
+        "https://www.zaubacorp.com/BIG-ANIMATION-INDIA-PRIVATE-LIMITED-U92113KA2005PTC036818",
+        "https://www.zaubacorp.com/RELIANCE-ANIMATION-STUDIOS-PRIVATE-LIMITED-U22300MH2020PTC335509"
+      ],
+      "notes": "Sister company of Reliance Entertainment Studios Pvt Ltd (in Wave 2A unlisted_bollywood_national.json). Active academy & IP licensing across Pune, Kolhapur, Satara, Mumbai."
+    },
+    {
+      "company_name": "Studio56 Animation & VFX",
+      "brand_or_dba": "Studio56 Animation",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hollywood / Global",
+        "Animation / Kids"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Independent (Sriram Chandrasekaran & Gauri Sriram)",
+      "key_subsidiaries_or_brands": [
+        "Studio56"
+      ],
+      "business_summary": "Bengaluru-based international 3D animation, design, and VFX studio co-producing and servicing global children's animated television series and original IP.",
+      "notable_credits_or_scale": "Founded 2011; credits include 100% Wolf and Mia & Me; featured on Animation & More Summit 2026 advisory & IP panel.",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/",
+        "https://animationandmoresummit.com/2024/"
+      ],
+      "notes": "Active Bengaluru international animation service & IP studio."
+    },
+    {
+      "company_name": "Graphic India",
+      "brand_or_dba": "Graphic India",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production",
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Hindi / Bollywood",
+        "Animation / Kids"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Independent (Sharad Devarajan; backed by The Chernin Group)",
+      "key_subsidiaries_or_brands": [
+        "The Legend of Hanuman",
+        "Baahubali: The Lost Legends",
+        "Toonsutra"
+      ],
+      "business_summary": "Character-entertainment and animation IP powerhouse creating Indian mythological and superhero animated series, comics, webtoons, and upcoming theatrical animated features.",
+      "notable_credits_or_scale": "The Legend of Hanuman S6 reached 15.2M viewers on JioHotstar (ranked #6 on Ormax Top 50 Streaming Originals 2025; all 6 seasons topped Ormax charts). Announced animated feature Shiva: The Adiyogi with Sadhguru.",
+      "website": "",
+      "source_urls": [
+        "https://m.economictimes.com/industry/media/entertainment/graphic-indias-the-legend-of-hanuman-tops-ormax-charts-with-5-8-million-views/articleshow/120301543.cms",
+        "https://www.livemint.com/focus/the-legend-of-hanuman-season-6-ranks-6-on-ormax-s-top-50-streaming-originals-in-india-11754578958393.html",
+        "https://www.cartoonbrew.com/location/india"
+      ],
+      "notes": "Breakout leader of India's adult/young-adult mythological animation boom."
+    },
+    {
+      "company_name": "PowerKids Entertainment",
+      "brand_or_dba": "PowerKids Entertainment (DQE IP successor)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production & Distribution"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Hollywood / Global",
+        "Animation / Kids"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "PowerKids Entertainment (Singapore) Pte. Ltd. (CEO Manoj Mishra)",
+      "key_subsidiaries_or_brands": [
+        "Little Mowgli",
+        "The Jungle Book (legacy IP rights)",
+        "Peter Pan (legacy IP)"
+      ],
+      "business_summary": "Kids animation studio, IP manager, and distributor operating from Singapore and India; acquired security/IP rights tied to insolvent DQ Entertainment group and produces new 3D animated series.",
+      "notable_credits_or_scale": "Won FICCI BAF Awards 2026 Best 3D Animation Series – Indian for Little Mowgli (Rumble in the Jungle); active on Animation & More Summit 2026 advisory.",
+      "website": "",
+      "source_urls": [
+        "https://ficci.in/press_release_details/5261",
+        "https://www.simmons-simmons.com/en/publications/clq6nh2kx0036u22w5hdpnoy9/high-court-decision-in-dq-entertainment-ltd-by-mr-justice-sanfey",
+        "https://www.animationandmoresummit.com/"
+      ],
+      "notes": "Distinct active entity from insolvent/listed DQ Entertainment (International) Ltd (BSE: 533176 / NSE: DQE, placed in excluded_candidates)."
+    },
+    {
+      "company_name": "Charuvi Design Labs Private Limited",
+      "brand_or_dba": "CDL / Charuvi Design Labs",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Pan-India",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Gurugram, Haryana",
+      "parent_or_group": "Independent (Founder Charuvi P. Singhal)",
+      "key_subsidiaries_or_brands": [
+        "CDL",
+        "Shri Hanuman Chalisa 3D",
+        "Narasimha Awakens"
+      ],
+      "business_summary": "Multidisciplinary 3D animation, fine-art, and immersive installation studio known for mythological animated films and monumental museum/projection-mapping experiences.",
+      "notable_credits_or_scale": "CIN U92400HR2009PTC038867 (inc. Mar 9, 2009); credits: Shri Hanuman Chalisa 3D, The Legend of Hanuman co-dev legacy, Legends of the Ramayana with Amish, Narasimha Awakens (2025), National Maritime Heritage Museum Lothal; clients incl. Epic Games, Cartoon Network.",
+      "website": "",
+      "source_urls": [
+        "https://www.zaubacorp.com/CHARUVI-DESIGN-LABS-PRIVATE-LIMITED-U92400HR2009PTC038867",
+        "https://fabric.so/pt/best/animation-delhi",
+        "https://www.anu.edu.in/faculty/charuvi-agrawal/"
+      ],
+      "notes": "Located Udyog Vihar Phase V, Gurugram (Delhi NCR)."
+    },
+    {
+      "company_name": "Studio Eeksaurus",
+      "brand_or_dba": "Studio Eeksaurus India",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Commercials / Brand Content",
+        "Pan-India",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Founder Suresh Eriyat)",
+      "key_subsidiaries_or_brands": [
+        "Studio Eeksaurus",
+        "Studio Eeksaurus Foundation (CIN U88900MH2025NPL460592)"
+      ],
+      "business_summary": "Award-winning auteur animation and live-action film production studio in Santacruz East, Mumbai known for hand-crafted 2D, stop-motion, and mixed-media short films and advertising.",
+      "notable_credits_or_scale": "Won One Show Gold Pencil & Spikes Asia Gold 2026 for Desi Oon; #1 Indian production company at The One Show 2026 (#36 globally).",
+      "website": "",
+      "source_urls": [
+        "https://1stdecember.com/blog/best-ad-film-production-houses-india",
+        "https://www.designinindia.net/resources/industry/firms/animation-design.html",
+        "https://www.zaubacorp.com/STUDIO-EEKSAURUS-FOUNDATION-U88900MH2025NPL460592"
+      ],
+      "notes": "Sister non-profit Studio Eeksaurus Foundation incorporated Nov 10, 2025."
+    },
+    {
+      "company_name": "Ssoftoons Entertainment Media LLP",
+      "brand_or_dba": "Ssoftoons / Ssoftoons OTT",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Bengali / Tollywood",
+        "Hindi / Bollywood",
+        "Animation / Kids"
+      ],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Independent (Sourav Mondal & Hansa Mondal)",
+      "key_subsidiaries_or_brands": [
+        "Ssoftoons Animation Bangla",
+        "Ssoftoons App / OTT",
+        "Ssoftoons Private Limited",
+        "Ssoftoons Animation Institute"
+      ],
+      "business_summary": "Eastern India regional-language 2D animation studio producing high-volume Bengali and Hindi folklore, comedy, and kids cartoons, plus its own dedicated Ssoftoons OTT platform and training institute.",
+      "notable_credits_or_scale": "LLPIN AAC-5049 (inc. Jul 25, 2014; origins 2001 in Howrah; sister co. Ssoftoons Pvt Ltd CIN U22300WB2021PTC242357); launched Ssoftoons App & OTT platform.",
+      "website": "https://www.ssoftoons.com/",
+      "source_urls": [
+        "https://www.zaubacorp.com/SSOFTOONS-ENTERTAINMENT-MEDIA-LLP-AAC-5049",
+        "https://www.ssoftoons.com/",
+        "https://www.animationxpress.com/article/",
+        "https://www.animationandmoresummit.com/"
+      ],
+      "notes": "One of India's biggest Bengali/Hindi digital-native kids animation networks."
+    },
+    {
+      "company_name": "Wackytoon Studio Private Limited",
+      "brand_or_dba": "Wackytoon Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Independent (CEO Niloy Kanti Biswas)",
+      "key_subsidiaries_or_brands": [
+        "Wackytoon Studio"
+      ],
+      "business_summary": "Kolkata-based 2D and digital animation studio founded in Oct 2012 delivering television series, original IP, and service animation for domestic and international broadcasters.",
+      "notable_credits_or_scale": "51–200 employees (RevenueBase 2026); CEO Niloy Kanti Biswas serves on Animation & More Summit 2026 advisory board.",
+      "website": "",
+      "source_urls": [
+        "https://revenuebase.ai/companies/animated-presentation-studios/india",
+        "https://www.animationandmoresummit.com/"
+      ],
+      "notes": "Active Kolkata mid-sized animation studio."
+    },
+    {
+      "company_name": "Prayan Animation Studio Private Limited",
+      "brand_or_dba": "Prayan Animation",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Hollywood / Global",
+        "Animation / Kids"
+      ],
+      "hq_city": "Thiruvananthapuram, Kerala",
+      "parent_or_group": "Independent (Co-founder & CEO Vinayan V.)",
+      "key_subsidiaries_or_brands": [
+        "Prayan Animation"
+      ],
+      "business_summary": "Thiruvananthapuram-based 2D/3D animation, storyboarding, and kids-content production house serving broadcasters, educational publishers, and global animation clients.",
+      "notable_credits_or_scale": "14+ years operating history; featured at Animation & More Summit 2025 & RevenueBase top 25 Indian animated studios (2026).",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/2025/option2.html",
+        "https://revenuebase.ai/companies/animated-studios/india"
+      ],
+      "notes": "Part of Kerala's Technopark/Trivandrum animation cluster."
+    },
+    {
+      "company_name": "Vismayasmax Animations Academy and Studios Private Limited",
+      "brand_or_dba": "VismayasMax Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Malayalam / Mollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Thiruvananthapuram, Kerala",
+      "parent_or_group": "Mohanlal Group (historical founder Shri Mohanlal)",
+      "key_subsidiaries_or_brands": [
+        "VismayasMax Studio",
+        "VismayasMax Academy"
+      ],
+      "business_summary": "Trivandrum animation, feature-film VFX, motion capture, and post-production studio founded in 2004 with an affiliated B.Sc./M.Sc. Animation & VFX academy.",
+      "notable_credits_or_scale": "CIN U74110KL2007PTC021499 (inc. 2007; studio est. 2004); Vellayambalam, Thiruvananthapuram; provides green/blue screen compositing, set extensions, MoCap, and camera unit support.",
+      "website": "https://vismayasmax.com/",
+      "source_urls": [
+        "https://vismayasmax.com/movies/",
+        "https://www.zaubacorp.com/VISMAYASMAX-ANIMATIONS-ACADEMY-AND-STUDIOS-PRIVATE-LIMITED-U74110KL2007PTC021499"
+      ],
+      "notes": "Well-known Kerala animation/VFX studio + academy."
+    },
+    {
+      "company_name": "Infobells Interactive Solutions",
+      "brand_or_dba": "Infobells",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids",
+        "Tamil / Kollywood",
+        "Kannada / Sandalwood",
+        "Malayalam / Mollywood"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Independent (Kuber Natarajan & Jayalakshmi Kuber)",
+      "key_subsidiaries_or_brands": [
+        "Infobells 3D Rhymes",
+        "Infobells Books"
+      ],
+      "business_summary": "Bengaluru 3D animation and kids edutainment studio creating multilingual nursery rhymes and animated moral-story videos in Hindi, Tamil, Kannada, Telugu, and Malayalam.",
+      "notable_credits_or_scale": "Koramangala 8th Block, Bengaluru; massive YouTube edutainment audience across South Indian and Hindi languages plus publishing arm Infobells Books.",
+      "website": "https://www.infobells.com/",
+      "source_urls": [
+        "https://www.infobells.com/",
+        "https://infobellsbooks.com/contact-us/",
+        "https://pickle.co.in/home/popular/"
+      ],
+      "notes": "One of India's largest digital-first 3D kids animation IP creators."
+    },
+    {
+      "company_name": "Citrus Ink Studios",
+      "brand_or_dba": "Citrus Ink Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Commercials / Brand Content",
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Noida, Uttar Pradesh",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Citrus Ink Studios",
+        "DGX (JV w/ Digitoonz)"
+      ],
+      "business_summary": "Delhi NCR full-service 2D/3D animation, motion graphics, and VFX studio transitioning from global brand campaigns into television series and films; partnered with Digitoonz on DGX JV (late 2024).",
+      "notable_credits_or_scale": "Clients include Coca-Cola, Nestlé, History Channel, Honda, Panasonic, Horlicks, WHO; co-launched DGX joint venture in Noida (end-2024).",
+      "website": "https://www.citrusinkstudios.com/",
+      "source_urls": [
+        "https://www.citrusinkstudios.com/",
+        "https://fabric.so/pt/best/animation-delhi"
+      ],
+      "notes": "Active in Delhi NCR / Noida animation hub."
+    },
+    {
+      "company_name": "Kayra Animation Private Limited",
+      "brand_or_dba": "Kayra Animation",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Hollywood / Global",
+        "Animation / Kids"
+      ],
+      "hq_city": "Indore, Madhya Pradesh",
+      "parent_or_group": "Independent (Co-founder Arpit Dubey; Shilpa Patel)",
+      "key_subsidiaries_or_brands": [
+        "Kayra Animation",
+        "Kayra Animation Institute"
+      ],
+      "business_summary": "Central India's largest 2D/3D animation service studio (formerly Nilesh Patel Studios), delivering Toon Boom, Adobe Animate, Maya, and Blender production for TV channels and global clients.",
+      "notable_credits_or_scale": "CIN U93090MP2018PTC046034 (inc. 2018); FY25 revenue INR 1.13 Cr; 40+ international projects across NA, Europe, Asia; shows aired on Sony Yay, Disney, Hungama, POGO.",
+      "website": "https://kayraanimation.com/",
+      "source_urls": [
+        "https://kayraanimation.com/",
+        "https://tracxn.com/d/legal-entities/india/kayra-animation-private-limited/__e5UGjd-YVDC3Ae7TRRadaj9LLLmNRusD0JkgBv62z-c",
+        "https://mena.tv/company/kayra-animation"
+      ],
+      "notes": "Leading Tier-2 city animation hub in Indore, MP."
+    },
+    {
+      "company_name": "Artha Animation",
+      "brand_or_dba": "Artha Animation Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Animation / Kids",
+        "Hollywood / Global"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (CEO Gaurav Malhotra)",
+      "key_subsidiaries_or_brands": [
+        "Artha Animation"
+      ],
+      "business_summary": "Artist-driven Mumbai animation studio founded in April 2013 providing 2D/3D animation service production for Disney TV India, August Media, and international children's content producers.",
+      "notable_credits_or_scale": "Core alumni credits incl. Planes, Tinker Bell, Alpha & Omega; CEO Gaurav Malhotra spoke at Animation & More Summit 2025 & 2026.",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/",
+        "https://www.indiamart.com/artha-animation/aboutus.html"
+      ],
+      "notes": "Active boutique Mumbai animation studio."
+    },
+    {
+      "company_name": "Studio Durga",
+      "brand_or_dba": "Studio Durga",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Bengali / Tollywood",
+        "Anime / Independent"
+      ],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Karmachakra: Episode Zero"
+      ],
+      "business_summary": "Independent Indian anime studio founded in 2017 producing original hand-drawn 2D anime-influenced mystery drama films and shorts aimed at teens and young adults without foreign co-production.",
+      "notable_credits_or_scale": "Completed Karmachakra: Episode Zero (2020; 20-min YouTube pilot won Platinum Best Animation Short at LA Independent Shorts Awards 2020); cited as pioneering Indian indie anime house.",
+      "website": "https://www.studiodurga.com/",
+      "source_urls": [
+        "https://www.studiodurga.com/",
+        "https://en.wikipedia.org/wiki/Karmachakra",
+        "https://www.designinindia.net/resources/industry/firms/animation-design.html"
+      ],
+      "notes": "Note: Founded in Kolkata; also associated with Goa base in Design in India 2026 directory."
+    },
+    {
+      "company_name": "Ghost Animation Collective",
+      "brand_or_dba": "Ghost Animation",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Independent",
+        "Commercials / Brand Content"
+      ],
+      "hq_city": "Kolkata, West Bengal",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Ghost Animation"
+      ],
+      "business_summary": "Ballygunge, Kolkata independent 2D/mixed-media animation collective crafting stylized visual storytelling, music films, and commissioned international shorts.",
+      "notable_credits_or_scale": "Produced animated segments for Los Angeles Philharmonic / Gustavo Dudamel's A Carnival of Animals at the Hollywood Bowl.",
+      "website": "",
+      "source_urls": [
+        "https://www.platform-mag.com/film/ghost-animation.html",
+        "https://www.justdial.com/Kolkata/Ghost-Animation-Collective-Ballygunge/033PXX33-XX33-190522070244-V7F9_BZDET"
+      ],
+      "notes": "Well-known Indian indie animation collective."
+    },
+    {
+      "company_name": "Krayon Pictures Private Limited",
+      "brand_or_dba": "Krayon Pictures",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Animation / Kids"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Independent (Anupama Kishor Patil & Prajakta Kishor Patil; formerly backed by Rakesh Jhunjhunwala)",
+      "key_subsidiaries_or_brands": [
+        "Krayon Pictures",
+        "Delhi Safari (IP)"
+      ],
+      "business_summary": "Pune-based 3D animated feature studio founded in 2007 that famously produced India's pioneering stereoscopic 3D animated theatrical feature Delhi Safari (2012, co-produced w/ Nikhil Advani).",
+      "notable_credits_or_scale": "CIN U92120PN2007PTC129738 (inc. Mar 6, 2007); paid-up capital INR 23.4 Cr; FY25 reported revenue INR 0 (active MCA registration, minimal current operations).",
+      "website": "https://www.krayonpictures.com",
+      "source_urls": [
+        "https://tracxn.com/d/legal-entities/india/krayon-pictures-private-limited/__ykJoXVUKNg5oMj9aiWXBC9E03C1AndtQmE_unH7bKPA",
+        "https://www.zaubacorp.com/company/KRAYON-PICTURES-PRIVATE-LIMITED/U92120PN2007PTC129738",
+        "https://pitchbook.com/profiles/company/156143-89"
+      ],
+      "notes": "Legacy landmark Indian 3D animation studio; near-dormant revenue (INR 0 FY25) though MCA Active."
+    },
+    {
+      "company_name": "Girgit Studios Private Limited",
+      "brand_or_dba": "Girgit Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Girgit Studios",
+        "SnehAI"
+      ],
+      "business_summary": "Balewadi, Pune animation, creative storytelling, and AI-workflow studio developing animated content, Indo-Korean creative exchanges, and AI tools.",
+      "notable_credits_or_scale": "Won at FICCI BAF Awards 2026 (Oct 2026); SnehAI recognized at Innovation Team Best Practices Awards 2026.",
+      "website": "https://www.girgitstudios.com/studio",
+      "source_urls": [
+        "https://www.girgitstudios.com/studio"
+      ],
+      "notes": "Active 2026 Pune animation & AI studio."
+    },
+    {
+      "company_name": "Eleanimations Private Limited",
+      "brand_or_dba": "Eleanimations",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Jay Jagannath"
+      ],
+      "business_summary": "Indian animation studio producing devotional and mythological animated series for television, OTT, and digital platforms.",
+      "notable_credits_or_scale": "Won FICCI BAF Awards 2026 'Animation in TV / OTT / Web Series' for Jay Jagannath.",
+      "website": "",
+      "source_urls": [
+        "https://ficci.in/press_release_details/5261"
+      ],
+      "notes": "Active 2026 FICCI BAF-winning studio; HQ city defaults to Mumbai pending MCA address verification."
+    },
+    {
+      "company_name": "Punnaryug Artvision Private Limited",
+      "brand_or_dba": "Punnaryug Artvision",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Independent (Founder Ashish S. Kulkarni)",
+      "key_subsidiaries_or_brands": [
+        "Punnaryug Artvision",
+        "Screenyug"
+      ],
+      "business_summary": "AVGC-XR IP development, animation/media advisory, and creative content company led by FICCI AVGC-XR Forum Chairman and IICT Founding Director Ashish Kulkarni.",
+      "notable_credits_or_scale": "CIN U74999PN2014PTC153070 (inc. Nov 11, 2014); active key policy & industry catalyst across Maharashtra, Karnataka, Telangana, and national AVGC-XR sector.",
+      "website": "",
+      "source_urls": [
+        "https://indiansalahkar.com/company/punnaryug-artvision-private-limited-U74999PN2014PTC153070",
+        "https://www.licenseindia.com/expo/ashish-kulkarni.php",
+        "https://ficci.in/events/21042646209956/speakers"
+      ],
+      "notes": "Prominent AVGC-XR ecosystem builder and IP developer."
+    },
+    {
+      "company_name": "Tavrohi Animations Private Limited",
+      "brand_or_dba": "Tavrohi Animations",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Pune, Maharashtra",
+      "parent_or_group": "Independent (Founder & CEO Col. Rohit Kataria)",
+      "key_subsidiaries_or_brands": [
+        "Tavrohi Animations"
+      ],
+      "business_summary": "Indian animation production studio focused on original animated IP, co-productions, and kids/family television series.",
+      "notable_credits_or_scale": "Active at MIPCOM Indian delegation and Animation & More Summit 2025 roundtable.",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/2025/option2.html",
+        "https://pickle.co.in/home/popular/"
+      ],
+      "notes": "HQ city inferred from Indian animation directory; verify registered ROC city in downstream merge if needed."
+    },
+    {
+      "company_name": "Brio Studio Private Limited",
+      "brand_or_dba": "Brio Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Hollywood / Global",
+        "Animation / Kids"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Brio Studio"
+      ],
+      "business_summary": "Full-service Indian animation studio showcased in international co-production markets including MIPCOM.",
+      "notable_credits_or_scale": "Featured in Pickle Media MIPCOM India animation delegation.",
+      "website": "",
+      "source_urls": [
+        "https://pickle.co.in/home/popular/"
+      ],
+      "notes": "Included from verified MIPCOM India animation directory."
+    },
+    {
+      "company_name": "Chasing Illusions Studio",
+      "brand_or_dba": "Chasing Illusions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Commercials / Brand Content",
+        "Pan-India"
+      ],
+      "hq_city": "New Delhi, Delhi",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Chasing Illusions Studio"
+      ],
+      "business_summary": "Long-standing New Delhi 2D/3D animation, motion graphics, and visual effects production studio operating since 2002.",
+      "notable_credits_or_scale": "Est. 2002; 10–49 staff; top-ranked Indian animation studio on Goodfirms Dec 2026.",
+      "website": "",
+      "source_urls": [
+        "https://www.goodfirms.co/animation-multimedia/india?page=4"
+      ],
+      "notes": "Active Delhi NCR animation house."
+    },
+    {
+      "company_name": "Small Town Boys Studios",
+      "brand_or_dba": "Small Town Boys",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Founder Alok Sharma)",
+      "key_subsidiaries_or_brands": [
+        "Small Town Boys Studios"
+      ],
+      "business_summary": "Indian creator-led animation and comic-IP studio developing original homegrown animated series and storytelling worlds.",
+      "notable_credits_or_scale": "Founder Alok Sharma featured on Animation & More Summit 2026 'Service studio to IP creator' panel.",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/"
+      ],
+      "notes": "Active Indian original-IP animation studio."
+    },
+    {
+      "company_name": "Ekabhuya Animation",
+      "brand_or_dba": "Ekabhuya Animation",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (Co-founder & Producer Shivangi Ranawat)",
+      "key_subsidiaries_or_brands": [
+        "Ekabhuya Animation"
+      ],
+      "business_summary": "Boutique Indian animation studio focused on original animated IP and independent storytelling.",
+      "notable_credits_or_scale": "Featured on Animation & More Summit 2025 roundtable.",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/2025/option2.html"
+      ],
+      "notes": "Active indie animation studio."
+    },
+    {
+      "company_name": "Occult VFX Studios",
+      "brand_or_dba": "Occult VFX",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Affiliate of Paperboat Design Studios (Co-founder/Director Aashish Mall)",
+      "key_subsidiaries_or_brands": [
+        "Occult VFX Studios"
+      ],
+      "business_summary": "Visual effects studio co-founded by Paperboat Design Studios co-founder Aashish Mall, complementing Paperboat's animation pipeline with feature and streaming VFX.",
+      "notable_credits_or_scale": "Featured at Animation & More Summit 2025 roundtable.",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/2025/option2.html"
+      ],
+      "notes": "Sister brand/venture affiliated with Paperboat Design Studios leadership."
+    },
+    {
+      "company_name": "Kulfi Collective",
+      "brand_or_dba": "Kulfi Collective (Immersive & VFX)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Commercials / Brand Content",
+        "Digital Cinema & Film Technology"
+      ],
+      "film_industries": [
+        "Commercials / Brand Content",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai, Maharashtra",
+      "parent_or_group": "Independent (CCO Immersive & Creative Tech Aditya Tawde)",
+      "key_subsidiaries_or_brands": [
+        "Kulfi Collective"
+      ],
+      "business_summary": "Modern creative-tech, immersive content, animation, and VFX collective working across film/digital storytelling, brand films, and real-time production.",
+      "notable_credits_or_scale": "Featured at Animation & More Summit 2025 roundtable.",
+      "website": "",
+      "source_urls": [
+        "https://www.animationandmoresummit.com/2025/option2.html"
+      ],
+      "notes": "Active Mumbai creative-tech & animation/VFX studio."
+    },
+    {
+      "company_name": "Big Animation (India) Private Limited",
+      "brand_or_dba": "BIG Animation (Legacy Entity)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Merged",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Animation / Kids"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Reliance Entertainment Group (ADAG)",
+      "key_subsidiaries_or_brands": [
+        "BIG Animation",
+        "Little Krishna (original)"
+      ],
+      "business_summary": "Original 2005 corporate entity of Reliance's animation arm (BIG Animation), producer of Little Krishna and Krishna Aur Kans before brand consolidation under Reliance Animation Studios Pvt Ltd.",
+      "notable_credits_or_scale": "CIN U92113KA2005PTC036818 (inc. 2005, ROC Bangalore); 11 historical KMPs; succeeded operationally by Reliance Animation Studios Pvt Ltd (Pune/Mumbai).",
+      "website": "https://www.relianceanimation.com/",
+      "source_urls": [
+        "https://www.zaubacorp.com/BIG-ANIMATION-INDIA-PRIVATE-LIMITED-U92113KA2005PTC036818",
+        "https://www.relianceanimation.com/media-releases.php/"
+      ],
+      "notes": "Legacy predecessor entity to Reliance Animation Studios Pvt Ltd (CIN U22300MH2020PTC335509)."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "name": "Prime Focus Limited / DNEG / ReDefine / Brahma AI (fka Prime Focus Technologies)",
+      "reason": "Already listed in Wave 1 (NSE: PFOCUS | BSE: 532748, Tier 1 pure-play mainboard). FY26 rev INR 4,675.81 Cr, PAT INR 301.41 Cr; owns 56.20% of DNEG S.a.r.l. (after FY26 INR 5,552 Cr swap), ReDefine (Emmy winner for The Penguin), Prime Focus Studios, and Brahma AI Services India Ltd (fka PFT; acquired Metaphysic).",
+      "source_url": "https://indiancompanies.in/prime-focus/"
+    },
+    {
+      "name": "Basilic Fly Studio Limited (incl. One of Us)",
+      "reason": "Already listed in Wave 1 (NSE: BASILIC, Tier 2 pure-play SME). Acquired UK/Paris VFX house One of Us.",
+      "source_url": "https://www.animationxpress.com/latest-news/vfx-and-more-vam-awards-2026-honours-champions-of-indian-vfx-industry-heres-the-winners-list/"
+    },
+    {
+      "name": "Phantom Digital Effects Limited / Phantom Media Group (incl. Tippett Studio, Milk VFX, Lola VFX)",
+      "reason": "Already listed in Wave 1 (NSE: PHANTOMFX, Tier 2 pure-play SME). Won VAM Awards 2026 Best VFX Studio of the Year (4 wins), FICCI BAF 2026; 700+ staff across PMG network including acquired Tippett Studio, Milk VFX, and Lola VFX.",
+      "source_url": "https://www.multibagg.ai/market-pulse/articles/phantom-digital-effects-limited-income-announcement"
+    },
+    {
+      "name": "Digikore Studios Limited",
+      "reason": "Already listed in Wave 1 (NSE: DIGIKORE, Tier 2 pure-play SME; CIN U92112PN2000PLC157681).",
+      "source_url": "https://nsearchives.nseindia.com/emerge/corporates/content/Digikore_PROSP.pdf"
+    },
+    {
+      "name": "Identical Brains Studios Limited",
+      "reason": "Already listed in Wave 1 (NSE: IDENTICAL, Tier 2 pure-play SME). Co-won Aspect Filmfare OTT Awards 2026 Best VFX for Baramulla.",
+      "source_url": "https://www.timesnownews.com/entertainment-news/web-series/aspect-filmfare-ott-awards-2026-winner-list-out-satluj-leads-with-10-wins-kohrra-season-2-gets-8-awards-bads-of-bollywood-follows-6-article-156694341"
+    },
+    {
+      "name": "Picturepost Studios Limited",
+      "reason": "Already listed in Wave 1 (NSE: PPSL, Tier 2 pure-play SME).",
+      "source_url": "https://www.nseindia.com/"
+    },
+    {
+      "name": "Tata Elxsi Limited (Visual Computing Labs / VCL)",
+      "reason": "VFX/animation division (VCL) of publicly listed Tata Elxsi Limited (NSE: TATAELXSI | BSE: 500408), primarily an IT/design engineering company — excluded from unlisted VFX batch to avoid misclassifying a listed parent division.",
+      "source_url": "https://www.framemakerzzz.com/vfx-companies-in-hyderabad-chennai-mumbai-india/"
+    },
+    {
+      "name": "DQ Entertainment (International) Limited",
+      "reason": "MISSED LISTED ENTITY FLAG FOR COORDINATOR: Still actively listed on BSE (533176 | ISIN INE656K01010; NSE: DQE) under CIRP/Liquidation (CoC voted Sec 33(1a) liquidation Sep 2023; active BSE filings through Dec 15, 2026 at ~INR 1.03/share). Not in wave1_listed_names.txt — recommend adding to Wave 1 Tier 4_listed_suspended_delisted_insolvent. Active IP spin-out PowerKids Entertainment IS included in this batch.",
+      "source_url": "https://www.bseindia.com/stock-share-price/dq-entertainment-international-ltd/dqe/533176/disclosures-sast"
+    },
+    {
+      "name": "Pentamedia Graphics Limited",
+      "reason": "MISSED LISTED ENTITY FLAG FOR COORDINATOR: Still listed on BSE (500329 | ISIN INE202A01022; CIN L74210TN1976PLC007142, Chennai, INR 0.29/share). Legacy pioneer animation company NOT in wave1_listed_names.txt — recommend adding to Wave 1 Tier 4.",
+      "source_url": "https://www.nirmalbang.com/company/pentamedia-graphics/100329"
+    },
+    {
+      "name": "Crest Animation Studios Limited",
+      "reason": "Already listed in Wave 1 (NSE: CRESTANI | BSE: 526785, Tier 4 Suspended since Mar 2015).",
+      "source_url": "https://www.screener.in/company/CRESTANI/"
+    },
+    {
+      "name": "Compact Disc India Limited",
+      "reason": "Already listed in Wave 1 (BSE: 526141, Tier 4 Compulsorily Delisted Nov 23, 2023).",
+      "source_url": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20231121-33"
+    },
+    {
+      "name": "Moving Picture Company (India) Limited (New Delhi)",
+      "reason": "Already listed in Wave 1 (BSE: 590011 | ISIN INE691B01016, Tier 4 Delisted). Unrelated Indian company sharing a name with British/Technicolor Moving Picture Company (MPC Bengaluru/Mumbai).",
+      "source_url": "https://www.screener.in/company/590011/consolidated/"
+    },
+    {
+      "name": "Colorchips New Media Limited (fka Millitoons Entertainment)",
+      "reason": "Already listed in Wave 1 (BSE: 540023, Tier 1 pure-play mainboard).",
+      "source_url": "https://www.screener.in/company/540023/"
+    },
+    {
+      "name": "CRESTO TECHNO LIMITED (Silly Monks Entertainment)",
+      "reason": "Already listed in Wave 1 (NSE: CRESTO, Tier 1 pure-play mainboard).",
+      "source_url": "https://www.nseindia.com/"
+    },
+    {
+      "name": "Kleem Productions LLP",
+      "reason": "Already included in Wave 2A (both unlisted_bollywood_national.json and unlisted_malayalam_kannada.json). Note: producer of Mahavatar Narsimha (Jul 2025) & FICCI BAF 2026 winner (Best Animated Sequence) launching the 7-film 12-year Mahavatar Cinematic Universe with Hombale Films.",
+      "source_url": "https://en.wikipedia.org/wiki/Mahavatar_Narsimha"
+    },
+    {
+      "name": "Prasad Corporation Private Limited / Prasad EFX (Labs / Restoration / DI / VFX)",
+      "reason": "Already captured in peer Wave 2B batch unlisted_exhibition_music_post_foreign.json (covers Prasad Corp / Prasad Studios / Prasad EFX, CIN U32301TN1994PTC028160). Excluded here to avoid cross-batch duplication.",
+      "source_url": "https://prasadcorp.com/press-release/"
+    },
+    {
+      "name": "Famous Studios Limited & Famous Digital Studios Private Limited",
+      "reason": "Both entities already captured in peer Wave 2B batch unlisted_exhibition_music_post_foreign.json (Famous Studios Ltd CIN U92190MH1946PLC004996 & Famous Digital Studios Pvt Ltd CIN U92100MH2004PTC149507). Excluded here to avoid cross-batch duplication.",
+      "source_url": "https://tracxn.com/d/legal-entities/india/famous-studios-limited/__IJOO0ih5aaB-D-d6oOpbElvqrVCLxwgVqHk9HGi7o5s"
+    },
+    {
+      "name": "Pixomondo (PXO)",
+      "reason": "Sony Pictures Entertainment announced global wind-down/closure of Pixomondo on Mar 19, 2026 (incl. Clara LED volume division). No verified Indian studio entity or hub found.",
+      "source_url": "https://www.animationxpress.com/latest-news/sony-pictures-entertainment-to-shut-down-multiple-award-winning-vfx-giant-pixomondo/"
+    },
+    {
+      "name": "Crafty Apes / Rising Sun Pictures / Image Engine / Wētā FX / The Third Floor",
+      "reason": "Verified global VFX studios (2025–26): no confirmed Indian studio hub located via official sites/trade press (note: BOT VFX partners with Wētā FX/ILM/Digital Domain; Rising Sun VP Phil Barrenger spoke at VAM 2026).",
+      "source_url": "https://vitrina.ai/blog/discover-the-best-vfx-studios-worldwide-top-10-vfx-companies/"
+    },
+    {
+      "name": "Aptech Ltd (Arena Animation / MAAC / Virtual Production Academy) & Frameboxx",
+      "reason": "VFX/animation education and vocational training institutes rather than film production/VFX vendor studios; excluded to keep directory focused on movie-making businesses.",
+      "source_url": "https://www.bseindia.com/kannada/xml-data/corpfiling/AttachHis/f6337a22-447a-4617-832a-a074e8d4fb6c.pdf"
+    },
+    {
+      "name": "R2VFX / NOLABEL / Frame X VFX Studio / Poetic Studio",
+      "reason": "Insufficient standalone verified corporate/location data (appeared only in single award nomination/trailer credits for Dhurandhar, 120 Bahadur, or Mahavatar Narsimha).",
+      "source_url": "https://indianexpress.com/article/entertainment/bollywood/chetak-screen-awards-2026-dhurandhar-wins-best-special-effects-10617179/"
+    }
+  ]
+}

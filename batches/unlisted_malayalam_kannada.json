@@ -1,0 +1,3277 @@
+{
+  "worker": "unlisted-mal-kannada",
+  "generated_at": "2026-12-24",
+  "companies": [
+    {
+      "company_name": "Aashirvad Cinemas",
+      "brand_or_dba": "Aashirvad Cinemas",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Exhibition (Multiplexes & Cinemas)"
+      ],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Antony Perumbavoor / Mohanlal Group",
+      "key_subsidiaries_or_brands": [
+        "Aashirvad Cinemas Co. LLC",
+        "Aashirvad Cineplexx"
+      ],
+      "business_summary": "Flagship Malayalam film production and distribution house closely associated with superstar Mohanlal, backing commercial tentpoles, franchises, and overseas releases.",
+      "notable_credits_or_scale": "Founded in 1999; produced 'Drishyam' (2013), 'Oppam' (2016), 'Lucifer' (2019), 'L2: Empuraan' (2025, ₹268 Cr WW), 'Hridayapoorvam' (2025, ₹75.6–77.1 Cr WW), 'Drishyam 3' (May 2026, ₹242 Cr WW), and 'Thudakkam' (Aug 2026).",
+      "website": "https://aashirvadcinemas.com",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Aashirvad_Cinemas",
+        "https://aashirvadcinemas.com/",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Founded by Antony Perumbavoor; works closely with Maxlab Cinemas and Entertainments for domestic theatrical distribution. Remains unlisted as of Dec 2026."
+    },
+    {
+      "company_name": "Maxlab Cinemas and Entertainments",
+      "brand_or_dba": "Maxlab / Maxlab Cinemas",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Mohanlal / Antony Perumbavoor / K. C. Babu",
+      "key_subsidiaries_or_brands": [
+        "Maxlab Release"
+      ],
+      "business_summary": "Major Kerala theatrical distribution and co-production house releasing Aashirvad Cinemas titles as well as third-party Malayalam, Tamil, and pan-India films.",
+      "notable_credits_or_scale": "Established 2008–2009 (incorporated Oct 2008 in Kochi); distributed 'Drishyam' (2013), 'Oppam' (2016), 'Marakkar: Lion of the Arabian Sea' (2021), and co-produced 'Malaikottai Vaaliban' (2024).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Maxlab_Cinemas_and_Entertainments",
+        "https://en.wikipedia.org/wiki/Malaikottai_Vaaliban"
+      ],
+      "notes": "Co-founded by Mohanlal, Antony Perumbavoor, and industrialist K. C. Babu; sister distribution entity to Aashirvad Cinemas."
+    },
+    {
+      "company_name": "Mammoottykampany Films Private Limited",
+      "brand_or_dba": "Mammootty Kampany",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Mammootty Group",
+      "key_subsidiaries_or_brands": [
+        "Mammootty Kampany"
+      ],
+      "business_summary": "Private limited film production house led by actor Mammootty and Managing Director George Sebastian, focused on high-concept, star-driven and content-led Malayalam cinema.",
+      "notable_credits_or_scale": "Incorporated 06 Jul 2021 (FY24 revenue ₹50.14 Cr, profitable); produced 'Rorschach' (2022), 'Nanpakal Nerathu Mayakkam' (2022), 'Kannur Squad' (2023), 'Kaathal: The Core' (2023), 'Turbo' (2024), 'Dominic and the Ladies' Purse' (2025), and 'Kalamkaval' (2025, ₹85.2 Cr WW).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/mammoottykampany-films-private-limited/U92100KL2021PTC069707",
+        "https://www.zaubacorp.com/MAMMOOTTYKAMPANY-FILMS-PRIVATE-LIMITED-U92100KL2021PTC069707",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025"
+      ],
+      "notes": "CIN U92100KL2021PTC069707, ROC Ernakulam. Distinct legal entity from Mammootty's earlier banner Playhouse Motion Pictures Pvt. Ltd."
+    },
+    {
+      "company_name": "Playhouse Motion Pictures Private Limited",
+      "brand_or_dba": "PlayHouse / Playhouse Release",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Mammootty Group",
+      "key_subsidiaries_or_brands": [
+        "Playhouse Release"
+      ],
+      "business_summary": "Earlier film production and distribution company founded by Mammootty (and Sulfath Mohammedkutty), known for backing Malayalam cinema and distributing star vehicles in Kerala.",
+      "notable_credits_or_scale": "Originally launched as a banner in the early 1990s and incorporated as a Pvt Ltd on 23 Apr 2009; associated with 'Kerala Varma Pazhassi Raja' (2009) and 'Kadal Kadannu Oru Maathukutty' (2013).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/playhouse-motion-pictures-private-limited/U92100KL2009PTC024087",
+        "https://www.zaubacorp.com/MAMMOOTTYKAMPANY-FILMS-PRIVATE-LIMITED-U92100KL2021PTC069707"
+      ],
+      "notes": "CIN U92100KL2009PTC024087, ROC Ernakulam. Active corporate entity though FY22 revenue was modest (₹2.9 lakh) as primary slate shifted to Mammootty Kampany after 2021."
+    },
+    {
+      "company_name": "Wayfarer Films Private Limited",
+      "brand_or_dba": "Wayfarer Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India",
+        "Tamil",
+        "Telugu"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Dulquer Salmaan Group",
+      "key_subsidiaries_or_brands": [
+        "Wayfarer Films"
+      ],
+      "business_summary": "Leading Malayalam film production and Kerala theatrical distribution house founded by actor Dulquer Salmaan, Jom Varghese, and Amal Sufiya.",
+      "notable_credits_or_scale": "Incorporated 2019; produced 'Kurup' (2021), 'Lokah Chapter 1: Chandra' (2025, ₹302–304 Cr WW — #1 Malayalam film of 2025), and 'I'm Game' (Sep 2026, ₹48.5 Cr WW); distributed 'Kannur Squad', 'Turbo', and dubbed Telugu hit 'KA' in Kerala.",
+      "website": "https://dulquer.com/wayfarer-films/",
+      "source_urls": [
+        "https://www.zaubacorp.com/WAYFARER-FILMS-PRIVATE-LIMITED-U74999KL2019PTC060989",
+        "https://dulquer.com/wayfarer-films/",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "CIN U74999KL2019PTC060989, ROC Ernakulam. Remains unlisted as of Dec 2026."
+    },
+    {
+      "company_name": "Prithviraj Productions Private Limited",
+      "brand_or_dba": "Prithviraj Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Prithviraj Sukumaran & Supriya Menon",
+      "key_subsidiaries_or_brands": [
+        "Prithviraj Productions"
+      ],
+      "business_summary": "Film production and Kerala distribution company established by actor-director Prithviraj Sukumaran and former journalist Supriya Menon, backing mainstream Malayalam films and distributing pan-India blockbusters in Kerala.",
+      "notable_credits_or_scale": "Founded 26 Jul 2017; produced '9' (2019), 'Driving Licence' (2019), 'Jana Gana Mana' (2022), 'Kaduva' (2022), 'Guruvayoor Ambalanadayil' (2024, ₹90 Cr WW), and 'I, Nobody' (Jul 2026).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Prithviraj_Productions",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Headquartered in Kochi, Kerala. Remains unlisted as of Dec 2026."
+    },
+    {
+      "company_name": "Sree Gokulam Movies",
+      "brand_or_dba": "Sree Gokulam Movies / Gokulam Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Exhibition (Multiplexes & Cinemas)"
+      ],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Pan-India"
+      ],
+      "hq_city": "Kozhikode",
+      "parent_or_group": "Sree Gokulam Group (Gokulam Gopalan)",
+      "key_subsidiaries_or_brands": [
+        "Gokulam Productions",
+        "Flowers TV (group affiliate)",
+        "G Studios"
+      ],
+      "business_summary": "Major South Indian film production and theatrical distribution arm of the unlisted Sree Gokulam Group, backing high-budget Malayalam releases and acquiring Kerala/Karnataka distribution rights for major Tamil and pan-India tentpoles.",
+      "notable_credits_or_scale": "Est. 2007; co-produced 'L2: Empuraan' (2025, ₹268 Cr WW), 'Bha Bha Ba' (Dec 2025), 'Ashakal Aayiram' (2026), 'Prathichaya' (2026), 'Sumathi Valavu' (2025), and 'The Pet Detective' (2025); distributed 'Manjummel Boys' (2024), 'Leo' (2023), and bought 'Jailer 2' (Oct 2026) Kerala/Karnataka rights for ₹30 Cr.",
+      "website": "https://www.gokulamchits.com/group-of-companies/",
+      "source_urls": [
+        "https://www.gokulamchits.com/group-of-companies/",
+        "https://en.wikipedia.org/wiki/L2:_Empuraan",
+        "https://en.wikipedia.org/wiki/Jailer_2",
+        "https://en.wikipedia.org/wiki/Bha_Bha_Ba"
+      ],
+      "notes": "Sree Gokulam Group (chit funds, finance, hospitality, motors, media) is privately held and unlisted; operates offices across Kozhikode, Kochi, and Chennai."
+    },
+    {
+      "company_name": "Friday Film House Private Limited",
+      "brand_or_dba": "Friday Film House",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Kannada"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Vijay Babu (Independent)",
+      "key_subsidiaries_or_brands": [
+        "Friday Film House"
+      ],
+      "business_summary": "Prolific Malayalam film production and distribution company known for youth comedies, indie breakouts, experimental cinema, and successful franchise filmmaking.",
+      "notable_credits_or_scale": "Founded 2012 (co-founded by Vijay Babu and Sandra Thomas; now owned by Vijay Babu); credits include 'Angamaly Diaries' (2017), 'Home' (2021), 'Aadu' franchise incl. 'Aadu 3' (Mar 2026, ₹121.3 Cr WW), 'Qalb' (2024), 'Abbabba' (2024, Kannada), and 'Padakkalam' (2025).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Friday_Film_House",
+        "https://en.wikipedia.org/wiki/Aadu_3",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Also credited in Wikipedia's Category:Film distributors of Kerala."
+    },
+    {
+      "company_name": "Bhavana Studios",
+      "brand_or_dba": "Bhavana Studios / Bhavana Release",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Dileesh Pothan, Fahadh Faasil & Syam Pushkaran",
+      "key_subsidiaries_or_brands": [
+        "Bhavana Release"
+      ],
+      "business_summary": "New-wave Malayalam film production, digital entertainment, promotion, and distribution company partnered by director Dileesh Pothan, actor Fahadh Faasil, and screenwriter Syam Pushkaran.",
+      "notable_credits_or_scale": "Produced 'Joji' (2021), 'Thangam' (2023), 'Premalu' (2024, ₹136 Cr WW), and 'Bethlehem Kudumba Unit' (Aug 2026, ₹331.1 Cr WW — highest-grossing Malayalam film of 2026 and all-time peak leader).",
+      "website": "https://bhavanastudios.com",
+      "source_urls": [
+        "https://bhavanastudios.com/",
+        "https://en.wikipedia.org/wiki/Premalu",
+        "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Distributes in-house releases in Kerala through its Bhavana Release division. Frequently co-produces with Working Class Hero and Fahadh Faasil and Friends."
+    },
+    {
+      "company_name": "Working Class Hero",
+      "brand_or_dba": "Working Class Hero",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Dileesh Pothan & Syam Pushkaran",
+      "key_subsidiaries_or_brands": [
+        "Working Class Hero"
+      ],
+      "business_summary": "Boutique Malayalam film production house founded by acclaimed filmmaker Dileesh Pothan and screenwriter Syam Pushkaran, frequently collaborating with Bhavana Studios and Fahadh Faasil and Friends.",
+      "notable_credits_or_scale": "Founded in 2018; debuted with 'Kumbalangi Nights' (2019), followed by 'Joji' (2021), 'Palthu Janwar' (2022), 'Premalu' (2024, ₹136 Cr WW), and 'Bethlehem Kudumba Unit' (2026, ₹331.1 Cr WW).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dileesh_Pothan",
+        "https://en.wikipedia.org/wiki/Kumbalangi_Nights",
+        "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit"
+      ],
+      "notes": "Independent partnership closely aligned with Bhavana Studios."
+    },
+    {
+      "company_name": "Fahadh Faasil and Friends Private Limited",
+      "brand_or_dba": "Fahadh Faasil and Friends",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Fahadh Faasil & Nazriya Nazim",
+      "key_subsidiaries_or_brands": [
+        "Fahadh Faasil and Friends"
+      ],
+      "business_summary": "Malayalam film production banner run by actor Fahadh Faasil and actor-producer Nazriya Nazim, backing critically acclaimed dramas and record-grossing youth/action entertainers.",
+      "notable_credits_or_scale": "Co-produced 'Varathan' (2018), 'Kumbalangi Nights' (2019), 'C U Soon' (2020), 'Joji' (2021), 'Aavesham' (2024, ₹156 Cr WW), 'Premalu' (2024, ₹136 Cr WW), 'Painkili' (2025), and 'Bethlehem Kudumba Unit' (2026, ₹331.1 Cr WW).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Aavesham_(2024_film)",
+        "https://en.wikipedia.org/wiki/Premalu",
+        "https://en.wikipedia.org/wiki/Bethlehem_Kudumba_Unit"
+      ],
+      "notes": "One of the most commercially successful modern banners in Malayalam cinema across 2018–2026."
+    },
+    {
+      "company_name": "Parava Films",
+      "brand_or_dba": "Parava Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Soubin Shahir, Babu Shahir & Shawn Antony",
+      "key_subsidiaries_or_brands": [
+        "Parava Films"
+      ],
+      "business_summary": "Kochi-based Malayalam film production partnership best known for producing Malayalam cinema's breakthrough 2024 survival thriller blockbuster 'Manjummel Boys'.",
+      "notable_credits_or_scale": "Produced 'Manjummel Boys' (2024, ₹242.3 Cr WW — first Malayalam film to cross ₹200 Cr worldwide, with ₹60 Cr+ from Tamil Nadu alone).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Manjummel_Boys",
+        "https://en.wikipedia.org/wiki/Soubin_Shahir",
+        "https://www.thehindu.com/news/national/kerala/manjummel-boys-producers-of-hit-film-booked-on-cheating-charges/article68101277.ece"
+      ],
+      "notes": "Note: Producers faced cheating/ED/IT scrutiny in 2024 over profit-sharing disputes relating to 'Manjummel Boys'."
+    },
+    {
+      "company_name": "Magic Frames",
+      "brand_or_dba": "Magic Frames",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Exhibition (Multiplexes & Cinemas)"
+      ],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Listin Stephen",
+      "key_subsidiaries_or_brands": [
+        "Magic Frames",
+        "Apsara Theatre (leased/operated)"
+      ],
+      "business_summary": "Leading Malayalam and Tamil film production, theatrical distribution, and exhibition company founded by producer Listin Stephen; also active in theatre revival and post-production ventures.",
+      "notable_credits_or_scale": "Founded in 2011 with 'Traffic'; produced/co-produced 'Ustad Hotel' (2012), 'How Old Are You?' (2014), 'Driving Licence' (2019), 'Jana Gana Mana' (2022), 'Garudan' (2023), 'ARM' (2024, ₹106.8 Cr WW), 'Prince and Family' (2025), 'Moonwalk' (2025), 'Baby Girl' (2026), and 'Oru Durooha Saahacharyathil' (2026).",
+      "website": "https://magicframes.in",
+      "source_urls": [
+        "https://magicframes.in/",
+        "https://en.wikipedia.org/wiki/Listin_Stephen",
+        "https://en.wikipedia.org/wiki/Apsara_Theatre",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Listin Stephen also took over Kochi's historic Apsara Theatre (reopened May 2024) and owns Thrissur Magic FC in Super League Kerala."
+    },
+    {
+      "company_name": "Goodwill Entertainments Private Limited",
+      "brand_or_dba": "Goodwill Entertainments",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Joby George",
+      "key_subsidiaries_or_brands": [
+        "Goodwill Entertainments Music"
+      ],
+      "business_summary": "Active Malayalam film production house, distributor, and music label established by producer Joby George, backing mainstream thrillers and critically acclaimed dramas.",
+      "notable_credits_or_scale": "Pvt Ltd incorporated 2018 (Ernakulam ROC; earlier banner active mid-2010s); credits include 'Kasaba' (2016), 'Abrahaminte Santhathikal' (2018), 'Kishkindha Kaandam' (2024, ₹77 Cr WW), 'Narayaneente Moonnaanmakkal' (2025), and 'Valathu Vashathe Kallan' (Jan 2026, dist.).",
+      "website": "",
+      "source_urls": [
+        "https://www.zaubacorp.com/GOODWILL-ENTERTAINMENTS-PRIVATE-LIMITED-U92410KL2018PTC053389",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024",
+        "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/joby-george-visa-fraud-case-verdict-producer-sentenced-to-4-years-in-prison-rs-66-5-lakh-fine-imposed/articleshow/129364813.cms"
+      ],
+      "notes": "CIN U92410KL2018PTC053389. Registered in Kerala (Ernakulam district, 686611). In March 2026, founder Joby George was sentenced in a visa fraud case (reported by TOI)."
+    },
+    {
+      "company_name": "Weekend Blockbusters",
+      "brand_or_dba": "Weekend Blockbusters",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Sophia Paul & James Paul",
+      "key_subsidiaries_or_brands": [
+        "Weekend Cinematic Universe"
+      ],
+      "business_summary": "Malayalam film production company led by Sophia Paul and James Paul, building genre-driven commercial hits and the interconnected 'Weekend Cinematic Universe'.",
+      "notable_credits_or_scale": "Established in 2014; produced 'Bangalore Days' (2014, co-prod), 'Munthirivallikal Thalirkkumbol' (2017), 'Minnal Murali' (2021, Netflix), 'RDX' (2023), 'Kondal' (2024), and 'Detective Ujjwalan' (May 2025).",
+      "website": "https://weekendblockbusters.com",
+      "source_urls": [
+        "https://weekendblockbusters.com/about-us/",
+        "https://en.wikipedia.org/wiki/RDX_(film)",
+        "https://www.thehindu.com/entertainment/movies/sophia-paul-is-one-of-the-successful-producers-in-mollywood-now/article17948735.ece"
+      ],
+      "notes": "Sophia Paul also operates business interests out of Dubai while anchoring Weekend Blockbusters in Kochi."
+    },
+    {
+      "company_name": "Anto Joseph Film Company",
+      "brand_or_dba": "Anto Joseph Film Company (AJFC) / Aan Mega Media",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Anto Joseph",
+      "key_subsidiaries_or_brands": [
+        "Ann Mega Media",
+        "A&A Release (historic affiliate)"
+      ],
+      "business_summary": "Major Malayalam production and distribution house run by producer Anto Joseph, a longtime collaborator of Mammootty and lead producer behind event ensembles and spy thrillers.",
+      "notable_credits_or_scale": "Founded in 2009; credits include 'Take Off' (2017), 'Malik' (2021), 'Cold Case' (2021), co-producing 'Rekhachithram' (2025, ₹57.3 Cr WW via Ann Mega Media), and 'Patriot' (May 2026, ₹80 Cr WW — Mammootty, Mohanlal, Fahadh Faasil).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Patriot_(film)",
+        "https://en.wikipedia.org/wiki/Rekhachithram",
+        "https://en.wikipedia.org/wiki/Malik_(2021_film)"
+      ],
+      "notes": "Ann Mega Media is Anto Joseph's sister/co-production banner credited on 'Rekhachithram' (2025)."
+    },
+    {
+      "company_name": "Anwar Rasheed Entertainment LLP",
+      "brand_or_dba": "Anwar Rasheed Entertainments",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Anwar Rasheed",
+      "key_subsidiaries_or_brands": [
+        "Anwar Rasheed Entertainment"
+      ],
+      "business_summary": "Boutique Malayalam film production house headed by director-producer Anwar Rasheed, known for culturally defining youth hits and box-office blockbusters.",
+      "notable_credits_or_scale": "Produced 'Bangalore Days' (2014), 'Premam' (2015), 'Parava' (2017), 'Trance' (2020), 'Aavesham' (2024, ₹156 Cr WW), and 'Pravinkoodu Shappu' (Jan 2025).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Anwar_Rasheed",
+        "https://en.wikipedia.org/wiki/Aavesham_(2024_film)",
+        "https://www.taxcaller.com/llp/anwar-rasheed-entertainment-llp-adb-1351"
+      ],
+      "notes": "Active LLP (LLPIN ADB-1351); frequently collaborates with Fahadh Faasil and Friends and Weekend Blockbusters."
+    },
+    {
+      "company_name": "Amal Neerad Productions",
+      "brand_or_dba": "Amal Neerad Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Amal Neerad",
+      "key_subsidiaries_or_brands": [
+        "Amal Neerad Productions"
+      ],
+      "business_summary": "Auteur-led Malayalam film production house founded by cinematographer-director Amal Neerad, producing stylish action dramas, neo-noirs, and crime thrillers.",
+      "notable_credits_or_scale": "Founded in 2012 with 'Bachelor Party'; credits include 'Iyobinte Pusthakam' (2014), 'Varathan' (2018), 'Bheeshma Parvam' (2022), and 'Bougainvillea' (Oct 2024, co-prod with Udaya Pictures).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amal_Neerad",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024"
+      ],
+      "notes": "Headquartered in Kaloor, Kochi."
+    },
+    {
+      "company_name": "OPM Cinemas",
+      "brand_or_dba": "OPM Cinemas (Original Pixels in Motion)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Aashiq Abu & Rima Kallingal",
+      "key_subsidiaries_or_brands": [
+        "OPM Records"
+      ],
+      "business_summary": "Kochi-based independent production house founded by filmmaker Aashiq Abu (with Rima Kallingal), working across feature films, music, and advertising.",
+      "notable_credits_or_scale": "Founded in 2012; produced acclaimed films including 'Maheshinte Prathikaaram' (2016), 'Mayaanadhi' (2017), 'Ee.Ma.Yau.' (2018), 'Virus' (2019), and 'Rifle Club' (Dec 2024).",
+      "website": "https://www.opmcinemas.com",
+      "source_urls": [
+        "https://www.opmcinemas.com/about",
+        "https://en.wikipedia.org/wiki/Aashiq_Abu",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024"
+      ],
+      "notes": "Registered in Kochi, Kerala; also produces advertising films."
+    },
+    {
+      "company_name": "E4 Entertainment",
+      "brand_or_dba": "E4 Entertainment / E4 Experiments",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Mukesh R. Mehta & C. V. Sarathi",
+      "key_subsidiaries_or_brands": [
+        "E4 Experiments"
+      ],
+      "business_summary": "One of Kerala's largest film distribution and production houses, producing Malayalam and Tamil hits while handling Kerala theatrical releases for major Bollywood, Tamil, and pan-India tentpoles.",
+      "notable_credits_or_scale": "Established 2012; >275 film distributions claimed across languages; produced 'Guruvayoor Ambalanadayil' (2024, ₹90 Cr WW), 'Por Thozhil' (2023, Tamil), 'Mirage' (2025), 'Dridam' (2026), and 'I, Nobody' (2026); distributed 'Ramayana' (Diwali 2026) and SRK's 'King' (Nov 2026) in Kerala.",
+      "website": "",
+      "source_urls": [
+        "https://www.sacnilk.com/news/shah-rukh-khans-king-kerala-rights-go-to-e4-entertainment-can-it-complete-srks-hat-trick-and-beat-jawans-over-13-cr-record",
+        "https://en.wikipedia.org/wiki/Dridam",
+        "https://en.wikipedia.org/wiki/Por_Thozhil",
+        "https://m.economictimes.com/industry/media/entertainment/malayalam-cinema-dazzles-on-silver-screens-in-2024/articleshow/111043017.cms"
+      ],
+      "notes": "Operates E4 Experiments as a sister/co-production label for Malayalam genre films."
+    },
+    {
+      "company_name": "Cubes Entertainments",
+      "brand_or_dba": "Cubes Entertainments",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Cubes International Group (Shareef Muhammed)",
+      "key_subsidiaries_or_brands": [
+        "Cubes Entertainments"
+      ],
+      "business_summary": "Film production and direct theatrical distribution arm of diversified conglomerate Cubes International Group (India, Qatar, UAE), targeting high-scale pan-India Malayalam action cinema.",
+      "notable_credits_or_scale": "Debuted with 'Marco' (Dec 2024, ₹110 Cr WW — highest-grossing A-rated Malayalam film; SIIMA 2025 Best Debutant Producer), self-distributed directly; followed by 'Kattalan' (May 2026).",
+      "website": "http://cubesentertainments.com",
+      "source_urls": [
+        "http://cubesentertainments.com/",
+        "https://english.mathrubhumi.com/news/kerala/shareef-muhammed-becomes-1st-malayalam-producer-to-own-luxury-caravan-qodgyd62",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Parent Cubes International Group is privately held across logistics, shipping, engineering, and construction."
+    },
+    {
+      "company_name": "Mulakuppadam Films",
+      "brand_or_dba": "Mulakuppadam Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Tomichan Mulakuppadam",
+      "key_subsidiaries_or_brands": [
+        "Mulakuppadam Release"
+      ],
+      "business_summary": "Commercial Malayalam film production and distribution company founded by NRI businessman Tomichan Mulakuppadam, responsible for some of Mollywood's biggest mass-entertainer milestones.",
+      "notable_credits_or_scale": "Founded in 2007; produced 'Pulimurugan' (2016 — first Malayalam film to gross ₹100 Cr worldwide), 'Ramaleela' (2017), 'Madhura Raja' (2019), and 'Bandra' (2023).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mulakuppadam_Films",
+        "https://en.wikipedia.org/wiki/Tomichan_Mulakuppadam",
+        "https://en.wikipedia.org/wiki/Pulimurugan"
+      ],
+      "notes": "Listed in Wikipedia's Category:Film distributors of Kerala."
+    },
+    {
+      "company_name": "Plan J Studios",
+      "brand_or_dba": "Plan J Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Jomon T. John & Shameer Muhammed",
+      "key_subsidiaries_or_brands": [
+        "Plan J Studios"
+      ],
+      "business_summary": "Technician-led Malayalam production company headed by cinematographer Jomon T. John and editor Shameer Muhammed, backing youth hits and streaming thrillers.",
+      "notable_credits_or_scale": "Debuted with blockbuster 'Thanneer Mathan Dinangal' (2019), followed by Netflix thriller 'Irul' (2021, co-prod with Anto Joseph Film Company).",
+      "website": "",
+      "source_urls": [
+        "https://www.onmanorama.com/entertainment/entertainment-news/2020/09/16/fahadh-faasil-soubin-shahir-darshana-start-shooting-for-irul.html",
+        "https://timesofindia.indiatimes.com/entertainment/malayalam/movies/news/thanneermathan-dinangal-first-look-of-vineeth-sreenivasan-reading-a-horror-novel-will-intrigue-you/articleshow/70170189.cms"
+      ],
+      "notes": "Active boutique banner launched by two of Malayalam cinema's top crew leads."
+    },
+    {
+      "company_name": "Central Pictures",
+      "brand_or_dba": "Central Pictures",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Film Production",
+        "Film Exhibition (Multiplexes & Cinemas)"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kottayam",
+      "parent_or_group": "Maliyekkal Family (George Mathew)",
+      "key_subsidiaries_or_brands": [
+        "Central Pictures Release"
+      ],
+      "business_summary": "One of Kerala's oldest and most influential film distribution and production houses, run by the Maliyekkal family alongside theatre properties in Kottayam and Changanassery.",
+      "notable_credits_or_scale": "Established in 1950 in Kottayam; major Kerala distributor across decades including recent hits 'Anjaam Pathiraa' (2020), 'Thalavan' (2024), 'Alappuzha Gymkhana' (2025, ₹65 Cr WW), 'Sarvam Maya' (2025, ₹153 Cr WW), and 'Mollywood Times' (2026).",
+      "website": "https://www.central-pictures.com",
+      "source_urls": [
+        "https://www.central-pictures.com/",
+        "https://www.onmanorama.com/entertainment/entertainment-news/2019/11/13/raju-mathew-death-obit-kerala-century-films.html",
+        "https://en.wikipedia.org/wiki/Alappuzha_Gymkhana"
+      ],
+      "notes": "Related family banners historically included Century Films, Centaur Pictures, and Centenary Pictures."
+    },
+    {
+      "company_name": "Century Films",
+      "brand_or_dba": "Century Films / Century Pictures",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Maliyekkal Family / Kochumon (Century)",
+      "key_subsidiaries_or_brands": [
+        "Century Release"
+      ],
+      "business_summary": "Historic Malayalam film production and distribution house originally founded by Raju Mathew (Kottayam) and now led by Kochumon (M. C. Philip), backing event theatrical releases.",
+      "notable_credits_or_scale": "Associated with classics like 'Aakashadoothu' and 'Olangal', and recent projects including 'Kumbalangi Nights' (2019, dist.), 'Malaikottai Vaaliban' (2024, co-prod & India dist.), and 'Mayan: Chapter 1 – Beyond the Shadows' (Dec 2026).",
+      "website": "",
+      "source_urls": [
+        "https://www.onmanorama.com/entertainment/entertainment-news/2019/11/13/raju-mathew-death-obit-kerala-century-films.html",
+        "https://en.wikipedia.org/wiki/Malaikottai_Vaaliban",
+        "https://en.wikipedia.org/wiki/Mayan:_Chapter_1_%E2%80%93_Beyond_the_Shadows"
+      ],
+      "notes": "Brother banner of Central Pictures under the extended Maliyekkal film family."
+    },
+    {
+      "company_name": "August Cinema India Private Limited",
+      "brand_or_dba": "August Cinema",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Thiruvananthapuram",
+      "parent_or_group": "Shaji Nadesan, Santosh Sivan & Arya",
+      "key_subsidiaries_or_brands": [
+        "August Cinema"
+      ],
+      "business_summary": "Film production and distribution company originally co-founded by Shaji Nadesan, Santosh Sivan, Prithviraj Sukumaran (later exited to form Prithviraj Productions), and actor Arya.",
+      "notable_credits_or_scale": "Established in 2011; produced 'Urumi' (2011), 'Indian Rupee' (2011, National Award), 'Anuraga Karikkin Vellam' (2016), 'The Great Father' (2017), 'Grr' (2024), and 'Valathu Vashathe Kallan' (Jan 2026).",
+      "website": "https://augustcinema.com",
+      "source_urls": [
+        "https://augustcinema.com/",
+        "https://en.wikipedia.org/wiki/Valathu_Vashathe_Kallan",
+        "https://en.wikipedia.org/wiki/The_Great_Father"
+      ],
+      "notes": "Shaji Nadesan serves on the board of August Cinema India Pvt. Ltd. Listed HQ on official site is Thiruvananthapuram."
+    },
+    {
+      "company_name": "LJ Films Private Limited",
+      "brand_or_dba": "LJ Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Lal Jose & Partners",
+      "key_subsidiaries_or_brands": [
+        "LJ Films Release"
+      ],
+      "business_summary": "Malayalam film distribution and production company co-founded by acclaimed director Lal Jose, backing and releasing independent and director-driven Malayalam features across Kerala.",
+      "notable_credits_or_scale": "Incorporated 03 Jun 2009 (ROC Ernakulam); distributed 'Thattathin Marayathu' (2012), 'Theevram' (2012), 'Thira' (2013), and produced 'Nee-Na' (2015).",
+      "website": "",
+      "source_urls": [
+        "https://www.zaubacorp.com/LJ-FILMS-PRIVATE-LIMITED-U92120KL2009PTC024261",
+        "https://en.wikipedia.org/wiki/Theevram",
+        "https://en.wikipedia.org/wiki/Nee-Na"
+      ],
+      "notes": "CIN U92120KL2009PTC024261. Paid-up capital ₹92 lakh; active MCA status."
+    },
+    {
+      "company_name": "Reels Magic Productions",
+      "brand_or_dba": "Reels Magic",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Manoj Menon / Reels Magic",
+      "key_subsidiaries_or_brands": [
+        "Reels Magic"
+      ],
+      "business_summary": "Independent Malayalam film production banner noted for backing youth-oriented romantic dramas and thrillers across the 2010s and 2020s.",
+      "notable_credits_or_scale": "Produced 'Thira' (2013, dir. Vineeth Sreenivasan) and co-produced 'Journey of Love 18+' (2023, with Falooda Entertainments).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Journey_of_Love_18%2B",
+        "https://en.msidb.org/m.php?7413"
+      ],
+      "notes": "Also credited as Reels Magic in Wikipedia filmographies."
+    },
+    {
+      "company_name": "Truth Global Films",
+      "brand_or_dba": "Truth Global Films (TGF)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Hindi",
+        "Telugu"
+      ],
+      "hq_city": "Doha (Qatar) / Kochi",
+      "parent_or_group": "Truth Group (Abdul Samad)",
+      "key_subsidiaries_or_brands": [
+        "Truth Global Films"
+      ],
+      "business_summary": "Overseas Gulf/GCC and international theatrical film distribution company serving Malayalam cinema (particularly Mammootty Kampany and major Kerala releases), competing closely with Phars Film in GCC markets.",
+      "notable_credits_or_scale": "Part of Qatar-based Truth Group (real estate & hospitality); distributed 'The Priest' (2021), 'Rorschach' (2022), 'Turbo' (2024), and multiple Tamil/Hindi/Telugu titles overseas.",
+      "website": "",
+      "source_urls": [
+        "https://www.qatar-tribune.com/article/227503/NATION/Truth-Group-family-celebrates-star-studded-wedding-ceremony",
+        "https://m.thepeninsulaqatar.com/pdf/20221004_1664833260-229.pdf"
+      ],
+      "notes": "Chaired by Kerala-origin entrepreneur Abdul Samad ('Samad Truth'). Note: parent Truth Group is headquartered in Doha, Qatar (with Dubai/Kerala operations) rather than domestically incorporated in India."
+    },
+    {
+      "company_name": "ICON Cinemas",
+      "brand_or_dba": "Icon Cinemas / Icon Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Independent Industry Partners",
+      "key_subsidiaries_or_brands": [
+        "Icon Studios"
+      ],
+      "business_summary": "Fast-growing Kerala theatrical distribution and production house headquartered in Ernakulam North, Kochi, backing high-ROI youth comedies and critically praised thrillers.",
+      "notable_credits_or_scale": "Distributed 'Falimy' (2023), 'Journey of Love 18+' (2023), 'Vaazha' (2024), 'Eko' (2025), and 'Vaazha II: Biopic of a Billion Bros' (Apr 2026, ₹234–235 Cr WW); co-produced 'Vaazha' 1 & 2 via Icon Studios.",
+      "website": "https://iconcinemas.in",
+      "source_urls": [
+        "https://iconcinemas.in/contact/",
+        "https://en.wikipedia.org/wiki/Vaazha_II:_Biopic_of_a_Billion_Bros",
+        "https://www.hollywoodreporterindia.com/features/insight/after-vaazha-2-malayalam-actor-hashir-to-lead-njodi"
+      ],
+      "notes": "Address: Vattoly Annex, SRM Road, Ernakulam North, Kochi."
+    },
+    {
+      "company_name": "Dream Big Films",
+      "brand_or_dba": "Dream Big Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Sujith J. Nair",
+      "key_subsidiaries_or_brands": [
+        "Dream Big Films"
+      ],
+      "business_summary": "Leading Kerala-based theatrical film distribution company frequently partnering with Sree Gokulam Movies to distribute major Malayalam and Tamil releases across Kerala and Tamil Nadu.",
+      "notable_credits_or_scale": "Distributed 'Manjummel Boys' (2024, Kerala & TN), 'Leo' (2023, Kerala), 'Kanguva' (2024, Kerala), 'L2: Empuraan' (2025, TN), 'Bha Bha Ba' (Dec 2025, Kerala), and 'Love Insurance Kompany' (Kerala).",
+      "website": "https://dreambigfilms.in",
+      "source_urls": [
+        "https://dreambigfilms.in/?page_id=332",
+        "https://en.wikipedia.org/wiki/Manjummel_Boys",
+        "https://en.wikipedia.org/wiki/Bha_Bha_Ba",
+        "https://en.wikipedia.org/wiki/L2:_Empuraan"
+      ],
+      "notes": "Headquartered in Kaloor, Ernakulam (Kochi). Founded by Sujith J. Nair."
+    },
+    {
+      "company_name": "Ashiq Usman Productions",
+      "brand_or_dba": "Ashiq Usman Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Ashiq Usman",
+      "key_subsidiaries_or_brands": [
+        "AU Productions",
+        "Handmade Films (associate)"
+      ],
+      "business_summary": "Active Kochi-based Malayalam film production house founded by producer Ashiq Usman, celebrated for sleek commercial thrillers, youth comedies, and backing emerging directors.",
+      "notable_credits_or_scale": "Founded Nov 2012; produced 'Anjaam Pathiraa' (2020), 'Thallumaala' (2022), 'Thundu' (2024), 'Adios Amigo' (2024), 'Bromance' (Feb 2025), 'Odum Kuthira Chaadum Kuthira' (Aug 2025), and 'Mollywood Times' (Jun 2026).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Mollywood_Times",
+        "https://en.wikipedia.org/wiki/Anjaam_Pathiraa",
+        "https://www.newindianexpress.com/entertainment/entertainment-news/2020/Jul/15/first-in-india-malayalam-film-started-in-covid-19s-wake-enters-post-production-2170257.html"
+      ],
+      "notes": "Also credited as AU Productions on 'Bromance' (2025)."
+    },
+    {
+      "company_name": "Kavya Film Company",
+      "brand_or_dba": "Kavya Film Company",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Venu Kunnappilly",
+      "key_subsidiaries_or_brands": [
+        "Kavya Film Company"
+      ],
+      "business_summary": "High-scale Malayalam film production and distribution house founded by UAE-based Kochi entrepreneur Venu Kunnappilly, behind several historic box-office landmarks.",
+      "notable_credits_or_scale": "Launched 2019; produced 'Mamangam' (2019), 'Malikappuram' (2022), '2018: Everyone is a Hero' (2023, ₹180 Cr WW — India's Oscars entry), 'Anand Sreebala' (2024), 'Rekhachithram' (2025, ₹57.3 Cr WW), and 'Aadu 3' (Mar 2026, ₹121.3 Cr WW).",
+      "website": "https://www.kavyafilmcompany.com",
+      "source_urls": [
+        "https://www.kavyafilmcompany.com/about-us/",
+        "https://en.wikipedia.org/wiki/Aadu_3",
+        "https://en.wikipedia.org/wiki/Rekhachithram"
+      ],
+      "notes": "Managed by Venu Kunnappilly (Founder & MD) and Priya Venu."
+    },
+    {
+      "company_name": "Rejaputhra Visual Media",
+      "brand_or_dba": "Rejaputhra Visual Media",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Thiruvananthapuram",
+      "parent_or_group": "M. Renjith (Rajaputhra Renjith)",
+      "key_subsidiaries_or_brands": [
+        "Rejaputhra Visual Media"
+      ],
+      "business_summary": "Long-running Kerala production house producing Malayalam feature films, TV series, and OTT content across three decades, led by veteran producer M. Renjith.",
+      "notable_credits_or_scale": "Produced 'Koode' (2018), 'Thudarum' (Apr 2025, ₹238 Cr WW — #3 Malayalam film of 2025 and #1 Kerala domestic grosser of its run, starring Mohanlal & Shobana), and several classic Malayalam hits.",
+      "website": "https://rejaputhra.com",
+      "source_urls": [
+        "https://rejaputhra.com/",
+        "https://en.wikipedia.org/wiki/Thudarum",
+        "https://www.hindustantimes.com/regional-movies/anjali-menon-starts-shooting-for-next-project-starring-prithviraj-nazriya-nazim-and-parvathy/story-AnFYg2xVyoSk0oM7fUKRvO.html"
+      ],
+      "notes": "M. Renjith is married to actress-producer Chippy."
+    },
+    {
+      "company_name": "Ajith Vinayaka Films Private Limited",
+      "brand_or_dba": "Ajith Vinayaka Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kollam",
+      "parent_or_group": "Ajithkumar Sudhakaran (Vinayaka Ajith)",
+      "key_subsidiaries_or_brands": [
+        "Ajith Vinayaka Films"
+      ],
+      "business_summary": "Fast-rising Malayalam film production company producing acclaimed festival winners, sci-fi comedies, and critically applauded theatrical dramas.",
+      "notable_credits_or_scale": "Incorporated 24 Nov 2020 (FY24 revenue ₹8.33 Cr); produced 'Dhabari Quruvi' (2024), 'Gaganachari' (2024), 'Ponman' (Jan 2025), 'Sarkeet' (May 2025), 'Masthishka Maranam' (Feb 2026), 'Madhuvidhu' (Apr 2026), and 'Aasha' (Sep 2026).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/ajith-vinayaka-films-private-limited/U92100KL2020PTC065924",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "CIN U92100KL2020PTC065924, ROC Ernakulam; registered office in Kollam, Kerala."
+    },
+    {
+      "company_name": "Martin Prakkat Films",
+      "brand_or_dba": "Martin Prakkat Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Martin Prakkat",
+      "key_subsidiaries_or_brands": [
+        "Martin Prakkat Films"
+      ],
+      "business_summary": "Director-led Malayalam film production banner headed by National Award-winning filmmaker Martin Prakkat, known for gritty police procedurals and realistic thrillers.",
+      "notable_credits_or_scale": "Produced 'Nayattu' (2021), 'Iratta' (2023), 'Footage' (2024, co-prod), 'Officer on Duty' (Feb 2025, ₹54.25 Cr WW), and 'Hail Mary' (Nov 2026, co-prod with Green Room Productions).",
+      "website": "",
+      "source_urls": [
+        "https://www.thehindu.com/entertainment/movies/hail-mary-first-look-of-kunchacko-bobans-next-out/article71327225.ece",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025"
+      ],
+      "notes": "Frequently collaborates with actor Kunchacko Boban and writer Shahi Kabir."
+    },
+    {
+      "company_name": "Night Shift Studios",
+      "brand_or_dba": "Night Shift Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Chakravarthy Ramachandra & YNOT Studios (JV/Partner)",
+      "key_subsidiaries_or_brands": [
+        "Night Shift Studios"
+      ],
+      "business_summary": "Genre-focused horror and thriller film studio registered by producer Chakravarthy Ramachandra in partnership with Chennai's YNOT Studios (S. Sashikanth) to craft prestige Indian horror cinema.",
+      "notable_credits_or_scale": "Registered in 2021; produced 'Bramayugam' (Feb 2024, ₹85 Cr WW, starring Mammootty) and 'Diés Iraé' (Oct 2025, ₹83 Cr WW, starring Pranav Mohanlal), both directed by Rahul Sadasivan.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Di%C3%A9s_Ira%C3%A9",
+        "https://en.wikipedia.org/wiki/Chakravarthy_Ramachandra",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025"
+      ],
+      "notes": "Co-produces its Malayalam horror slate with Tamil Nadu-based YNOT Studios (dedupe note vs unlisted-tamil-telugu)."
+    },
+    {
+      "company_name": "Visual Romance",
+      "brand_or_dba": "Visual Romance",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Blessy (Ipe Thomas)",
+      "key_subsidiaries_or_brands": [
+        "Visual Romance"
+      ],
+      "business_summary": "Independent film production banner solely owned by National Award-winning director Blessy, dedicated to prestige literary adaptations and auteur dramas.",
+      "notable_credits_or_scale": "Produced 'Aadujeevitham: The Goat Life' (Mar 2024, ₹160 Cr WW — #2 highest-grossing Malayalam film of 2024, music by A. R. Rahman, sound by Resul Pookutty).",
+      "website": "https://thegoatlifefilm.com",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/The_Goat_Life",
+        "https://www.hindustantimes.com/entertainment/others/blessy-calls-out-attempts-to-create-social-unrest-using-prithviraj-sukumaran-starrer-aadujeevitham-101724584803622.html"
+      ],
+      "notes": "Blessy publicly confirmed in Aug 2024 that he is the sole owner and shareholder of Visual Romance."
+    },
+    {
+      "company_name": "Newton Cinema",
+      "brand_or_dba": "Newton Cinema",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Pan-India",
+        "Global OTT"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Anto Chittilappilly & Sanita Chittilappilly",
+      "key_subsidiaries_or_brands": [
+        "Newton Cinema"
+      ],
+      "business_summary": "Internationally oriented indie film and documentary production house operating between Kochi, Mumbai, Boston, San Francisco, and Los Angeles, backing festival-acclaimed South Indian features.",
+      "notable_credits_or_scale": "Founded in 2020; produced 'KISS' (2022), 'Lalanna's Song' (2022), 'Family' (2024, dir. Don Palathara), 'Paradise' (2024, dir. Prasanna Vithanage), 'Mayilaa' (2026), and 'Leftover' (2026, dir. Salim Ahamed).",
+      "website": "https://newtoncinema.com",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Newton_Cinema",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024"
+      ],
+      "notes": "Also appears in Wikipedia's Category:Malayalam film production companies."
+    },
+    {
+      "company_name": "Theatre of Dreams",
+      "brand_or_dba": "Theatre of Dreams",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Dolwin Kuriakose, Jinu V. Abraham & Darwin Kuriakose",
+      "key_subsidiaries_or_brands": [
+        "Theatre of Dreams"
+      ],
+      "business_summary": "Malayalam film production company partnering extensively with Saregama's Yoodlee Films on star-led crime, investigative, and game-thriller features.",
+      "notable_credits_or_scale": "Co-produced 'Kaapa' (2022), 'Anweshippin Kandethum' (Feb 2024, ₹50 Cr+ WW), and 'Bazooka' (Apr 2025, Mammootty & Gautham Menon).",
+      "website": "",
+      "source_urls": [
+        "https://english.mathrubhumi.com/movies-music/news/mammootty-starrer-bazooka-wraps-up-793f722f",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025"
+      ],
+      "notes": "Partnered on multiple projects with listed company Saregama India's Yoodlee Films (Theatre of Dreams itself is unlisted)."
+    },
+    {
+      "company_name": "Firefly Films",
+      "brand_or_dba": "Firefly Films & Arts",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Ajayya Kumar & Rajeev Menon",
+      "key_subsidiaries_or_brands": [
+        "Firefly Films"
+      ],
+      "business_summary": "Malayalam film production banner behind the breakout 2025 horror-comedy blockbuster 'Sarvam Maya', marking Nivin Pauly's major box-office comeback.",
+      "notable_credits_or_scale": "Produced 'Sarvam Maya' (Dec 2025, ₹153 Cr WW — #4 highest-grossing Malayalam film of 2025, directed by Akhil Sathyan in association with Akhil Sathyan Films).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sarvam_Maya",
+        "https://www.cinemaexpress.com/malayalam/news/2026/Feb/02/sarvam-maya-nivin-pauly-akhil-sathyan-film-grosses-150-crore",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025"
+      ],
+      "notes": "Co-credited with Akhil Sathyan Films on 'Sarvam Maya'."
+    },
+    {
+      "company_name": "WBTS Productions",
+      "brand_or_dba": "WBTS Productions (Vipin Das Productions)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Vipin Das",
+      "key_subsidiaries_or_brands": [
+        "WBTS Productions"
+      ],
+      "business_summary": "Malayalam film production house founded by filmmaker-writer Vipin Das, specializing in high-ROI youth comedies and ensemble crowd-pleasers.",
+      "notable_credits_or_scale": "Produced 'Vaazha: Biopic of a Billion Boys' (2024), 'Vyasanasametham Bandhumithradhikal' (Jun 2025), and 'Vaazha II: Biopic of a Billion Bros' (Apr 2026, ₹234–235 Cr WW — #3 Malayalam film of 2026).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Vaazha:_Biopic_of_a_Billion_Boys",
+        "https://en.wikipedia.org/wiki/Vaazha_II:_Biopic_of_a_Billion_Bros",
+        "https://www.cinemaexpress.com/malayalam/news/2023/Oct/10/vipin-das-to-script-and-produce-vaazha---biopic-of-a-billion-boys-48475.html"
+      ],
+      "notes": "Frequently partners with Imagin Cinemas, Signature Studios, Shine Screens, and Icon Studios/Cinemas."
+    },
+    {
+      "company_name": "Fragrant Nature Film Creations",
+      "brand_or_dba": "Fragrant Nature Film Creations",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Anne Sajeev & Sajeev P. K.",
+      "key_subsidiaries_or_brands": [
+        "Fragrant Nature Film Creations"
+      ],
+      "business_summary": "Independent Kerala film production and distribution company backing socially resonant dramas, mysteries, and ambitious genre films reaching international festivals.",
+      "notable_credits_or_scale": "Founded in 2009; produced 'Pranayam' (2011), 'Kinar'/'Keni' (2018), 'Qalb' (2024), 'Golam' (2024), 'Pariwar' (2025), 'United Kingdom of Kerala' (2025), and vampire thriller 'Half' (TIFF 2026 Midnight Madness premiere; Excel Ent/AA Films Hindi dist.).",
+      "website": "",
+      "source_urls": [
+        "https://bestfriendforever.be/wp-content/uploads/2026/08/BFF-HALF-PRESSKIT-2026-V4.pdf",
+        "https://www.screendaily.com/features/toronto-2026-preview-screens-guide-to-the-platform-and-midnight-madness-titles/5220013.article",
+        "https://en.wikipedia.org/wiki/Kinar_(film)"
+      ],
+      "notes": "Also acquired Indian theatrical distribution rights for select international films."
+    },
+    {
+      "company_name": "Joy Movie Productions LLP",
+      "brand_or_dba": "Joy Movie Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities",
+        "Animation & VFX",
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Dr. Joy's Ventures (Dr. Ajith Joy)",
+      "key_subsidiaries_or_brands": [
+        "Studio Iris",
+        "Iris Pixels",
+        "Joy Music"
+      ],
+      "business_summary": "Integrated Kochi film production and post-production ecosystem founded by Dr. Ajith Joy (former CMD, DDRC SRL Diagnostics), combining prestige cinema with DI/colour grading, VFX, and camera rentals.",
+      "notable_credits_or_scale": "Founded in 2021; produced 'Aattam' (2024, dir. Anand Ekarshi — IFFI 2023 Indian Panorama opening film & National Film Award winner for Best Feature Film).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Aattam",
+        "https://www.broadwayworld.com/bwwtv/article/Anand-Ekarshis-Debut-Feature-AATTAM-Selected-As-The-Opening-Film-Of-Indian-Panorama-At-IFFI-2023-20231024"
+      ],
+      "notes": "Operates affiliated Studio Iris (colour grading) and Iris Pixels (VFX) in Kochi."
+    },
+    {
+      "company_name": "Kokers Media Entertainments",
+      "brand_or_dba": "Kokers Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Siyad Koker",
+      "key_subsidiaries_or_brands": [
+        "Kokers Films"
+      ],
+      "business_summary": "Veteran Malayalam film production and distribution house founded by producer-exhibitor Siyad Koker, active from the mid-1980s commercial wave through contemporary releases.",
+      "notable_credits_or_scale": "Founded in 1985 with 'Koodum Thedi'; produced 15+ films including 'Summer in Bethlehem' (1998), 'Devadoothan' (2000), 'Apoorva Raagam' (2010), and 'Marivillin Gopurangal' (May 2024).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Kokers_Media_Entertainments",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024"
+      ],
+      "notes": "Formerly owned Kochi's Lulu and Mymoon theatre complexes (sold in 2006)."
+    },
+    {
+      "company_name": "Revathy Kalamandhir",
+      "brand_or_dba": "Revathy Kalamandhir",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Thiruvananthapuram",
+      "parent_or_group": "G. Suresh Kumar & Menaka",
+      "key_subsidiaries_or_brands": [
+        "Revathy Kalamandhir"
+      ],
+      "business_summary": "Iconic Malayalam film production banner founded by veteran producer-actor G. Suresh Kumar (successor to Sooryodaya Creations), behind landmark 1980s–1990s comedies and dramas.",
+      "notable_credits_or_scale": "Banner launched 1993 (Suresh Kumar producing since 1982); 32+ Malayalam films including 'Kashmeeram' (1994), 'Aaraam Thampuran' (1997), and 'Rathinirvedam' (2011).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/G._Suresh_Kumar",
+        "https://en.wikipedia.org/wiki/Rathinirvedam_(2011_film)"
+      ],
+      "notes": "G. Suresh Kumar has served as President of the Kerala Film Chamber of Commerce; parents of actress Keerthy Suresh."
+    },
+    {
+      "company_name": "Seven Arts International Limited",
+      "brand_or_dba": "Seven Arts / Seven Arts Release",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Tamil",
+        "Hindi"
+      ],
+      "hq_city": "Chennai",
+      "parent_or_group": "G. P. Vijayakumar",
+      "key_subsidiaries_or_brands": [
+        "Seven Arts Release"
+      ],
+      "business_summary": "Veteran Malayalam-focused film production and distribution company (unlisted public limited) headquartered in Chennai and operating closely with Kerala cinema since the mid-1980s.",
+      "notable_credits_or_scale": "Started 1985; produced 40–45 films and distributed 70+ films incl. 'Kathodu Kathoram', 'Panchagni', 'Thalavattam' (1986), 'Kireedam' (1989), 'Sadayam', 'Chakkaramuthu' (2006), 'Geethaanjali' (2013), and 'Kuselan' (Tamil).",
+      "website": "https://www.sevenarts.in",
+      "source_urls": [
+        "https://www.sevenarts.in/",
+        "https://keralafilmmarket.in/knowledge-series/beyond-borders",
+        "https://en.wikipedia.org/wiki/Chakkaramuthu"
+      ],
+      "notes": "Registered office at Nungambakkam, Chennai, serving primarily Malayalam cinema; G. P. Vijayakumar also served as President of Kerala Film Chamber. Unlisted."
+    },
+    {
+      "company_name": "Swargachitra",
+      "brand_or_dba": "Swargachitra / Swargachitra Appachan",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Swargachitra Appachan (P. D. Abraham)",
+      "key_subsidiaries_or_brands": [
+        "Swargachitra"
+      ],
+      "business_summary": "Storied Malayalam film production and distribution banner founded by veteran producer-distributor Swargachitra Appachan, responsible for some of the most revered films in Malayalam cinema history.",
+      "notable_credits_or_scale": "Produced 'Godfather' (1991), 'Manichitrathazhu' (1993 — National Award winner), 'Aniyathipraavu' (1997), and 'Manassinakkare' (2003).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Swargachitra_Appachan",
+        "https://en.wikipedia.org/wiki/Manichitrathazhu"
+      ],
+      "notes": "Legacy banner credited in Wikipedia's Malayalam cinema studio roster."
+    },
+    {
+      "company_name": "Kalasangham Films",
+      "brand_or_dba": "Kalasangham Films / Kalasangham Release",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "hq_city": "Kottayam",
+      "parent_or_group": "M. M. Hamsa",
+      "key_subsidiaries_or_brands": [
+        "Kalasangham Release"
+      ],
+      "business_summary": "Private Malayalam film production and distribution company based in Kottayam, distributing Malayalam and Tamil theatrical titles across Kerala.",
+      "notable_credits_or_scale": "Founded in 2001 by M. M. Hamsa; distributed titles including 'Madras' (2014, Tamil in Kerala) and 'Chandrettan Evideya' (2015).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Kalasangham_Films",
+        "https://en.wikipedia.org/wiki/Chandrettan_Evideya"
+      ],
+      "notes": "Headquartered in Kottayam, Kerala."
+    },
+    {
+      "company_name": "Udaya Pictures",
+      "brand_or_dba": "Udaya Studios / K&K Combines / Excel Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Alappuzha",
+      "parent_or_group": "Kunchacko Family (Kunchacko Boban)",
+      "key_subsidiaries_or_brands": [
+        "Udaya Studios",
+        "K & K Combines (historic)",
+        "Excel Productions (historic)"
+      ],
+      "business_summary": "Kerala's first and most iconic film studio (est. 1947 in Pathirappally, Alappuzha), instrumental in moving Malayalam cinema from Madras to Kerala; revived in 2016 as Udaya Pictures by actor Kunchacko Boban.",
+      "notable_credits_or_scale": "Produced ~100 films in its golden era under K&K Combines and Excel Productions starting with 'Vellinakshatram' (1949) and 'Nalla Thanka' (1950); revived for 'Kochauvva Paulo Ayyappa Coelho' (2016), 'Nna Thaan Case Kodu' (2022), 'Bougainvillea' (2024), and 'Oru Durooha Saahacharyathil' (Apr 2026).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Udaya_Studios",
+        "https://en.wikipedia.org/wiki/Nalla_Thanka",
+        "https://en.wikipedia.org/wiki/Kunchacko_Boban",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Historic K&K Combines (Kunchacko & K. V. Koshy) and Excel Productions (X. L. Productions) are folded here as historical divisions of Udaya Studios."
+    },
+    {
+      "company_name": "Merryland Cinemas",
+      "brand_or_dba": "Merryland Studio / Neela Productions / Vaika Merryland Release",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities",
+        "Film Exhibition (Multiplexes & Cinemas)"
+      ],
+      "film_industries": [
+        "Malayalam",
+        "Tamil"
+      ],
+      "hq_city": "Thiruvananthapuram",
+      "parent_or_group": "Subramaniam Family (Visakh Subramaniam)",
+      "key_subsidiaries_or_brands": [
+        "Merryland Studio",
+        "Neela Productions (historic)",
+        "Vaika Merryland Release"
+      ],
+      "business_summary": "Kerala's second historic film studio (est. 1950–1951 by P. Subramaniam), revived in 2022 under grandson Visakh Subramaniam as Merryland Cinemas and expanded into Tamil-to-Kerala distribution in 2024.",
+      "notable_credits_or_scale": "70+ golden-era films via Neela Productions (1951–1979); modern revival hits 'Hridayam' (2022), 'Varshangalkku Shesham' (2024, ₹81.6 Cr WW), and 'Karam' (Sep 2025).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Merryland_Studio",
+        "https://en.wikipedia.org/wiki/Visakh_Subramaniam",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2024"
+      ],
+      "notes": "Visakh Subramaniam is also a partner in Funtastic Films (with Aju Varghese & Dhyan Sreenivasan) and launched Vaika Merryland Release in 2024."
+    },
+    {
+      "company_name": "Navodaya Studio",
+      "brand_or_dba": "Navodaya Studio / Navodaya Appachan",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Malayalam",
+        "Pan-India"
+      ],
+      "hq_city": "Kochi",
+      "parent_or_group": "Navodaya Group (Appachan / Jijo Punnoose family)",
+      "key_subsidiaries_or_brands": [
+        "Navodaya Studio"
+      ],
+      "business_summary": "Pioneering Kochi film studio established by Navodaya Appachan (brother of Udaya Studios' Kunchacko), famous for technical firsts in Indian cinema including India's first 3D film and first Malayalam CinemaScope film.",
+      "notable_credits_or_scale": "Founded 1976; produced 'Thacholi Ambu' (1978, first Malayalam CinemaScope), 'Manjil Virinja Pookkal' (1980, Mohanlal's debut), 'Padayottam' (1982, India's first 70mm), and 'My Dear Kuttichathan' (1984, India's first 3D film).",
+      "website": "https://www.navodayastudio.com",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Navodaya_Studio",
+        "https://www.navodayastudio.com/history",
+        "https://en.wikipedia.org/wiki/Navodaya_Appachan"
+      ],
+      "notes": "J. C. Daniel Award recipient for contributions to Malayalam cinema. Active family enterprise in Kochi (also associated with theme-park heritage)."
+    },
+    {
+      "company_name": "Grihalakshmi Productions",
+      "brand_or_dba": "Grihalakshmi Productions / S-Cube Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Kozhikode",
+      "parent_or_group": "KTC Group (P. V. Gangadharan Family)",
+      "key_subsidiaries_or_brands": [
+        "S Cube Films (SCube Films)"
+      ],
+      "business_summary": "Revered Kozhikode-based Malayalam film production house founded by late industrialist P. V. Gangadharan, carried forward today by his daughters (Shenuga, Shegna & Sherga) via subsidiary S Cube Films.",
+      "notable_credits_or_scale": "Founded 1977 with 'Sujatha'; produced 22 landmark films incl. 'Oru Vadakkan Veeragatha' (1989), 'Ekalavyan' (1993), 'Kanakkinavu' (1996), and 'Achuvinte Amma' (2005) (2 National & 5 Kerala State Awards). Subsidiary S Cube Films produced 'Uyare' (2019), 'Janaki Jaane' (2023), and announced its 3rd film with Vismaya Mohanlal in Sep 2026.",
+      "website": "https://scubefilms.com",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/P._V._Gangadharan",
+        "https://scubefilms.com/",
+        "https://english.truevisionnews.com/news/384199/vismaya-mohanlal-s-cube-films-third-movie-arun-bose"
+      ],
+      "notes": "P. V. Gangadharan passed away on 13 Oct 2023. S Cube Films is folded as Grihalakshmi's active subsidiary banner (also note parent family ties to KTC Group & Mathrubhumi)."
+    },
+    {
+      "company_name": "Pranavam Arts International",
+      "brand_or_dba": "Pranavam Arts / Pranamam Pictures",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Defunct",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Thiruvananthapuram",
+      "parent_or_group": "Mohanlal",
+      "key_subsidiaries_or_brands": [
+        "Pranamam Pictures (distribution)"
+      ],
+      "business_summary": "Historic Malayalam film production and distribution banner founded by actor Mohanlal prior to Aashirvad Cinemas, famed for prestige dramas and big-budget historical epics.",
+      "notable_credits_or_scale": "Founded 1990; produced 11 films including 'His Highness Abdullah' (1990), 'Bharatham' (1991), 'Kamaladalam' (1992), 'Kaalapani' (1996), and 'Vanaprastham' (1999, National Award for Best Feature Film & Cannes Un Certain Regard).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Pranavam_Arts_International",
+        "https://en.wikipedia.org/wiki/Mohanlal"
+      ],
+      "notes": "Largely inactive/superseded after Aashirvad Cinemas launched in 1999 (last sporadic co-credit 'Kandahar', 2010)."
+    },
+    {
+      "company_name": "Kerala State Film Development Corporation Limited",
+      "brand_or_dba": "KSFDC / Chitranjali Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Post-Production, Labs & Studio Facilities",
+      "secondary_verticals": [
+        "Film Production",
+        "Film Exhibition (Multiplexes & Cinemas)"
+      ],
+      "film_industries": [
+        "Malayalam"
+      ],
+      "hq_city": "Thiruvananthapuram",
+      "parent_or_group": "Government of Kerala (Public Sector Undertaking)",
+      "key_subsidiaries_or_brands": [
+        "Chitranjali Studio",
+        "Kairali/Sree/Nila Theatre Network"
+      ],
+      "business_summary": "State-owned public-sector corporation established to build Malayalam cinema infrastructure inside Kerala — operating the 75-acre Chitranjali Studio, labs, theatres, and actively funding/producing indie and women-directed Malayalam films.",
+      "notable_credits_or_scale": "Established in 1975; Chitranjali Studio houses Asia's second-largest soundproof indoor floor (12,000 sq ft), outdoor units, and labs; produced 2025 state-backed titles 'Ariku' and 'Pralayashesham Oru Jalakanyaka'.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Chitranjali_Studio",
+        "https://en.wikipedia.org/wiki/P.R.S._Pillai",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2025"
+      ],
+      "notes": "Unlisted government enterprise (PSU) under the Government of Kerala."
+    },
+    {
+      "company_name": "Hombale Films",
+      "brand_or_dba": "Hombale Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Kannada",
+        "Telugu",
+        "Malayalam",
+        "Tamil",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Hombale Group (Vijay Kiragandur & Chaluve Gowda)",
+      "key_subsidiaries_or_brands": [
+        "Hombale Films",
+        "KRG Studios (sister company)"
+      ],
+      "business_summary": "India's premier pan-India blockbuster studio headquartered in Bengaluru, operating integrated film production, domestic/overseas distribution, marketing, and franchise world-building across Kannada, Telugu, Malayalam, and Tamil cinema.",
+      "notable_credits_or_scale": "Founded 2012; produced 'KGF: Chapter 1' (2018), 'KGF: Chapter 2' (2022, ₹1,215 Cr WW), 'Kantara' (2022, ₹407.8 Cr WW), 'Salaar: Part 1' (2023), 'Bagheera' (2024), 'Yuva' (2024), 'Kantara: Chapter 1' (Oct 2025, ₹850–852 Cr WW, Oscar General Entry eligible), and presented 'Mahavatar Narsimha' (2025); entered overseas distribution in May 2026 with Ram Charan's 'Peddi'.",
+      "website": "https://www.hombalefilms.com",
+      "source_urls": [
+        "https://www.hombalefilms.com/",
+        "https://en.wikipedia.org/wiki/Hombale_Films",
+        "https://www.medianews4u.com/hombale-films-enters-overseas-distribution-space-with-ram-charan-starrer-peddi/",
+        "https://www.indiatoday.in/movies/regional-cinema/story/indias-kantara-chapter-1-and-tanvi-become-eligible-for-oscars-best-picture-race-2849111-2026-01-09",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Confirmed still privately held and unlisted as of Dec 24, 2026. Upcoming slate includes 'Salaar 2', 'KGF 3', and the 7-film 'Mahavatar Cinematic Universe'."
+    },
+    {
+      "company_name": "KVN Productions",
+      "brand_or_dba": "KVN Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Tamil",
+        "Malayalam",
+        "Telugu",
+        "Hindi",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "KVN Group (Venkat K. Narayana)",
+      "key_subsidiaries_or_brands": [
+        "KVN Productions",
+        "KVN-Monster Mind Creations LLP (JV)"
+      ],
+      "business_summary": "Deep-pocketed Bengaluru-based pan-India production and Karnataka theatrical distribution powerhouse founded by real-estate executive Venkat K. Narayana, scaling aggressively across Kannada, Tamil, Malayalam, and Telugu tentpoles.",
+      "notable_credits_or_scale": "Founded 2020; produced 'Toxic' (Aug 2026, ₹320–341.4 Cr WW, w/ Monster Mind), Vijay's final film 'Jana Nayagan' (Jul 2026, ₹320–325 Cr WW, Tamil), 'KD: The Devil' (Apr 2026, ₹24 Cr WW), 'Balan: The Boy' (Jun 2026, Malayalam), 'Cult' (2026), and 'Bail' (2026); major Karnataka distributor ('Krishnam Pranaya Sakhi', 'Martin', 'Love Mocktail 3').",
+      "website": "https://www.kvnproductions.co.in",
+      "source_urls": [
+        "https://www.kvnproductions.co.in/about-us",
+        "https://en.wikipedia.org/wiki/KVN_Productions",
+        "https://en.wikipedia.org/wiki/Jana_Nayagan",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2026",
+        "https://en.wikipedia.org/wiki/List_of_Malayalam_films_of_2026"
+      ],
+      "notes": "Venkat K. Narayana formerly led Prestige Group. 'Jana Nayagan' faced CBFC delays and an Apr 2026 leak before releasing Jul 23, 2026. Unlisted as of Dec 2026."
+    },
+    {
+      "company_name": "Monster Mind Creations LLP",
+      "brand_or_dba": "Monster Mind Creations",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Hindi",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Yash (Naveen Kumar Gowda)",
+      "key_subsidiaries_or_brands": [
+        "KVN-Monster Mind Creations LLP (JV)"
+      ],
+      "business_summary": "Bengaluru-based motion picture production LLP founded by pan-India star Yash, backing global-scale action epics and India's most expensive mythological tentpole.",
+      "notable_credits_or_scale": "Incorporated 03 Nov 2020 (LLPIN AAU-5511); co-produced 'Toxic: A Fairy Tale for Grown-Ups' (Aug 2026, ₹320–341.4 Cr WW, w/ KVN Productions) and co-producer of 'Ramayana' (2026, ₹1,951 Cr+ WW with Prime Focus Studios / DNEG).",
+      "website": "https://monstermindcreations.work",
+      "source_urls": [
+        "https://monstermindcreations.work/",
+        "https://www.zaubacorp.com/MONSTER-MIND-CREATIONS-LLP-AAU-5511",
+        "https://en.wikipedia.org/wiki/Toxic_(2026_film)",
+        "https://www.sacnilk.com/box-office-all-records/Mollywood-Day-20-Highest-Collection-Movie"
+      ],
+      "notes": "Designated partners include Yash and Prashant Hardikar Dileep. Also holds JV KVN-Monster Mind Creations LLP (LLPIN ACC-6418)."
+    },
+    {
+      "company_name": "PRK Productions",
+      "brand_or_dba": "PRK Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Dr. Rajkumar Family (Ashwini Puneeth Rajkumar)",
+      "key_subsidiaries_or_brands": [
+        "PRK Audio"
+      ],
+      "business_summary": "Prominent Kannada film production, distribution, and music company founded by the late superstar Puneeth Rajkumar and managed since 2021 by Ashwini Puneeth Rajkumar, championing fresh content-driven filmmakers.",
+      "notable_credits_or_scale": "Backed 'Kavaludaari' (2019), 'Mayabazar 2016' (2020), 'Gandhada Gudi' (2022), 'Aachar & Co' (2023), 'O2' (2024), and 'Ekka' (Jul 2025, ₹12 Cr WW, w/ KRG Studios & Jayanna Films).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/PRK_Productions",
+        "https://en.wikipedia.org/wiki/Puneeth_Rajkumar",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "PRK Audio operates as its affiliated music label; fourth-generation Rajkumar family banner alongside Sri Vajreshwari, Geetha Pictures, and Shri Mutthu Cine Services."
+    },
+    {
+      "company_name": "Paramvah Studios",
+      "brand_or_dba": "Paramvah Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Rakshit Shetty & Govind Sahai Gupta",
+      "key_subsidiaries_or_brands": [
+        "Paramvah Studios"
+      ],
+      "business_summary": "New-wave Kannada film production, marketing, and distribution studio co-founded by actor-director Rakshit Shetty, widely credited with elevating modern Sandalwood storytelling and pan-India resonance.",
+      "notable_credits_or_scale": "Founded 2015; produced 'Kirik Party' (2016), 'Avane Srimannarayana' (2019), '777 Charlie' (2022, ₹102.8 Cr WW), 'Sapta Sagaradaache Ello' Sides A & B (2023), 'Bachelor Party' (2024), 'Ibbani Tabbida Ileyali' (2024), and 'Mithya' (Mar 2025).",
+      "website": "https://www.paramvah.com/about.html",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Paramvah_Studios",
+        "https://www.paramvah.com/about.html",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Named in Wikipedia's Kannada cinema main distributors list."
+    },
+    {
+      "company_name": "KRG Studios",
+      "brand_or_dba": "KRG Studios / KRG Connects",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Kannada",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Karthik Gowda & Yogi G. Raj (Hombale sister company)",
+      "key_subsidiaries_or_brands": [
+        "KRG Connects (marketing)"
+      ],
+      "business_summary": "Bengaluru-based film production, theatrical distribution, and movie-marketing company; sister company of Hombale Films handling Karnataka distribution for Kannada and non-Kannada blockbusters.",
+      "notable_credits_or_scale": "Dist. launched 2017 (100+ films distributed incl. 'KGF: Chapter 1'); production & KRG Connects launched 2020; produced 'Rathnan Prapancha' (2021), 'Powder' (2024), 'Ekka' (Jul 2025, ₹12 Cr WW), and 'Mango Pachcha' (Jun 2026).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/KRG_Studios",
+        "https://en.wikipedia.org/wiki/KGF:_Chapter_1",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2026"
+      ],
+      "notes": "Sister concern closely associated with Hombale Films."
+    },
+    {
+      "company_name": "Jayanna Films",
+      "brand_or_dba": "Jayanna Combines / Jayanna Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Jayanna & Bhogendra",
+      "key_subsidiaries_or_brands": [
+        "Jayanna Combines"
+      ],
+      "business_summary": "Long-standing Kannada commercial film production and distribution house founded by producers Jayanna and Bhogendra, backing major Sandalwood star vehicles for three decades.",
+      "notable_credits_or_scale": "Founded 1995; 20+ production credits incl. 'Mr. and Mrs. Ramachari' (2014), 'Boxer' (2015), 'Royal' (Jan 2025), and 'Ekka' (Jul 2025, ₹12 Cr WW, w/ PRK & KRG Studios).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Jayanna_Films",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025",
+        "https://southsidestudio.in/campaigns/production-houses/jayanna-films/"
+      ],
+      "notes": "Headquartered on Seshadri Road / Gandhinagar hub, Bengaluru."
+    },
+    {
+      "company_name": "Rockline Entertainments Private Limited",
+      "brand_or_dba": "Rockline Entertainments / Rockline Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Hindi",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Rockline Venkatesh",
+      "key_subsidiaries_or_brands": [
+        "Rockline Productions"
+      ],
+      "business_summary": "Veteran Kannada and pan-India film production and distribution house owned by actor-producer Rockline Venkatesh, active across mass Kannada hits, Hindi blockbusters, and regional distribution.",
+      "notable_credits_or_scale": "Started production 1996; 40+ productions incl. 'Preethse', 'Mourya', 'Ajay' (2006), 'Bajrangi Bhaijaan' (2015, co-prod, National Award), 'Natasaarvabhowma' (2019), 'Kurukshetra' (2019, co-prod & dist.), 'Kaatera' (Dec 2023, ₹80.5 Cr WW), and 'Karataka Damanaka' (Mar 2024).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Rockline_Venkatesh",
+        "https://en.wikipedia.org/wiki/Kaatera",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024"
+      ],
+      "notes": "Named in Wikipedia's Kannada cinema main distributors list."
+    },
+    {
+      "company_name": "Daali Pictures",
+      "brand_or_dba": "Daali Pictures / Daali Pictures Somanna Talkies LLP",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Dhananjaya (Kalenahalli Adaviswamy Dhananjaya)",
+      "key_subsidiaries_or_brands": [
+        "Daali Pictures Somanna Talkies LLP"
+      ],
+      "business_summary": "Actor-producer Dhananjaya's Bengaluru-based Kannada film production banner focused on commercial-yet-rooted stories and launching newcomer filmmakers.",
+      "notable_credits_or_scale": "LLP incorporated 18 Aug 2021 (LLPIN AAY-2329); produced 'Badava Rascal' (2021), 'Head Bush' (2022), 'Tagaru Palya' (2023), 'Vidyapati' (Apr 2025), 'JC: The University' (Feb 2026), and 'Mother Promise' (Jul 2026).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Dhananjaya_(actor)",
+        "https://www.thecompanycheck.com/company/daali-pictures-somanna-talkies-llp/AAY-2329",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2026"
+      ],
+      "notes": "Also linked with Somanna Talkies partnership in Bengaluru."
+    },
+    {
+      "company_name": "Pushkar Films",
+      "brand_or_dba": "Pushkar Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Malayalam"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Pushkara Mallikarjunaiah",
+      "key_subsidiaries_or_brands": [
+        "Pushkar Films"
+      ],
+      "business_summary": "Independent Kannada (and cross-border Malayalam) film production and distribution company founded by Tumkuru-origin producer Pushkara Mallikarjunaiah, backing acclaimed new-wave features.",
+      "notable_credits_or_scale": "Credits include 'Godhi Banna Sadharana Mykattu' (2016), 'Avane Srimannarayana' (2019, co-prod), 'Thinkalazhcha Nishchayam' (2021, Malayalam National Award winner), 'Avatara Purusha' (2022) & 'Avatara Purusha 2' (Apr 2024).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Pushkar_Films",
+        "https://en.wikipedia.org/wiki/Pushkara_Mallikarjunaiah",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024"
+      ],
+      "notes": "Named in Wikipedia's Kannada cinema main distributors list."
+    },
+    {
+      "company_name": "Sri Vajreshwari Cine Combines",
+      "brand_or_dba": "Sri Vajreshwari Combines / Poornima Enterprises",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Dr. Rajkumar Family (Parvathamma Rajkumar Estate / Raghavendra Rajkumar)",
+      "key_subsidiaries_or_brands": [
+        "Poornima Enterprises",
+        "Dakshayani Combines"
+      ],
+      "business_summary": "The single most iconic family-owned banner in Kannada cinema history, founded by Dr. Rajkumar and Parvathamma Rajkumar to produce and distribute over 87 Kannada films starring Dr. Rajkumar, Shivarajkumar, Raghavendra Rajkumar, and Puneeth Rajkumar.",
+      "notable_credits_or_scale": "Family production house started 1975 ('Thrimurthy'); current entity registered 14 Jan 1991; produced 'Shankar Guru' (1978), 'Om' (1995 — Limca record 550+ re-releases), 'Appu' (2002), and dozens of Kannada classics.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sri_Vajreshwari_Combines",
+        "https://en.wikipedia.org/wiki/Parvathamma_Rajkumar"
+      ],
+      "notes": "Note: Wikipedia infobox cites 1991 incorporation (Puneeth Rajkumar) while History section documents 1975 launch with 'Thrimurthy'; Gandhinagar street renamed Vajreshwari Road in 2017. Poornima Enterprises folded here."
+    },
+    {
+      "company_name": "Shalini Arts",
+      "brand_or_dba": "Shalini Arts / Mysore Talkies",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Jack Manju (Manjunath Gowda)",
+      "key_subsidiaries_or_brands": [
+        "Mysore Talkies (distribution)"
+      ],
+      "business_summary": "Major Kannada film production and Karnataka theatrical distribution house founded by veteran distributor and producer Jack Manju (a longtime associate of Kiccha Sudeep).",
+      "notable_credits_or_scale": "Produced Sudeep's 3D pan-India tentpole 'Vikrant Rona' (2022); distributed hits including 'Amma I Love You' (2018) and major Karnataka theatrical titles via Mysore Talkies.",
+      "website": "",
+      "source_urls": [
+        "https://www.thehindu.com/entertainment/movies/anup-bhandaris-phantom-shoot-with-kichcha-sudeep-takes-off/article32702574.ece",
+        "https://en.wikipedia.org/wiki/Amma_I_Love_You"
+      ],
+      "notes": "One of Karnataka's largest independent theatrical distributors alongside KRG Studios and KVN."
+    },
+    {
+      "company_name": "Sri Eshwari Productions",
+      "brand_or_dba": "Eshwari Productions / Sri Eswari Combines",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Tamil",
+        "Telugu",
+        "Hindi"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "N. Veeraswamy Family (V. Ravichandran)",
+      "key_subsidiaries_or_brands": [
+        "Sri Eswari Combines"
+      ],
+      "business_summary": "Pioneering multi-generational Kannada production and distribution house founded by producer N. Veeraswamy and led by actor-director V. Ravichandran, behind foundational Sandalwood classics.",
+      "notable_credits_or_scale": "Active 50+ years (since ~1970–1971); produced 'Kula Gourava' (1971), 'Naagarahaavu' (1972), 'Bhootayyana Maga Ayyu' (1974), 'Premaloka' (1987), 'Shanti Kranti' (1991), and 'Apoorva' (2016).",
+      "website": "",
+      "source_urls": [
+        "https://chitraloka.com/articles/news/4842-veeraswamy-profile",
+        "https://en.wikipedia.org/wiki/Kannada_cinema",
+        "https://chiloka.com/celebrity/sri-eshwari-productions/filmography"
+      ],
+      "notes": "Named in Wikipedia's Kannada cinema main distributors list as Sri Eswari Combines."
+    },
+    {
+      "company_name": "Supriyanvi Picture Studio",
+      "brand_or_dba": "Supriyanvi Productions / Supriyanvi Picture Studio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Priya Sudeep (Kiccha Sudeep Family)",
+      "key_subsidiaries_or_brands": [
+        "Supriyanvi Productions"
+      ],
+      "business_summary": "Kannada film production studio owned by Priya Sudeep (wife of actor Kiccha Sudeep), backing family-linked releases and opening script-development calls for fresh Kannada writers.",
+      "notable_credits_or_scale": "Co-produced 'Mango Pachcha' (Jun 2026, w/ KRG Studios, launching Sanchith Sanjeev) and upcoming 'Devaraaya' (w/ People Media Factory); launched open writer call in Jun 2026.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2026",
+        "https://kannada.asianetnews.com/sandalwood/if-you-have-a-brilliant-story-then-you-could-have-work-at-kiccha-sudeep-wife-priya-sudeep-supriyanvi-picture-studio/articleshow-9dzropl",
+        "https://southsidestudio.in/campaigns/production-houses/supriyanvi-picture-studio/"
+      ],
+      "notes": "Distinct from Sudeep's own banner Kiccha Creations."
+    },
+    {
+      "company_name": "Umapathy Films",
+      "brand_or_dba": "Umapathy Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Umapathy Srinivas Gowda",
+      "key_subsidiaries_or_brands": [
+        "Umapathy Films"
+      ],
+      "business_summary": "Commercial Kannada film production house founded by businessman-politician Umapathy Srinivas Gowda, known for big-budget mass entertainers with top Sandalwood stars.",
+      "notable_credits_or_scale": "Founded 2017 with 'Hebbuli'; produced 'Roberrt' (2021), 'Madhagaja' (2021), and co-produced 'Upadhyaksha' (Jan 2024, ₹10 Cr WW, w/ DN Cinemas).",
+      "website": "",
+      "source_urls": [
+        "https://thesouthfirst.com/topstory/many-stars-of-kannada-film-industry-contesting-karnataka-assembly-elections-2023/",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024"
+      ],
+      "notes": "Founder broke ground in 2021 on a proposed 25-acre film city near Bengaluru."
+    },
+    {
+      "company_name": "Thoogudeepa Productions",
+      "brand_or_dba": "Thoogudeepa Productions / Thoogudeepa Distributors",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Darshan & Dinakar Thoogudeepa Family",
+      "key_subsidiaries_or_brands": [
+        "Thoogudeepa Distributors"
+      ],
+      "business_summary": "Family-run Kannada film production and Karnataka distribution banner founded by actor Darshan Thoogudeepa and brother-director Dinakar Thoogudeepa.",
+      "notable_credits_or_scale": "Founded 2006 ('Jothe Jotheyali'); produced 'Navagraha' (2008), 'Bulbul' (2013), and distributed major Kannada blockbusters across Karnataka.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Darshan_(Kannada_actor)",
+        "https://en.wikipedia.org/wiki/Kannada_cinema"
+      ],
+      "notes": "Named in Wikipedia's Kannada cinema main distributors list as Thoogudeepa Distributors."
+    },
+    {
+      "company_name": "Rambabu Productions",
+      "brand_or_dba": "Rambabu Productions (Soorappa Babu)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Tamil"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Soorappa Babu",
+      "key_subsidiaries_or_brands": [
+        "Rambabu Productions"
+      ],
+      "business_summary": "Established commercial Kannada film production house led by veteran producer Soorappa Babu, specializing in big-budget action franchises.",
+      "notable_credits_or_scale": "Produced 'Kotigobba 2' (2016) and 'Kotigobba 3' (2021, ₹39.1 Cr WW), starring Kichcha Sudeep.",
+      "website": "",
+      "source_urls": [
+        "https://www.thenewsminute.com/flix/watch-kichcha-sudeep-and-madonna-sebastian-s-kotigobba-3-trailer-promising-156224",
+        "https://nettv4u.com/celebrity/tamil/producer/soorappa-babu"
+      ],
+      "notes": "Also known in Kannada/Tamil trade press simply as Soorappa Babu's banner."
+    },
+    {
+      "company_name": "Sandesh Productions",
+      "brand_or_dba": "Sandesh Combines / Sri Sandesh Combines",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Mysuru",
+      "parent_or_group": "Sandesh Nagaraj",
+      "key_subsidiaries_or_brands": [
+        "Sandesh Combines"
+      ],
+      "business_summary": "Veteran Kannada film production banner active for over 25 years, led by hotelier-producer Sandesh Nagaraj (Sandesh The Prince group).",
+      "notable_credits_or_scale": "Produced 'Prince' (2011), 'Airavata' (2015), 'Amar' (2019), and 'GST' (Nov 2025, co-prod with Lokesh Productions).",
+      "website": "https://www.sandeshproductions.com",
+      "source_urls": [
+        "https://www.sandeshproductions.com/about-us/",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Operates out of Mysuru and Bengaluru."
+    },
+    {
+      "company_name": "Mars Distributors",
+      "brand_or_dba": "Mars Films / Mars Distributors",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "V. H. Suresh (Mars Suresh)",
+      "key_subsidiaries_or_brands": [
+        "Mars Films"
+      ],
+      "business_summary": "Veteran Gandhinagar-based Karnataka theatrical film distribution firm led by former KFCC Vice President V. H. Suresh ('Mars Suresh'), distributing Kannada and dubbed regional releases statewide.",
+      "notable_credits_or_scale": "Active multi-decade distributor listed in Wikipedia's Kannada cinema main distributors roster; handled dozens of Karnataka theatrical releases incl. 'Krishna Rukku' (2016).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Kannada_cinema",
+        "https://www.thehindu.com/entertainment/movies/remembering-prathima-devi/article34271735.ece",
+        "https://indiankanoon.org/doc/186309842/"
+      ],
+      "notes": "One of the hallmark Gandhinagar (Bengaluru) distribution houses."
+    },
+    {
+      "company_name": "Kiccha Creations",
+      "brand_or_dba": "Kichcha Creatiions / Kiccha Creations",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Kiccha Sudeepa",
+      "key_subsidiaries_or_brands": [
+        "Kiccha Creations"
+      ],
+      "business_summary": "Actor-director Kiccha Sudeepa's personal Kannada film production company, backing his directorial vehicles, remakes, and pan-India action co-productions.",
+      "notable_credits_or_scale": "Active since 2006 ('My Autograph'); credited on 'No 73, Shantinivasa' (2007), 'Maanikya' (2014), 'Jigarthanda' (2016), 'Max' (Dec 2024, ₹62 Cr WW — #1 Kannada film of 2024, w/ V Creations), and 'Mark' (Dec 2025, ₹51.3 Cr WW, w/ Sathya Jyothi Films).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Sudeepa",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Frequently co-produces big-ticket films with Tamil banners (V Creations, Sathya Jyothi Films)."
+    },
+    {
+      "company_name": "Ramu Enterprises",
+      "brand_or_dba": "Ramu Films / Ramu Enterprises",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Late Ramu & Malashri Family",
+      "key_subsidiaries_or_brands": [
+        "Ramu Films"
+      ],
+      "business_summary": "Prolific commercial Kannada film production house founded by late producer Ramu ('Koti Ramu'), famed for high-budget action dramas starring his wife Malashri and top Sandalwood leads.",
+      "notable_credits_or_scale": "Produced 30+ commercial Kannada films across three decades, including 'Lockup Death' (1994), 'AK 47' (1999), 'Kalasipalya' (2004), and 'Ganga' (2015).",
+      "website": "",
+      "source_urls": [
+        "https://www.indiatvnews.com/entertainment/news/leading-kannada-film-producer-ramu-dies-of-covid-700693",
+        "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/my-banner-has-always-been-about-commercial-family-entertainers-and-i-will-continue-that/articleshow/59863090.cms"
+      ],
+      "notes": "Founder Ramu passed away in April 2021 due to COVID-19."
+    },
+    {
+      "company_name": "Rishab Shetty Films",
+      "brand_or_dba": "Rishab Shetty Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Rishab Shetty",
+      "key_subsidiaries_or_brands": [
+        "Rishab Shetty Films"
+      ],
+      "business_summary": "Bengaluru-based independent production banner founded by National Award-winning filmmaker-actor Rishab Shetty, championing coastal/rural Karnataka stories, debut directors, and festival cinema.",
+      "notable_credits_or_scale": "Produced 'Sarkari Hi. Pra. Shaale, Kasaragodu' (2018, National Award), 'Katha Sangama' (2019), 'Hero' (2021), 'Pedro' (2021), 'Shivamma' (Jun 2024), and 'Laughing Buddha' (Aug 2024); held 4,000+ actor mega audition in Bengaluru in Oct 2026.",
+      "website": "",
+      "source_urls": [
+        "https://www.cinemaexpress.com/kannada/news/2026/Oct/02/over-4000-hopeful-actors-turn-up-for-rishab-shetty-films-mega-audition-in-bengaluru",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024"
+      ],
+      "notes": "Separate from Hombale Films (which produces Rishab Shetty's 'Kantara' franchise)."
+    },
+    {
+      "company_name": "Lighter Buddha Films",
+      "brand_or_dba": "Lighter Buddha Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Raj B. Shetty, Shashidhar Shetty Baroda & Ravi Rai Kalasa",
+      "key_subsidiaries_or_brands": [
+        "Lighter Buddha Films"
+      ],
+      "business_summary": "Content-first Kannada production house co-founded by actor-director Raj B. Shetty and coastal Karnataka collaborators, known for inventive genre comedies and culturally rooted narratives.",
+      "notable_credits_or_scale": "Backed 'Garuda Gamana Vrishabha Vahana' (2021, associated) and produced sleeper mega-hit 'Su From So' (Jul 2025, ₹125 Cr WW — #3 highest-grossing Kannada film of 2025).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Su_From_So",
+        "https://en.wikipedia.org/wiki/Raj_B._Shetty",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Active production house with strong Tulunadu/Mangaluru creative roots."
+    },
+    {
+      "company_name": "Geetha Pictures",
+      "brand_or_dba": "Geetha Pictures / Geeta Pictures",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Geetha Shivarajkumar (Dr. Rajkumar Family)",
+      "key_subsidiaries_or_brands": [
+        "Geetha Pictures"
+      ],
+      "business_summary": "Kannada film production house founded by Geetha Shivarajkumar (wife of superstar Dr. Shivarajkumar), producing large-scale neo-noir action and period dramas.",
+      "notable_credits_or_scale": "Debuted with 'Vedha' (2022); produced 'Bhairathi Ranagal' (Nov 2024, ₹30 Cr WW — #3 highest-grossing Kannada film of 2024).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Bhairathi_Ranagal",
+        "https://www.thehindu.com/entertainment/movies/shivarajkumars-daughter-niveditha-turns-producer-launches-debut-venture/article66799297.ece"
+      ],
+      "notes": "One of four distinct Rajkumar-family production banners."
+    },
+    {
+      "company_name": "Shri Mutthu Cine Services and Productions",
+      "brand_or_dba": "SMCSP",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Niveditha Shivarajkumar (Dr. Rajkumar Family)",
+      "key_subsidiaries_or_brands": [
+        "Shri Mutthu Cine Services & Productions"
+      ],
+      "business_summary": "New-generation Kannada film production banner launched by Niveditha Shivarajkumar (daughter of Dr. Shivarajkumar) focused on fresh storytelling and debut directors.",
+      "notable_credits_or_scale": "Launched May 2023; produced 'Firefly' (Apr 2025, CBFC-certified under M/S Shri Mutthu Cine Services and Productions).",
+      "website": "",
+      "source_urls": [
+        "https://www.thehindu.com/entertainment/movies/shivarajkumars-daughter-niveditha-turns-producer-launches-debut-venture/article66799297.ece",
+        "https://cbfcindia.gov.in/cbfcAdmin/search-result.php?recid=Q0EwMjA5MDQyMDI1MDAwMjQ="
+      ],
+      "notes": "Fourth production house from the extended Dr. Rajkumar family."
+    },
+    {
+      "company_name": "Media House Studio",
+      "brand_or_dba": "Media House Studio / D Beats",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Shylaja Nag & B. Suresha",
+      "key_subsidiaries_or_brands": [
+        "D Beats (music partner label)"
+      ],
+      "business_summary": "Acclaimed Bengaluru-based film production house led by producer-actor couple Shylaja Nag and B. Suresha, balancing National Award-caliber indie cinema with superstar commercial hits.",
+      "notable_credits_or_scale": "Produced 'Artha' (2002), 'Puttakkana Highway' (2011), 'Yajamana' (2019), and 'Kranti' (2023).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Shylaja_Nag"
+      ],
+      "notes": "Shylaja Nag is also a partner in Kannada music company D Beats."
+    },
+    {
+      "company_name": "K Manju Cinemaas",
+      "brand_or_dba": "K. Manju Cinemas / K. Manju Cinemaas",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Tamil",
+        "Telugu"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "K. Manju",
+      "key_subsidiaries_or_brands": [
+        "K Manju Cinemaas"
+      ],
+      "business_summary": "Veteran Gandhinagar-based Kannada film production and Karnataka theatrical distribution house active for over 30 years across commercial Sandalwood hits and major Tamil releases.",
+      "notable_credits_or_scale": "Produced 'Vishnu Priya' (Feb 2025, starring son Shreyas Manju) and dozens of commercial titles; co-acquired Karnataka theatrical rights for 'Jailer 2' (Oct 2026, from Sree Gokulam Movies alongside Bangalore Kumar Films).",
+      "website": "https://kmanjucinemas.com",
+      "source_urls": [
+        "https://kmanjucinemas.com/",
+        "https://en.wikipedia.org/wiki/Jailer_2",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Headquartered in Gandhi Nagar, Bengaluru."
+    },
+    {
+      "company_name": "Dwarkish Chitra",
+      "brand_or_dba": "Dwarkish Chitra / Dwaraka Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Dwarkish Family (Yogish Dwarkish)",
+      "key_subsidiaries_or_brands": [
+        "Dwarkish Chitra"
+      ],
+      "business_summary": "One of Kannada cinema's oldest and most decorated family production banners, founded by late actor-producer Dwarkish and continued by his son Yogish Dwarkish.",
+      "notable_credits_or_scale": "Active 50+ years; produced ~50 Kannada films incl. 'Mayor Muthanna' (1969), 'Guru Shishyaru' (1981), 'Apthamitra' (2004), 'Aptharakshaka' (2010), 'Chowka' (2017), and 'Amma I Love You' (2018).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Amma_I_Love_You"
+      ],
+      "notes": "Legacy Sandalwood banner headquartered in Bengaluru."
+    },
+    {
+      "company_name": "Vrushabhadri Productions",
+      "brand_or_dba": "Vrushabhadri Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Munirathna",
+      "key_subsidiaries_or_brands": [
+        "Vrushabhadri Productions"
+      ],
+      "business_summary": "Bengaluru film production banner owned by producer-politician Munirathna, known for large-scale mythological and ensemble Kannada spectacles.",
+      "notable_credits_or_scale": "Produced 'Kurukshetra' (2019, ₹81 Cr WW — among the costliest Kannada films of its time, released in 3D & 2D).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Kurukshetra_(2019_film)",
+        "https://www.youtube.com/c/VrushabhadriProductions/search"
+      ],
+      "notes": "Also linked to KCN Movies and Rockline Productions on 'Kurukshetra'."
+    },
+    {
+      "company_name": "Kleem Productions LLP",
+      "brand_or_dba": "Kleem Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Animation & VFX"
+      ],
+      "film_industries": [
+        "Kannada",
+        "Hindi",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Ashwin Kumar & Shilpaa Dhawan",
+      "key_subsidiaries_or_brands": [
+        "Mahavatar Cinematic Universe"
+      ],
+      "business_summary": "Original 3D animated mythology and devotional cinema studio partnering with Hombale Films on India's first multi-film animated Dashavatar franchise ('Mahavatar Cinematic Universe', 2025–2037).",
+      "notable_credits_or_scale": "Produced 'Mahavatar Narsimha' (Jul 2025, ₹300–325 Cr WW, #2 on Wikipedia's 2025 Kannada gross list and #5 Hindi net; Oscar General Entry eligible). Next film 'Mahavatar Parshuram' revealed Apr 2026 for Dec 2027 release.",
+      "website": "https://www.kleemproductions.com",
+      "source_urls": [
+        "https://www.kleemproductions.com/",
+        "https://en.wikipedia.org/wiki/Mahavatar_Narsimha",
+        "https://www.zaubacorp.com/companies-KLEEM",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "LLPIN ACX-0935 registered in Mumbai/NCR (Haryana trademark filing); included here because Hombale Films presents its flagship Kannada/multilingual 'Mahavatar' slate (cross-batch dedupe flag vs unlisted-bollywood-ott)."
+    },
+    {
+      "company_name": "Suraj Productions",
+      "brand_or_dba": "Suraj Productions / Sooraj Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "M. Ramesh Reddy",
+      "key_subsidiaries_or_brands": [
+        "Suraj Productions"
+      ],
+      "business_summary": "Active Kannada production house founded by National Award-winning producer M. Ramesh Reddy, balancing acclaimed independent dramas with big-ticket multi-starrer spectacles.",
+      "notable_credits_or_scale": "Produced 'Nathicharami' (2018, National Award), 'Gaalipata 2' (2022, ₹38.5 Cr WW), and '45' (Dec 2025, ₹21 Cr WW — Shivarajkumar, Upendra & Raj B. Shetty); announced Production No. 9 in Nov 2026.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/M._Ramesh_Reddy",
+        "https://en.wikipedia.org/wiki/45_(2025_film)",
+        "https://www.newindianexpress.com/entertainment/2026/Nov/12/kannadanews2026nov11ramesh-reddy-announces-production-no-9-under-suraj-productions"
+      ],
+      "notes": "Spelled both 'Suraj Productions' and 'Sooraj Productions' in trade press."
+    },
+    {
+      "company_name": "Vaishno Studios",
+      "brand_or_dba": "Vaishno Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Prakash Veer / Associates",
+      "key_subsidiaries_or_brands": [
+        "Vaishno Studios"
+      ],
+      "business_summary": "Bengaluru-based Kannada film production studio backing contemporary star-driven action thrillers and social dramas, including co-productions with Jio Studios and Saregama.",
+      "notable_credits_or_scale": "Co-produced 'Kotee' (Jun 2024, w/ Jio Studios) and 'The Devil' (Dec 2025, ₹43 Cr WW, starring Darshan, w/ Jai Mata Combines & Saregama).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/The_Devil_(2025_film)",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Partnered on 'The Devil' (2025), #5 highest-grossing Kannada film of 2025."
+    },
+    {
+      "company_name": "Sri Jaimatha Combines",
+      "brand_or_dba": "Jai Mata Combines",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "J. Jayamma & Prakash Veer",
+      "key_subsidiaries_or_brands": [
+        "Jai Mata Combines"
+      ],
+      "business_summary": "Kannada film production banner led by producer J. Jayamma and filmmaker Prakash Veer, backing mass commercial action films in Sandalwood.",
+      "notable_credits_or_scale": "Co-produced 'The Devil' (Dec 2025, ₹43 Cr WW — #5 Kannada grosser of 2025, ₹11–12 Cr Karnataka Day 1 opener).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/The_Devil_(2025_film)",
+        "https://www.pinkvilla.com/entertainment/box-office/the-devil-box-office-day-1-darshans-film-debuts-with-solid-rs-11-crore-in-karnataka-1399090"
+      ],
+      "notes": "Active production house collaborating with Vaishno Studios."
+    },
+    {
+      "company_name": "Venus Entertainers",
+      "brand_or_dba": "Venus Entertainers",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Telugu"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "K. P. Sreekanth",
+      "key_subsidiaries_or_brands": [
+        "Venus Entertainers"
+      ],
+      "business_summary": "Commercial Kannada production banner run by producer K. P. Sreekanth, frequently partnering with Lahari Films on major star vehicles and bilingual gangster/action thrillers.",
+      "notable_credits_or_scale": "Produced 'Tagaru' (2018), 'Salaga' (2021), 'UI' (Dec 2024, ₹47 Cr WW — #2 Kannada grosser of 2024, dir. Upendra), 'Graamaayana' (Jul 2026), and 'Halka Don' (2026/upcoming).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/UI_(film)",
+        "https://www.newindianexpress.com/entertainment/entertainment-news/2026/Jun/01/kannadanews2026jun01john-vijay-joins-halka-don",
+        "https://www.cinemaexpress.com/kannada/news/2026/Dec/22/halka-dons-pramod-only-when-big-production-houses-back-newcomers-will-the-industry-grow"
+      ],
+      "notes": "Co-produces frequently with G. Manoharan's Lahari Films (music parent Lahari Music is excluded per scope -> unlisted-exh-music-post)."
+    },
+    {
+      "company_name": "KrissMi Films",
+      "brand_or_dba": "KrissMi Films",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Darling Krishna & Milana Nagaraj",
+      "key_subsidiaries_or_brands": [
+        "KrissMi Films"
+      ],
+      "business_summary": "Actor-director couple Darling Krishna and Milana Nagaraj's Kannada film production house, behind the hugely popular 'Love Mocktail' romantic drama franchise.",
+      "notable_credits_or_scale": "Produced 'Love Mocktail' (2020), 'Love Mocktail 2' (2022), and 'Love Mocktail 3' (Mar 2026, ₹20 Cr WW — #4 highest-grossing Kannada film of 2026, dist. by KVN Productions).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Love_Mocktail_3",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2026"
+      ],
+      "notes": "Active boutique franchise banner."
+    },
+    {
+      "company_name": "Vasavi Enterprises",
+      "brand_or_dba": "Vasavi Enterprises / Uday K. Mehta Productions",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada",
+        "Pan-India"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Uday K. Mehta & Suraj Uday Mehta",
+      "key_subsidiaries_or_brands": [
+        "Uday K. Mehta Productions"
+      ],
+      "business_summary": "Bengaluru-based Kannada film production house headed by producer Uday K. Mehta, backing large-scale multilingual action films and commercial dramas.",
+      "notable_credits_or_scale": "Produced 'Krishna Rukku' (2016) and pan-India action thriller 'Martin' (Oct 2024, ₹27.6 Cr WW — #6 highest-grossing Kannada film of 2024, starring Dhruva Sarja).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Martin_(2024_film)",
+        "https://timesofindia.indiatimes.com/entertainment/kannada/movies/news/a-theatrical-release-for-the-teaser-of-martin/articleshow/98210334.cms"
+      ],
+      "notes": "Uday K. Mehta Productions operates alongside Vasavi Enterprises as joint credit."
+    },
+    {
+      "company_name": "Trishul Entertainments",
+      "brand_or_dba": "Trishul Entertainments",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Prashanth G. Rudrappa",
+      "key_subsidiaries_or_brands": [
+        "Trishul Entertainments"
+      ],
+      "business_summary": "Bengaluru-based Kannada film production banner led by producer Prashanth G. Rudrappa, backing mainstream commercial romantic comedies and family entertainers.",
+      "notable_credits_or_scale": "Produced 'Krishnam Pranaya Sakhi' (Aug 2024, ₹25.2 Cr WW — #7 Kannada grosser of 2024, starring Ganesh, dist. by KVN Productions).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Krishnam_Pranaya_Sakhi",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2024"
+      ],
+      "notes": "SIIMA 2025 Best Film nominee (Kannada)."
+    },
+    {
+      "company_name": "Vanilla Entertainments",
+      "brand_or_dba": "Vanilla Entertainments",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Vanilla Media Private Limited",
+      "key_subsidiaries_or_brands": [
+        "Vanilla Media Pvt. Ltd."
+      ],
+      "business_summary": "Film production and regional promotional media company headquartered in Yelahanka, North Bengaluru, catapulted to industry prominence by 2026's breakout Kannada musical drama phenomenon.",
+      "notable_credits_or_scale": "Co-produced 'Premada Oorali' (Sep 2026, ₹154 Cr WW — #2 highest-grossing Kannada film of 2026 behind 'Toxic', w/ Janakamma Production).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Premada_Oorali",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2026",
+        "https://www.indiamart.com/vanillamedia/aboutus.html"
+      ],
+      "notes": "Associated entity Vanilla Media Pvt. Ltd. (CIN U74900KA2014PTC075806) operates hyper-local OOH/film promotions across South India."
+    },
+    {
+      "company_name": "Duniya Talkies",
+      "brand_or_dba": "Duniya Talkies",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Duniya Vijay (Vijay Kumar)",
+      "key_subsidiaries_or_brands": [
+        "Duniya Talkies"
+      ],
+      "business_summary": "Actor-director Duniya Vijay's personal Kannada production house backing gritty urban dramas and social stories rooted in Bengaluru.",
+      "notable_credits_or_scale": "Produced 'City Lights' (Sep 2026, ₹10 Cr WW — #6 highest-grossing Kannada film of 2026, w/ Yanthrodharaka Anjaneya, Prime Video Nov 2026).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2026",
+        "https://www.cinemaexpress.com/kannada/news/2026/Jul/21/love-finds-a-new-tune-in-city-lights"
+      ],
+      "notes": "Distinct from Jagadish Films / Krishna Creations (which produced Duniya Vijay's 2024 hit 'Bheema', ₹29.2 Cr WW)."
+    },
+    {
+      "company_name": "Dakshayini Talkies",
+      "brand_or_dba": "Dakshayini Talkies (ex-Lost & Found Films)",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Hemanth M. Rao",
+      "key_subsidiaries_or_brands": [
+        "Lost & Found Films (former name)"
+      ],
+      "business_summary": "Filmmaker-producer Hemanth M. Rao's boutique Kannada banner (rechristened in tribute to his late mother) designed to back original, director-driven mysteries and neo-noirs.",
+      "notable_credits_or_scale": "First release under rebranded banner was 'Agnyathavasi' (Apr 2025, dir. Janardhan Chikkanna, starring Rangayana Raghu).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Agnyathavasi_(2025_film)",
+        "https://www.ottplay.com/news/agnyathavasi-producer-hemanth-m-rao-the-plan-with-dakshayini-talkies-is-to/f026a299c349"
+      ],
+      "notes": "Rebranded from Lost & Found Films prior to 'Agnyathavasi' (2025)."
+    },
+    {
+      "company_name": "Kanteerava Studios Limited",
+      "brand_or_dba": "Kanteerava Studios",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Post-Production, Labs & Studio Facilities",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Government of Karnataka (Public Sector Undertaking)",
+      "key_subsidiaries_or_brands": [
+        "Kanteerava Studios"
+      ],
+      "business_summary": "Historic public-sector film studio in Bengaluru North established to support Kannada cinema infrastructure; houses shooting floors and serves as the iconic memorial site for Dr. Rajkumar and Puneeth Rajkumar.",
+      "notable_credits_or_scale": "Major landmark studio of Sandalwood for decades, used across hundreds of Kannada films including 'Sri Manjunatha' (2001) and countless classics.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Kanteerava_Studios",
+        "https://en.wikipedia.org/wiki/Category:Film_production_companies_based_in_Bengaluru"
+      ],
+      "notes": "State-owned unlisted entity under the Government of Karnataka."
+    },
+    {
+      "company_name": "KCN Movies",
+      "brand_or_dba": "KCN Movies / K. C. N. Enterprises",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Exhibition (Multiplexes & Cinemas)"
+      ],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "K. C. N. Gowda Family",
+      "key_subsidiaries_or_brands": [
+        "Rajkamal Arts (early banner)",
+        "KCN Enterprises"
+      ],
+      "business_summary": "Pioneering Kannada film production, financing, distribution, and restoration banner founded by K. C. N. Gowda (1928–2012), who built 50+ years of Sandalwood history and pioneered colourisation/DTS restorations of Dr. Rajkumar classics.",
+      "notable_credits_or_scale": "Distributed 300+ films and produced 50+ classics incl. 'Belli Moda', 'Bhale Jodi', 'Sharapanjara', 'Kasturi Nivasa' (1971), 'Bangarada Manushya' (1972), 'Babruvahana' (1977), and co-produced 'Kurukshetra' (2019).",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/K._C._N._Gowda",
+        "https://en.wikipedia.org/wiki/Kurukshetra_(2019_film)"
+      ],
+      "notes": "Named in Wikipedia's Kannada cinema main distributors list."
+    },
+    {
+      "company_name": "Yogaraj Movies",
+      "brand_or_dba": "Yogaraj Movies / Yogaraj Cinemas",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Kannada"
+      ],
+      "hq_city": "Bengaluru",
+      "parent_or_group": "Yogaraj Bhat",
+      "key_subsidiaries_or_brands": [
+        "Yogaraj Cinemas"
+      ],
+      "business_summary": "Kannada film production, distribution, and music banner founded by acclaimed writer-director Yogaraj Bhat ('Mungaru Male'), supporting commercial comedies and emerging directors.",
+      "notable_credits_or_scale": "Expanded into distribution in 2015; co-produced 'Kuladalli Keelyavudo' (May 2025) and 'Udaala' (Nov 2025, w/ Ravi Shamanur Films).",
+      "website": "",
+      "source_urls": [
+        "https://bangaloremirror.indiatimes.com/entertainment/south-masala/Richness-of-our-literature-kept-people-away-from-films/articleshow/46495537.cms",
+        "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+      ],
+      "notes": "Credits appear under both Yogaraj Movies and Yogaraj Cinemas."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "company_name": "Anand Audio",
+      "reason": "Music-only label (Kannada); assigned to unlisted-exh-music-post."
+    },
+    {
+      "company_name": "Lahari Music (Lahari Recording Co.)",
+      "reason": "Music-only label (Kannada/South India); assigned to unlisted-exh-music-post. Note: film production affiliate Lahari Films co-produced UI (2024) with included Venus Entertainers."
+    },
+    {
+      "company_name": "Jhankar Music",
+      "reason": "Music-only label (Kannada); assigned to unlisted-exh-music-post."
+    },
+    {
+      "company_name": "Muzik 247",
+      "reason": "Music-only label (Malayalam); assigned to unlisted-exh-music-post."
+    },
+    {
+      "company_name": "Satyam Audios",
+      "reason": "Music-only label (Malayalam); assigned to unlisted-exh-music-post."
+    },
+    {
+      "company_name": "Tharangini Records",
+      "reason": "Music-only label (Malayalam); assigned to unlisted-exh-music-post."
+    },
+    {
+      "company_name": "Radaan Mediaworks India Limited",
+      "reason": "Listed company (NSE: RADAAN / BSE: 590070); in wave1_listed_names.txt."
+    },
+    {
+      "company_name": "Sun TV Network Limited (Udaya TV / Surya TV / Sun Pictures)",
+      "reason": "Listed company (NSE: SUNTV / BSE: 532733); in wave1_listed_names.txt."
+    },
+    {
+      "company_name": "PVR INOX Limited",
+      "reason": "Listed company (NSE: PVRINOX); in wave1_listed_names.txt."
+    },
+    {
+      "company_name": "Vels Film International Limited",
+      "reason": "Listed SME company (NSE Emerge: VELS); in listed_sme_recent_ipos.json."
+    },
+    {
+      "company_name": "Vision Cinemas Limited",
+      "reason": "Listed BSE microcap (526441); in listed_bse_microcap_legacy.json."
+    },
+    {
+      "company_name": "KSS Limited (K Sera Sera)",
+      "reason": "Listed/suspended (NSE: KSERASERA / BSE: 532081); in listed_bse_microcap_legacy.json."
+    },
+    {
+      "company_name": "Phars Film Co.",
+      "reason": "Dubai/UAE-headquartered overseas distributor (est. 1964 by Ahmad Golchin), not an Indian-domiciled company despite distributing major Malayalam/Pan-India films across GCC."
+    },
+    {
+      "company_name": "Lyca Productions",
+      "reason": "Tamil-primary London/Chennai house (co-prod of L2: Empuraan); owned by unlisted-tamil-telugu."
+    },
+    {
+      "company_name": "YNOT Studios",
+      "reason": "Tamil-primary Chennai studio (co-prod of Bramayugam & Diés Iraé with included Night Shift Studios); owned by unlisted-tamil-telugu."
+    },
+    {
+      "company_name": "Sathya Jyothi Films",
+      "reason": "Tamil-primary Chennai house (co-prod of Kannada 'Mark' 2025 with included Kiccha Creations); owned by unlisted-tamil-telugu."
+    },
+    {
+      "company_name": "PVS Film City",
+      "reason": "Exhibition/multiplex chain (Kozhikode); assigned to unlisted-exh-music-post."
+    },
+    {
+      "company_name": "Aries Vismayas Max",
+      "reason": "Post-production/studio services facility (Mohanlal-founded Vismayas Max); assigned to unlisted-exh-music-post."
+    },
+    {
+      "company_name": "K & K Combines / Excel Productions",
+      "reason": "Folded into Udaya Pictures (Udaya Studios) record to avoid duplicating its historical divisions."
+    },
+    {
+      "company_name": "S Cube Films (SCube Films)",
+      "reason": "Folded into parent Grihalakshmi Productions record as active subsidiary."
+    },
+    {
+      "company_name": "Poornima Enterprises",
+      "reason": "Folded into Dr. Rajkumar family banner Sri Vajreshwari Cine Combines."
+    },
+    {
+      "company_name": "Prakash Movietone",
+      "reason": "Historic Malayalam banner ('Peruvazhiyambalam' 1979, 'Eeran Sandhya' 1985); founder/current status sparsely documented in public English sources."
+    },
+    {
+      "company_name": "Mahatma Pictures (1947–1970s)",
+      "reason": "Historic defunct Kannada banner (Shankar Singh, 'Jaganmohini' 1951); omitted to keep final batch at 98 focused modern+core legacy records."
+    },
+    {
+      "company_name": "Padmini Pictures (1954–1976)",
+      "reason": "Historic defunct Kannada/Tamil banner (B. R. Panthulu, 'School Master' 1958, closed 1976); cross-border Madras-based."
+    },
+    {
+      "company_name": "Premier Studios, Mysuru (1950s–2018)",
+      "reason": "Historic defunct studio founded by M. N. Basavarajaiah (1989 'Tipu Sultan' fire, demolished 2018)."
+    },
+    {
+      "company_name": "Cheers Entertainments / Sooper Dooper Films",
+      "reason": "Notable boutique Malayalam banners ('Jaya Jaya Jaya Jaya Hey', 'Falimy', 'Dheeran' 2025); held outside top-98 cap."
+    },
+    {
+      "company_name": "Pauly Jr. Pictures Pvt. Ltd. / Tovino Thomas Productions / John & Mary Creative / Manju Warrier Productions",
+      "reason": "Active actor/politician-led Malayalam banners (CIN U92100KL2015PTC039087 etc.); held outside top-98 cap to maintain Malayalam/Kannada balance."
+    },
+    {
+      "company_name": "Golden Movies / Sarathi Films / Gurudatha Ganiga Films / Bangalore Kumar Films / Jagadish Films & Krishna Creations",
+      "reason": "Active smaller/single-hit Kannada production or Karnataka distribution banners ('Landlord' 2026, 'Karavali' 2026, 'Bheema' 2024, 'Jailer 2' Karnataka dist.); held outside top-98 cap."
+    },
+    {
+      "company_name": "Sri Chowdeshwari Art Combines / B M R Productions",
+      "reason": "Smaller legacy/sporadic Kannada banners ('Roopayi Raja' 1993, 'Ajith' 2014); superseded by larger active Sandalwood houses."
+    }
+  ]
+}

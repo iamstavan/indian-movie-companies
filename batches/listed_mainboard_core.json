@@ -1,0 +1,1133 @@
+{
+  "worker": "listed-mainboard-core",
+  "generated_at": "2026-12-24",
+  "companies": [
+    {
+      "company_name": "Prime Focus Limited",
+      "brand_or_dba": "Prime Focus / DNEG / Prime Focus Studios",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "PFOCUS",
+      "bse_code": "532748",
+      "isin": "INE367G01038",
+      "market_cap_inr_cr": 18784.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Animation & VFX",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities",
+        "Film Production & Distribution"
+      ],
+      "film_industries": [
+        "Hollywood",
+        "Bollywood",
+        "Pan-India",
+        "Global OTT"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Prime Focus Group (Namit Malhotra)",
+      "key_subsidiaries_or_brands": [
+        "DNEG",
+        "ReDefine",
+        "Prime Focus Studios",
+        "Prime Focus Technologies",
+        "BRAHMA AI",
+        "DNEG Middle East FZ LLC"
+      ],
+      "business_summary": "World's largest independent integrated media services powerhouse offering visual effects (VFX), feature animation, 2D-to-3D stereo conversion, DI/post-production, AI content tech (BRAHMA AI), and tentpole film co-production via Prime Focus Studios.",
+      "notable_credits_or_scale": "Subsidiary DNEG contributes >80% of consolidated revenue across 24 global cities; co-producer of 'Ramayana' (2026, ₹127.5 Cr global Day 1 opening); Emmy winner for 'The Penguin' VFX and 2026 Technology & Engineering Emmy for BRAHMA AI; FY26 net profit ₹301 Cr; Q2 FY27 sales ₹1,429 Cr.",
+      "website": "https://www.primefocus.com",
+      "source_urls": [
+        "https://www.screener.in/company/PFOCUS/consolidated/",
+        "https://www.primefocus.com/latest-news/",
+        "https://upstox.com/news/market-news/stocks/ramayana-trailer-released-can-prime-focus-turn-india-s-most-expensive-movie-into-a-winning-investment/article-197848/"
+      ],
+      "notes": "Listed on NSE since 20-Jun-2006. Gross debt ₹5,062 Cr as of Mar 2026. Screener classifies in IN020402003 (Media & Entertainment)."
+    },
+    {
+      "company_name": "PVR INOX Limited",
+      "brand_or_dba": "PVR INOX / PVR Cinemas / INOX",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "PVRINOX",
+      "bse_code": "532689",
+      "isin": "INE191H01014",
+      "market_cap_inr_cr": 15853.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Bollywood",
+        "Hollywood",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Regional"
+      ],
+      "hq_city": "Gurugram",
+      "parent_or_group": "PVR INOX Group (Ajay Bijli / Sanjeev Kumar Bijli)",
+      "key_subsidiaries_or_brands": [
+        "PVR Cinemas",
+        "INOX",
+        "PVR INOX Pictures",
+        "4700BC (Zea Maize Pvt Ltd)",
+        "PVR Director's Cut",
+        "SMART Cinemas"
+      ],
+      "business_summary": "India's largest film exhibition company formed by the 2023 merger of PVR Limited and INOX Leisure Limited, generating revenue from box office ticketing, F&B, in-cinema advertising, and film distribution through subsidiary PVR INOX Pictures.",
+      "notable_credits_or_scale": "1,797 screens across 114 cities in India and Sri Lanka as of Sep 30, 2026 (~40% of India's multiplex screens); FY26 consolidated sales ₹6,646 Cr and net profit ₹333 Cr; Q2 FY27 sales ₹2,105 Cr, net profit ₹263–273 Cr; targeting 90–100 new screens in FY27 and ~500 over 3 years.",
+      "website": "https://www.pvrcinemas.com",
+      "source_urls": [
+        "https://www.screener.in/company/PVRINOX/consolidated/",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0e4fce2b-f6aa-4aa5-95f0-748090b31127.pdf",
+        "https://m.economictimes.com/markets/stocks/earnings/pvr-inox-q2-profit-rises-111-to-rs-273-crore-targets-500-new-screens-in-3-years/articleshow/135288278.cms"
+      ],
+      "notes": "Corporate HQ in Gurugram, Haryana; registered office in Mumbai. Listed on NSE since 04-Jan-2006. INOX Leisure merged into PVR in 2023."
+    },
+    {
+      "company_name": "Saregama India Limited",
+      "brand_or_dba": "Saregama / Carvaan / Yoodlee Films",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "SAREGAMA",
+      "bse_code": "532163",
+      "isin": "INE979A01025",
+      "market_cap_inr_cr": 11000.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Music & Audio Rights",
+      "secondary_verticals": [
+        "Film Production",
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "Bengali",
+        "Punjabi",
+        "Bhojpuri",
+        "Gujarati",
+        "Marathi"
+      ],
+      "hq_city": "Kolkata",
+      "parent_or_group": "RP-Sanjiv Goenka (RPSG) Group",
+      "key_subsidiaries_or_brands": [
+        "Saregama Music",
+        "Saregama Carvaan",
+        "Yoodlee Films",
+        "Pocket Aces (FilterCopy, Dice Media, Clout)",
+        "Bhansali Productions (CCPS investment)"
+      ],
+      "business_summary": "India's oldest music label (founded 1902 as Gramophone Company of India / HMV), owning and licensing ~180,000+ film and non-film tracks across streaming, YouTube, broadcasters, and Carvaan audio devices, alongside film/video IP and digital artist management via Pocket Aces.",
+      "notable_credits_or_scale": "180,000+ songs catalogue and 218M YouTube subscribers (~50% of all music ever recorded in India); FY26 consolidated revenue ₹984.6 Cr (music ₹683.5 Cr, artist mgmt ₹130.9 Cr, video ₹108.4 Cr, events ₹61.8 Cr), PAT ₹207.1 Cr; invested ₹325 Cr in Bhansali Productions CCPS (Jan 2026, convertible to 28–49.9%) with exclusive music supply.",
+      "website": "https://www.saregama.com",
+      "source_urls": [
+        "https://www.screener.in/company/SAREGAMA/consolidated/",
+        "https://business.saregama.com/about-us",
+        "https://www.careratings.com/upload/CompanyFiles/PR/202607120717_Saregama_India_Limited.pdf"
+      ],
+      "notes": "Registered office in Kolkata (Dum Dum); corporate office in Mumbai. Listed on NSE since 30-Jul-1997. Discontinued direct new film production under Saregama banner post-Bhansali Productions investment per CARE Ratings Jul 2026."
+    },
+    {
+      "company_name": "Tips Music Limited",
+      "brand_or_dba": "Tips Music",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "TIPSMUSIC",
+      "bse_code": "532375",
+      "isin": "INE716B01029",
+      "market_cap_inr_cr": 9793.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Music & Audio Rights",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Bollywood",
+        "Punjabi",
+        "Gujarati",
+        "Tamil",
+        "Telugu",
+        "Regional"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Tips Group (Kumar Taurani / Ramesh Taurani)",
+      "key_subsidiaries_or_brands": [
+        "Tips Music",
+        "Studio Radha (heritage catalogue acquired FY26)"
+      ],
+      "business_summary": "Pure-play Indian music-rights licensing company (formerly Tips Industries Limited) monetising a catalogue of Bollywood and regional film/non-film songs across global digital streaming, YouTube, short-form video, and broadcasting platforms.",
+      "notable_credits_or_scale": "38,000+ song catalogue and 164.5M YouTube subscribers; released 399 new songs and acquired 4,000+ heritage Gujarati/Kutchi songs from Studio Radha in FY26; ~118% ROCE and ~68–70% EBITDA margins; Q2 FY27 revenue ₹120 Cr, net profit ₹65.74 Cr; ₹267 Cr cash balance (Mar 2026).",
+      "website": "https://tips.in",
+      "source_urls": [
+        "https://www.screener.in/company/TIPSMUSIC/",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b105893e-c998-4bcf-b2c4-143aafe656f9.pdf"
+      ],
+      "notes": "Film division was demerged into separately listed Tips Films Ltd (effective Mar 2022). Renamed from Tips Industries Limited to Tips Music Limited effective Sep 12, 2024."
+    },
+    {
+      "company_name": "JOJO Limited",
+      "brand_or_dba": "JOJO / JOJO App / JOJO Studios",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "BSE"
+      ],
+      "nse_symbol": "",
+      "bse_code": "531910",
+      "isin": "INE312M01032",
+      "market_cap_inr_cr": 1779.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Movie Ecosystem (OTT, Ticketing, Talent & Financing)",
+      "secondary_verticals": [
+        "Film Production",
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Gujarati",
+        "Regional"
+      ],
+      "hq_city": "Ahmedabad",
+      "parent_or_group": "JOJO Group (Dhruvin Shah)",
+      "key_subsidiaries_or_brands": [
+        "JOJO App",
+        "JOJO Studios",
+        "JOJO TV",
+        "JOJO Movies",
+        "JOJO Nataks",
+        "JORDAR Tickets",
+        "JOJO Kids",
+        "JOJO Bhakti"
+      ],
+      "business_summary": "BSE-listed digital entertainment and content company operating the JOJO App, a dedicated Gujarati OTT platform offering Gujarati films, web series, original shows, and theatre content alongside in-house production (JOJO Studios) and multi-platform distribution.",
+      "notable_credits_or_scale": "7.6M+ global app downloads across 177+ countries; partnered with Airtel Xstream in Apr 2026 for national distribution; Q2 FY27 standalone revenue ₹4.52 Cr (+318% YoY), consolidated revenue ₹4.77 Cr and net profit ₹0.46 Cr; H1 FY27 standalone revenue ₹8.67 Cr, PAT ₹1.55 Cr.",
+      "website": "https://jojolimited.com",
+      "source_urls": [
+        "https://www.bseindia.com/xml-data/corpfiling/AttachLive/92c008b1-0581-4546-9a92-727fbe7a98d2.pdf",
+        "https://jojolimited.com/investors",
+        "https://www.screener.in/company/531910/"
+      ],
+      "notes": "BSE Mainboard only (listed since 1996). Incorporated 1995 as Toheal Pharmachem Ltd; later Madhuveer Com 18 Network Ltd (2017); rebranded JOJO Limited in Jan–Mar 2026. Stock split Dec 2026 assigned new ISIN INE312M01032. Very high valuation relative to current revenue (P/E ~248x)."
+    },
+    {
+      "company_name": "Panorama Studios International Limited",
+      "brand_or_dba": "Panorama Studios",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "PANORAMA",
+      "bse_code": "539469",
+      "isin": "INE258R01028",
+      "market_cap_inr_cr": 1671.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Malayalam",
+        "Marathi",
+        "Punjabi",
+        "Pan-India"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Panorama Studios Group (Kumar Mangat Pathak / Abhishek Pathak)",
+      "key_subsidiaries_or_brands": [
+        "Panorama Studios",
+        "Panorama Music",
+        "Panorama Studios Inflight LLP"
+      ],
+      "business_summary": "Integrated Indian film studio active in theatrical film production, co-production, domestic and overseas film distribution, content syndication, music, and inflight entertainment licensing.",
+      "notable_credits_or_scale": "Major franchise and hit slate including 'Drishyam 2' (2022), 'Shaitaan' (2024), 'Raid 2' (2025), 'Drishyam 3' (Malayalam, May 2026, ₹237.7 Cr gross, presented with Pen Studios), and 'Drishyam: The Conclusion' (Hindi, Oct 2026, top-3 Hindi grosser of 2026); Q2 FY27 consolidated revenue ₹398 Cr (+411% YoY), PAT ₹7.8 Cr.",
+      "website": "https://panoramastudios.in",
+      "source_urls": [
+        "https://www.screener.in/company/PANORAMA/consolidated/",
+        "https://rupeezy.in/stocks/panorama-studios-international-ltd",
+        "https://en.wikipedia.org/wiki/Drishyam:_The_Conclusion"
+      ],
+      "notes": "Listed on NSE Mainboard on 17-Aug-2026 (dual-listed with BSE 539469). Disclosed Income Tax Department search/survey in Sep–Oct 2026."
+    },
+    {
+      "company_name": "Balaji Telefilms Limited",
+      "brand_or_dba": "Balaji Telefilms / Balaji Motion Pictures / Kutingg",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "BALAJITELE",
+      "bse_code": "532382",
+      "isin": "INE794B01026",
+      "market_cap_inr_cr": 1089.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Hindi TV & OTT",
+        "Regional"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Balaji Telefilms Group (Kapoor Family; Reliance Industries holds ~21.07% non-promoter stake)",
+      "key_subsidiaries_or_brands": [
+        "Balaji Motion Pictures",
+        "ALT Entertainment",
+        "Kutingg",
+        "ALT Digital Media Entertainment",
+        "Marinating Films"
+      ],
+      "business_summary": "Major Indian entertainment studio producing Hindi feature films (Balaji Motion Pictures), commissioned television serials, and digital/OTT originals (including long-term Netflix partnership and family-friendly short-form app Kutingg launched after ALTT's July 2025 ban).",
+      "notable_credits_or_scale": "Films include 'The Dirty Picture', 'Udta Punjab', 'Crew' (2024), 'The Sabarmati Report' (2024), 'Bhooth Bangla' (Apr 2026, ₹21.6 Cr Day 1), and 'Vvaan: Force of the Forrest' (Sep 2026); FY26 consolidated revenue ₹625 Cr, EBITDA ₹46 Cr (movie EBITDA ₹19 Cr); Q2 FY27 sales ₹181 Cr, net profit ₹32.51 Cr.",
+      "website": "https://www.balajitelefilms.com",
+      "source_urls": [
+        "https://www.screener.in/company/BALAJITELE/consolidated/",
+        "https://www.balajitelefilms.com/press-release-info.php",
+        "https://nsearchives.nseindia.com/annual_reports/AR_28691_BALAJITELE_2024_2025_A_25067983_05092025212447.pdf"
+      ],
+      "notes": "Listed on NSE since 22-Nov-2000. Previous OTT platform ALTT was banned by Govt of India in July 2025; company pivoted to Kutingg (Sep 2025) and Netflix co-productions."
+    },
+    {
+      "company_name": "Sunshine Pictures Limited",
+      "brand_or_dba": "Sunshine Pictures",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "SUNSHINE",
+      "bse_code": "544881",
+      "isin": "INE1B3O01011",
+      "market_cap_inr_cr": 1038.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Bollywood",
+        "Hindi OTT & TV"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Independent (Vipul Amrutlal Shah / Shefali Shah)",
+      "key_subsidiaries_or_brands": [
+        "Sunshine Pictures"
+      ],
+      "business_summary": "Mumbai-based content production house (incorporated 2007) led by filmmaker Vipul Amrutlal Shah that originates, produces, markets, and distributes theatrical feature films, web series, and television serials.",
+      "notable_credits_or_scale": "Produced 'The Kerala Story' (2023), 'Governor' (released Jun 2026), and 'The Kerala Story 2' slate; completed ₹282.14 Cr Mainboard IPO (subscribed ~105.8x) and listed on NSE & BSE on Aug 25, 2026 at ₹396 vs ₹360 issue price; FY26 revenue ₹76.27 Cr, PAT ₹40.02 Cr; ROCE 41%.",
+      "website": "https://www.sunshinepictures.in",
+      "source_urls": [
+        "https://www.screener.in/company/SUNSHINE/",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachHis//e6bc4e29-06b8-46d0-b941-cca3be962476.pdf",
+        "https://www.indiainfoline.com/news/ipo/sunshine-pictures-ipo-listing-shares-list-at-9-97-premium-on-nse-fall-short-of-grey-market-hopes"
+      ],
+      "notes": "Mainboard IPO listed 25-Aug-2026 (NOT SME). Registered office at Andheri (West), Mumbai."
+    },
+    {
+      "company_name": "Vashu Bhagnani Industries Limited",
+      "brand_or_dba": "Pooja Entertainment / Vashu Bhagnani Industries",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "BSE"
+      ],
+      "nse_symbol": "",
+      "bse_code": "532011",
+      "isin": "INE147C01017",
+      "market_cap_inr_cr": 361.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Bollywood"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Pooja Group (Vashu Bhagnani / Jackky Bhagnani)",
+      "key_subsidiaries_or_brands": [
+        "Pooja Entertainment",
+        "Pooja Films",
+        "Jjust Music (promoter affiliate)"
+      ],
+      "business_summary": "BSE Mainboard-listed Bollywood film production, co-production, and distribution company (formerly Pooja Entertainment and Films Limited) producing mainstream Hindi theatrical and OTT feature films.",
+      "notable_credits_or_scale": "Credits include 'Coolie No. 1' (2020), 'Bell Bottom' (2021), 'Ganapath' (2023), and 'Bade Miyan Chote Miyan' (2024); Q2 FY27 consolidated revenue ₹3.11 Cr, net profit ₹2.02 Cr; promoter holding ~74.5%.",
+      "website": "https://vashubhagnaniindustries.com",
+      "source_urls": [
+        "https://www.screener.in/company/532011/consolidated/",
+        "https://www.kotakneo.com/stocks/vashu-bhagnani-industries-share-price/",
+        "https://vashubhagnaniindustries.com/wp-content/uploads/2025/08/17-PEFL-AR-2024-FINAL.pdf"
+      ],
+      "notes": "BSE Mainboard only (not listed on NSE). Renamed from Pooja Entertainment and Films Limited on 06-Feb-2024. Income Tax Department searches disclosed in Sep 2026."
+    },
+    {
+      "company_name": "Cineline India Limited",
+      "brand_or_dba": "MovieMax Cinemas",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "CINELINE",
+      "bse_code": "532807",
+      "isin": "INE704H01022",
+      "market_cap_inr_cr": 339.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Pan-India",
+        "Bollywood",
+        "Hollywood",
+        "Regional"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Kanakia Group (Rasesh Kanakia / Himanshu Kanakia)",
+      "key_subsidiaries_or_brands": [
+        "MovieMax",
+        "MovieMax Infinity"
+      ],
+      "business_summary": "Mid-sized Indian multiplex cinema operator running theatres under the 'MovieMax' brand across Western, Northern, and Southern India, using a capital-light lease/revenue-share screen expansion model.",
+      "notable_credits_or_scale": "89 screens across 23 properties in India following the 3-screen, 786-seat Agra launch on Dec 22, 2026 (up from 86 screens, 68.6 lakh admits, ATP ₹259 and SPH ₹105 in FY26); FY26 sales ₹237 Cr, net profit ₹12 Cr; Q2 FY27 sales ₹71 Cr, PAT ₹7.26 Cr.",
+      "website": "https://www.moviemax.co.in",
+      "source_urls": [
+        "https://www.screener.in/company/CINELINE/",
+        "https://www.bseindia.com/xml-data/corpfiling/AttachLive/941832a8-11b3-468f-af67-a049e764e86a.pdf",
+        "https://www.kalkine.co.in/article/announcements/cineline-india-nsecineline-did-it-open-a-new-multiplex-in-agra"
+      ],
+      "notes": "Listed on NSE since 13-Jun-2012. Kanakia Group previously sold legacy Cinemax chain to PVR in 2012 before re-entering exhibition under MovieMax."
+    },
+    {
+      "company_name": "UFO Moviez India Limited",
+      "brand_or_dba": "UFO Moviez / Caravan Talkies",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "UFO",
+      "bse_code": "539141",
+      "isin": "INE527H01019",
+      "market_cap_inr_cr": 229.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Digital Cinema & Film Technology",
+      "secondary_verticals": [
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Pan-India",
+        "Bollywood",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Regional"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "UFO Moviez Group (Sanjay Gaikwad / Kapil Agarwal)",
+      "key_subsidiaries_or_brands": [
+        "UFO Digital Cinema",
+        "Valuable Digital Screens Pvt Ltd (VDSPL)",
+        "Caravan Talkies",
+        "Nova Cinemaz",
+        "DCDC (North America partnership)"
+      ],
+      "business_summary": "India's largest digital cinema distribution network and in-cinema advertising platform, providing satellite-based DCI/non-DCI theatrical content delivery, digital projection systems, mobile rural cinema (Caravan Talkies), and theatrical film distribution services.",
+      "notable_credits_or_scale": "3,946 advertising screens (2,606 multiplex, 1,340 single screens) across 1,330 cities/towns as of Sep 30, 2026; Caravan Talkies fleet of 114 mobile cinema vans serving 7,000+ villages; Q2 FY27 consolidated revenue ₹129.9 Cr (+17% YoY), PAT ₹6.41 Cr; H1 FY27 revenue ₹241.7 Cr.",
+      "website": "https://www.ufomoviez.com",
+      "source_urls": [
+        "https://www.screener.in/company/UFO/consolidated/",
+        "https://bestmediainfo.com/mediainfo/mediainfo-marketing/ufo-moviezs-in-cinema-ad-revenue-grows-3-in-q2-total-advertising-income-remains-flat-12781644",
+        "https://www.ufomoviez.com/ourprofile"
+      ],
+      "notes": "Listed on NSE since 14-May-2015. Active distribution partnership with DCDC for Indian films in North America."
+    },
+    {
+      "company_name": "Shemaroo Entertainment Limited",
+      "brand_or_dba": "Shemaroo / ShemarooMe",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "SHEMAROO",
+      "bse_code": "538685",
+      "isin": "INE363M01019",
+      "market_cap_inr_cr": 213.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)",
+        "Film Production"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Gujarati",
+        "Marathi",
+        "Punjabi",
+        "Regional"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Shemaroo Group (Maroo Family)",
+      "key_subsidiaries_or_brands": [
+        "ShemarooMe",
+        "Shemaroo FilmiGaane",
+        "Shemaroo TV",
+        "Shemaroo Umang",
+        "Shemaroo MarathiBana"
+      ],
+      "business_summary": "Established filmed entertainment content house aggregating, licensing, and syndicating Indian film and non-film content across television, digital/YouTube, inflight entertainment, and telecom channels, while operating the ShemarooMe OTT app and free-to-air entertainment channels.",
+      "notable_credits_or_scale": "4,000+ film/content title library; ShemarooMe offers 7,000+ hours of movies/shows with 10M+ downloads; Q2 FY27 consolidated revenue ₹141–142 Cr, net loss narrowed to ₹7.3 Cr after ~₹400 Cr cumulative legacy inventory write-offs through FY26.",
+      "website": "https://www.shemarooent.com",
+      "source_urls": [
+        "https://www.screener.in/company/SHEMAROO/consolidated/",
+        "https://www.shemarooent.com/shemaroome",
+        "https://resultsiq.in/c/SHEMAROO?note=8a613862-2ccb-420f-b144-4b3d77419613"
+      ],
+      "notes": "Listed on NSE since 01-Oct-2014. Losses narrowing post legacy content inventory charge-offs in FY25–FY26."
+    },
+    {
+      "company_name": "Tips Films Limited",
+      "brand_or_dba": "Tips Films",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "TIPSFILMS",
+      "bse_code": "543614",
+      "isin": "INE0LQS01015",
+      "market_cap_inr_cr": 160.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Bollywood",
+        "Punjabi",
+        "Marathi"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Tips Group (Ramesh Taurani / Kumar Taurani)",
+      "key_subsidiaries_or_brands": [
+        "Tips Films"
+      ],
+      "business_summary": "Dedicated Indian motion picture production, co-production, and distribution company demerged from Tips Industries Limited (now Tips Music), monetising a 50+ film library across digital OTT, satellite, and theatrical channels.",
+      "notable_credits_or_scale": "Library of 50+ films including 'Race' franchise, 'Ajab Prem Ki Ghazab Kahani', 'Bhoot Police', 'Merry Christmas' (2024), 'Ishq Vishk Rebound' (2024), and 'Gaslight'; FY26 revenue ~₹160 Cr; Q2 FY27 sales ₹62 Cr, net loss ₹0.54 Cr; targeting 100-film library by FY30.",
+      "website": "https://tipsfilms.in",
+      "source_urls": [
+        "https://www.screener.in/company/TIPSFILMS/",
+        "https://tipsfilms.in/contact/",
+        "https://www.stockscans.in/company/NSE:TIPSFILMS/concall/q1-fy24"
+      ],
+      "notes": "Listed on NSE/BSE on 06-Oct-2022 following NCLT-sanctioned demerger from Tips Industries (effective Mar 23, 2022). Promoter-related sister entity to Tips Music Ltd, not a subsidiary."
+    },
+    {
+      "company_name": "Baba Arts Limited",
+      "brand_or_dba": "Baba Arts",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "BSE"
+      ],
+      "nse_symbol": "",
+      "bse_code": "532380",
+      "isin": "INE893A01036",
+      "market_cap_inr_cr": 121.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities",
+        "Film Production"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Hindi TV & Digital"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Skybridge Interactive LLP (acquired 74.67% control Oct–Nov 2026)",
+      "key_subsidiaries_or_brands": [
+        "Baba Arts"
+      ],
+      "business_summary": "BSE Mainboard-listed media and entertainment company (originally Galaxy Multimedia Ltd) engaged in trading and licensing of digital/film IP rights, content production, and legacy film post-production services.",
+      "notable_credits_or_scale": "FY26 total operating income ₹15.95 Cr (86% from digital media/content) with PAT ₹0.65 Cr; Q2 FY27 sales dropped to near-zero during ownership change while PAT stood at ₹0.18 Cr from interest/rent income.",
+      "website": "https://babaartslimited.com",
+      "source_urls": [
+        "https://www.screener.in/company/532380/",
+        "https://babaartslimited.com/wp-content/uploads/2026/10/Outcome-of-BAL-BM-26-10-2026_S.pdf",
+        "https://scanx.trade/stock-market-news/companies/skybridge-interactive-acquires-62-28-stake-baba-arts/56370028"
+      ],
+      "notes": "BSE Mainboard only. Skybridge Interactive LLP completed 74.67% promoter stake purchase from Gordhan P. Tanwani in Oct–Nov 2026 following mandatory open offer (₹6/share). Transition period explains depressed Q2 FY27 operating sales."
+    },
+    {
+      "company_name": "Bodhi Tree Multimedia Limited",
+      "brand_or_dba": "Bodhi Tree Multimedia / BTML",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "BTML",
+      "bse_code": "543767",
+      "isin": "INE0EEJ01023",
+      "market_cap_inr_cr": 110.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Hindi TV & OTT",
+        "Regional"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Independent (Mautik Tolia / Sukesh Motwani)",
+      "key_subsidiaries_or_brands": [
+        "Bodhi Tree Multimedia"
+      ],
+      "business_summary": "Mumbai-based content production studio producing films, scripted television shows, and OTT digital originals alongside content localization services across multiple Indian languages.",
+      "notable_credits_or_scale": "Active across TV broadcasters and OTT streamers; Q2 FY27 consolidated revenue ₹39 Cr; migrated from NSE Emerge SME to NSE Mainboard (listed 15-Feb-2023) and dual-listed on BSE (543767).",
+      "website": "https://bodhitreemultimedia.com",
+      "source_urls": [
+        "https://www.screener.in/company/BTML/consolidated/",
+        "https://nsearchives.nseindia.com/corporate/BTML_14082026140416_regu30invpres26.pdf"
+      ],
+      "notes": "Migrated from SME platform to NSE Mainboard in Feb 2023. Mixed TV/OTT/film content studio (heavy TV/OTT series mix)."
+    },
+    {
+      "company_name": "Mukta Arts Limited",
+      "brand_or_dba": "Mukta Arts / Mukta A2 Cinemas / Whistling Woods",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "MUKTAARTS",
+      "bse_code": "532357",
+      "isin": "INE374B01019",
+      "market_cap_inr_cr": 106.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production & Distribution",
+      "secondary_verticals": [
+        "Film Exhibition (Multiplexes & Cinemas)",
+        "Post-Production, Labs & Studio Facilities"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Marathi",
+        "Punjabi",
+        "Regional"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Mukta Arts Group (Subhash Ghai)",
+      "key_subsidiaries_or_brands": [
+        "Mukta A2 Cinemas",
+        "Whistling Woods International",
+        "SGM Studios",
+        "Mukta A2 Multiplex SPC",
+        "Connect1 Limited"
+      ],
+      "business_summary": "Integrated Indian film group founded by filmmaker Subhash Ghai in 1978, spanning feature film production/distribution, library licensing, studio facilities (SGM Studios), multiplex exhibition (Mukta A2 Cinemas), and film education (Whistling Woods International).",
+      "notable_credits_or_scale": "Iconic library including 'Karz', 'Ram Lakhan', 'Khalnayak', 'Pardes', 'Taal', and 'Iqbal'; Mukta A2 Cinemas operated 50 screens (FY26 revenue ₹88.42 Cr, operating profit ₹14.77 Cr); Whistling Woods FY26 turnover ₹62.36 Cr; consolidated FY26 revenue ₹187.05 Cr; Q2 FY27 sales ₹46 Cr.",
+      "website": "https://www.muktaarts.com",
+      "source_urls": [
+        "https://www.screener.in/company/MUKTAARTS/consolidated/",
+        "https://nsearchives.nseindia.com/corporate/MUKTAARTS_22052026200754_MAL_Press_Release_Signed.pdf",
+        "https://www.muktaarts.com"
+      ],
+      "notes": "Listed on NSE since 12-Sep-2000. Strong EBITDA margin expansion in FY26 across exhibition and film education arms."
+    },
+    {
+      "company_name": "Cinevista Limited",
+      "brand_or_dba": "Cinevista / Cinevistaas",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "CINEVISTA",
+      "bse_code": "532324",
+      "isin": "INE039B01026",
+      "market_cap_inr_cr": 77.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Post-Production, Labs & Studio Facilities",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Hindi TV & Digital"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Cinevista Group (Sunil Vishnu Mehta / Prem Krishen Malhotra)",
+      "key_subsidiaries_or_brands": [
+        "Cinevistaas Studios (Kanjurmarg)",
+        "Cinevista Eagle Plus Media Pvt Ltd",
+        "Chimera Entertainment Pvt Ltd"
+      ],
+      "business_summary": "Legacy Indian entertainment studio (founded 1982) owning a 5-acre shooting studio complex in Kanjurmarg, Mumbai (sets, sound studios, post-production, equipment rental) and producing TV serials, feature films, and digital YouTube content, alongside a joint real-estate development project (Raheja Antares) on studio land.",
+      "notable_credits_or_scale": "Legacy TV hits ('Katha Sagar', 'Junoon', 'Sanjivani'); FY26 consolidated sales ₹23.97 Cr, PAT ₹6.10 Cr; Q2 FY27 sales ₹5.10 Cr, PAT ₹0.59 Cr (bulk of FY25–FY26 revenue driven by Raheja Antares joint real-estate development rather than media).",
+      "website": "https://www.cinevistaas.com",
+      "source_urls": [
+        "https://www.screener.in/company/CINEVISTA/consolidated/",
+        "https://www.kotakneo.com/stocks/cinevista-share-price/",
+        "http://www.cinevistaas.com/Integrated%20Financials/Quarter4_may26.pdf"
+      ],
+      "notes": "Listed on NSE since 02-May-2000; absent from Screener IN020402001/03/04 because real-estate JDA revenue dominates FY25–FY26 accounts (media revenue was ₹8.30 lakh vs ₹11.46 Cr real estate in FY25). Flagged as hybrid studio/real-estate."
+    },
+    {
+      "company_name": "CRESTO TECHNO LIMITED",
+      "brand_or_dba": "Silly Monks Entertainment / Silly Monks Studios",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE"
+      ],
+      "nse_symbol": "CRESTO",
+      "bse_code": "",
+      "isin": "INE203Y01012",
+      "market_cap_inr_cr": 31.1,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Distribution & Syndication",
+      "secondary_verticals": [
+        "Film Production",
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Telugu",
+        "Tamil",
+        "Malayalam",
+        "South India"
+      ],
+      "hq_city": "Hyderabad",
+      "parent_or_group": "Independent (formerly Tekulapalli Sanjay Reddy / Anil Kumar Pallala)",
+      "key_subsidiaries_or_brands": [
+        "Silly Monks Studios",
+        "Silmo",
+        "Silly Monks Music"
+      ],
+      "business_summary": "Hyderabad-based South Indian digital entertainment and media company (formerly Silly Monks Entertainment Ltd, renamed June 2026) engaged in YouTube MCN/OTT movie syndication, film co-production, music distribution, and digital content marketing.",
+      "notable_credits_or_scale": "Co-produced Telugu films 'Oohalu Gusagusa Laade' and 'Dikkulu Choodaku Ramayya'; distributes 100+ movies to Amazon Prime Video and other OTTs; FY26 sales ₹5.62 Cr, net loss ₹1.96 Cr; TTM sales ₹4.25 Cr.",
+      "website": "https://www.sillymonks.com",
+      "source_urls": [
+        "https://www.screener.in/company/CRESTO/",
+        "https://aliceblueonline.com/investment/stocks/cresto-techno-limited"
+      ],
+      "notes": "NSE Mainboard only (migrated/listed BE series 08-Jul-2020; ISIN INE203Y01012). Renamed from Silly Monks Entertainment Ltd to Cresto Techno Limited on 29-Jun-2026. Alice Blue Nifty Waves table showed 535043, but multiple brokerages show BSE unquoted — left bse_code empty pending direct BSE confirmation."
+    },
+    {
+      "company_name": "PNC Media and Entertainment Limited",
+      "brand_or_dba": "PNC / Pritish Nandy Communications",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "PNC",
+      "bse_code": "532387",
+      "isin": "INE392B01011",
+      "market_cap_inr_cr": 23.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Hindi OTT"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Pritish Nandy Group (Rangita Pritish Nandy / Ishita Pritish Nandy)",
+      "key_subsidiaries_or_brands": [
+        "PNC Digital Limited",
+        "PNC Wellness Limited"
+      ],
+      "business_summary": "Mumbai-based film and streaming-series studio founded in 1993 by Pritish Nandy (formerly Pritish Nandy Communications Limited), producing Hindi theatrical films and commissioned web originals for global OTT platforms alongside content-library monetisation.",
+      "notable_credits_or_scale": "Films include 'Kaante', 'Jhankaar Beats', 'Pyaar Ke Side Effects', and 'Chameli'; streaming hits include 'Four More Shots Please!', 'Modern Love Mumbai', 'Ziddi Girls', and Netflix's 'The Royals' (S1 trended in 58 countries in May 2025; S2 filming commenced Nov 2026); FY26 revenue ~₹38 Cr; Q2 FY27 sales ₹20 Cr, PAT ₹0.70 Cr.",
+      "website": "https://www.pritishnandycom.com",
+      "source_urls": [
+        "https://nsearchives.nseindia.com/corporate/PNC_22082026235955_Intimation_for_change_in_name_of_Company.pdf",
+        "https://www.kalkine.co.in/article/consumer/pnc-media-and-entertainment-nsepnc-begins-filming-season-2-of-its-original-series-the-royals",
+        "https://www.screener.in/company/PNC/consolidated/"
+      ],
+      "notes": "Listed on NSE since 11-Dec-2000. Renamed from Pritish Nandy Communications Limited to PNC Media and Entertainment Limited effective 22-Aug-2026 (CIN unchanged)."
+    },
+    {
+      "company_name": "Radaan Mediaworks India Limited",
+      "brand_or_dba": "Radaan Mediaworks",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "RADAAN",
+      "bse_code": "590070",
+      "isin": "INE874F01027",
+      "market_cap_inr_cr": 12.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Movie Ecosystem (OTT, Ticketing, Talent & Financing)"
+      ],
+      "film_industries": [
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "Kannada",
+        "South India"
+      ],
+      "hq_city": "Chennai",
+      "parent_or_group": "Radaan Group (Raadhika Sarathkumar / Sarathkumar)",
+      "key_subsidiaries_or_brands": [
+        "Radaan Originals",
+        "Radaan Tamil YouTube"
+      ],
+      "business_summary": "Chennai-based South Indian media and entertainment production house creating television serials, digital web series (Radaan Originals), occasional feature films, and live film-music concert events.",
+      "notable_credits_or_scale": "Produced YouTube/OTT Radaan Originals including 'Kadhalum Katru Mara' (3M+ views), 'Taj Mahal' (2025), and 'Arranged Kadhal' (Feb–Mar 2026), plus live film-music concerts ('OG Sambavam' at OVO Arena Wembley, '25 Years of GVM' KL Oct 2026); Q2 FY27 sales ₹3 Cr.",
+      "website": "https://radaan.tv",
+      "source_urls": [
+        "https://radaan.tv/news",
+        "https://www.screener.in/company/RADAAN/",
+        "https://aliceblueonline.com/indices/nifty-waves"
+      ],
+      "notes": "Listed on NSE since 27-Feb-2003; BSE permitted/Indonext code 590070. Primarily TV serials, YouTube web-series, and live film-music events in FY25–FY26 rather than theatrical feature films."
+    },
+    {
+      "company_name": "Creative Eye Limited",
+      "brand_or_dba": "Creative Eye",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "CREATIVEYE",
+      "bse_code": "532392",
+      "isin": "INE230B01021",
+      "market_cap_inr_cr": 12.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Bollywood",
+        "Hindi TV & Digital"
+      ],
+      "hq_city": "Mumbai",
+      "parent_or_group": "Creative Eye Group (late Dheeraj Kumar family)",
+      "key_subsidiaries_or_brands": [
+        "Creative Eye"
+      ],
+      "business_summary": "Mumbai-based legacy content production house (founded 1986) specialising in mythological, spiritual, and fiction television serials and perpetual IPR library licensing, with minimal current theatrical film output.",
+      "notable_credits_or_scale": "Iconic mythological/TV catalogue including 'Om Namah Shivay', 'Shree Ganesh', 'Jai Santoshi Maa', 'Ghar Ki Lakshmi Betiyann', and 'Maayka'; FY26 revenue ₹0.42 Cr, net loss ₹5.18 Cr; Q2 FY27 sales ₹0.47 Cr.",
+      "website": "https://www.creativeeye.com",
+      "source_urls": [
+        "https://www.screener.in/company/CREATIVEYE/",
+        "https://kalkinemedia.com/in/news/announcements/creative-eye-nsecreativeeye-cfo-resignation-and-new-rs-1598-crore-bank-facilities-what-investors-should-know"
+      ],
+      "notes": "Listed on NSE since 20-Dec-2000. Founder Dheeraj Kumar passed away in July 2025. Revenue is severely depressed (₹0.42 Cr in FY26) and heavily skewed toward legacy TV IPR licensing rather than theatrical movies."
+    },
+    {
+      "company_name": "Gradiente Infotainment Limited",
+      "brand_or_dba": "Gradiente Infotainment / Gradiente Music",
+      "listing_tier": "1_pure_play_mainboard",
+      "exchanges": [
+        "NSE",
+        "BSE"
+      ],
+      "nse_symbol": "GRADIENTE",
+      "bse_code": "590126",
+      "isin": "INE361K01017",
+      "market_cap_inr_cr": 4.0,
+      "market_cap_as_of": "2026-12",
+      "trading_status": "Active",
+      "primary_vertical": "Film Production",
+      "secondary_verticals": [
+        "Film Music & Audio Rights"
+      ],
+      "film_industries": [
+        "Hindi",
+        "Telugu",
+        "Regional"
+      ],
+      "hq_city": "Hyderabad",
+      "parent_or_group": "Independent (Vimal Raj Mathur)",
+      "key_subsidiaries_or_brands": [
+        "Gradiente Music",
+        "RDG Tube"
+      ],
+      "business_summary": "Hyderabad-based microcap media and infotainment company engaged in advertising, print/electronic media, TV serials, YouTube channels, music, web series, and bilingual Hindi–Telugu feature film production.",
+      "notable_credits_or_scale": "Listed on NSE Mainboard May 8, 2026 (previously CSE/BSE 590126); unveiled Hindi–Telugu rom-com feature film 'Metro Dreams' on Dec 23, 2026; Q2 FY27 sales ₹28.78 Cr (mostly advertising/media).",
+      "website": "https://www.gradientinfotainment.com",
+      "source_urls": [
+        "https://www.screener.in/company/GRADIENTE/",
+        "https://www.aninews.in/news/business/gradiente-infotainment-ltd-unveils-the-title-and-first-look-poster-of-its-upcoming-hindi8211telugu-rom-com-film-8220metro-dreams8221-in-hyderabad20261223160313/",
+        "https://www.gradientinfotainment.com/contact-us"
+      ],
+      "notes": "NSE Mainboard direct/new listing 08-May-2026; BSE permitted/Indonext code 590126. Very small market cap (~₹3.9–6.9 Cr) and hybrid advertising/media/film model."
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "company_name": "Media Matrix Worldwide Limited",
+      "ticker_or_code": "MMWL / 512267",
+      "reason": "Despite legacy BSE/Screener IN020402001 classification, consolidated operations (₹667 Cr Q2 FY27 sales) are predominantly mobile handset & consumer electronics trading (nexG Devices Pvt Ltd) plus sub-scale mobile VAS (nexGTv is a group affiliate DigiVive Services), with no film production/distribution/exhibition business."
+    },
+    {
+      "company_name": "Aqylon Nexus Limited (formerly Sri Adhikari Brothers Television Network Ltd)",
+      "ticker_or_code": "AQYLON / 530943",
+      "reason": "Exited CIRP in Sep 2025, changed control Nov 2025, renamed Aqylon Nexus in Jan 2026, and amended corporate objects to pivot into AI/ML software, SaaS, semiconductors, space tech, and data centres — exiting legacy TV content."
+    },
+    {
+      "company_name": "TV Vision Limited",
+      "ticker_or_code": "TVVISION / 540083",
+      "reason": "Admitted into IBC Corporate Insolvency Resolution Process (CIRP) on Jul 30, 2026 (5th CoC meeting Dec 11, 2026) and primarily operates free-to-air TV channels (Mastiii, Maiboli, Dhamaal, Dabangg). Excluded from active Tier 1; belongs to Tier 4 (listed-bse-legacy)."
+    },
+    {
+      "company_name": "Eros International Media Limited",
+      "ticker_or_code": "EROSMEDIA / 533261",
+      "reason": "Trading suspended since Dec 2024, negative standalone net worth (-₹508.3 Cr Sep 2026), auditor disclaimer/going-concern doubts, and SEBI fines Oct 2026. Excluded from active Tier 1; belongs to Tier 4 (listed-bse-legacy)."
+    },
+    {
+      "company_name": "B.A.G. Films and Media Limited",
+      "ticker_or_code": "BAGFILMS / 532507",
+      "reason": "FY26 revenue ₹150.07 Cr is ~75% Television Broadcasting (₹112.26 Cr — News24 Hindi news & E24 Bollywood news/entertainment channels), plus FM radio (Dhamal 24), ISOMES media school, and TV audio-visual content rather than theatrical feature films."
+    },
+    {
+      "company_name": "Raj Television Network Limited",
+      "ticker_or_code": "RAJTV / 532826",
+      "reason": "Primarily a linear regional satellite TV broadcaster operating 14 channels across 5 languages (GEC, news, music, movie channels) rather than a pure-play movie studio or exhibitor; owns legacy South Indian film satellite rights."
+    },
+    {
+      "company_name": "Amagi Media Labs Limited",
+      "ticker_or_code": "AMAGI / 544679",
+      "reason": "Major Jan 21, 2026 Mainboard IPO (~₹12,192–12,674 Cr mcap), but is a B2B cloud-native SaaS provider for global TV broadcast playout, FAST streaming channels, and ad-insertion monetisation — not film production, exhibition, VFX, or digital cinema."
+    },
+    {
+      "company_name": "Sun TV Network Limited",
+      "ticker_or_code": "SUNTV / 532733",
+      "reason": "Large TV broadcaster owning Sun Pictures and Sun NXT; excluded from Tier 1 pure-play and delegated to listed-parents as Tier 3 (3_listed_parent_conglomerate)."
+    },
+    {
+      "company_name": "Zee Entertainment Enterprises Limited",
+      "ticker_or_code": "ZEEL / 505537",
+      "reason": "Large diversified broadcaster owning Zee Studios and Zee Music Company; excluded from Tier 1 pure-play and delegated to listed-parents as Tier 3."
+    },
+    {
+      "company_name": "Network18 Media & Investments Limited",
+      "ticker_or_code": "NETWORK18 / 532798",
+      "reason": "Diversified news/media parent with BookMyShow / JioStar links; excluded from Tier 1 pure-play and delegated to listed-parents as Tier 3."
+    },
+    {
+      "company_name": "Nazara Technologies Limited",
+      "ticker_or_code": "NAZARA / 543280",
+      "reason": "Pure-play gaming, esports, and adtech company; not a movie/film company."
+    },
+    {
+      "company_name": "Entertainment Network (India) Limited",
+      "ticker_or_code": "ENIL / 532700",
+      "reason": "Private FM radio broadcaster (Radio Mirchi) & live events; not a movie/film company."
+    },
+    {
+      "company_name": "Music Broadcast Limited",
+      "ticker_or_code": "RADIOCITY / 540366",
+      "reason": "Private FM radio broadcaster (Radio City, Jagran Prakashan subsidiary); not a movie studio or film music rights licensor."
+    },
+    {
+      "company_name": "Next Mediaworks Limited",
+      "ticker_or_code": "NEXTMEDIA / 532416",
+      "reason": "FM radio holding company (Radio One / HT Media group); not a movie/film company."
+    },
+    {
+      "company_name": "Imagicaaworld Entertainment Limited",
+      "ticker_or_code": "IMAGICAA / 539056",
+      "reason": "Theme parks, water parks, and hospitality operator (Imagicaa, Aquamagicaa); not a movie/film company."
+    },
+    {
+      "company_name": "Touchwood Entertainment Limited",
+      "ticker_or_code": "TOUCHWOOD",
+      "reason": "Wedding planning, destination weddings, corporate & political event management; not a movie/film company."
+    },
+    {
+      "company_name": "OnMobile Global Limited",
+      "ticker_or_code": "ONMOBILE / 532944",
+      "reason": "Mobile gaming, ringback tones, and telecom VAS provider; not a movie/film company."
+    },
+    {
+      "company_name": "Quint Digital Limited",
+      "ticker_or_code": "QUINT / 539515",
+      "reason": "Digital news publishing and media-tech SaaS (Quintype); not a movie/film company."
+    },
+    {
+      "company_name": "R K Swamy Limited",
+      "ticker_or_code": "RKSWAMY / 544136",
+      "reason": "Integrated marketing services, advertising agency, and market research; not a movie/film company."
+    },
+    {
+      "company_name": "Vertoz Limited",
+      "ticker_or_code": "VERTOZ",
+      "reason": "Programmatic adtech and digital marketing platform; not a movie/film company."
+    },
+    {
+      "company_name": "Signpost India Limited",
+      "ticker_or_code": "SIGNPOST / 544117",
+      "reason": "Out-of-home (OOH) advertising & transit media; not a movie/film company."
+    },
+    {
+      "company_name": "Bright Outdoor Media Limited",
+      "ticker_or_code": "BRIGHTOUTD",
+      "reason": "Out-of-home (OOH) hoarding and outdoor advertising (listed NSE Nov 6, 2026); not a movie/film company."
+    },
+    {
+      "company_name": "D.B.Corp Limited",
+      "ticker_or_code": "DBCORP",
+      "reason": "Print newspaper publisher (Dainik Bhaskar) and FM radio; not a movie/film company."
+    },
+    {
+      "company_name": "Jagran Prakashan Limited",
+      "ticker_or_code": "JAGRAN",
+      "reason": "Print newspaper publisher (Dainik Jagran) and FM radio; not a movie/film company."
+    },
+    {
+      "company_name": "Hindustan Media Ventures Limited",
+      "ticker_or_code": "HMVL",
+      "reason": "Print newspaper publisher (Hindustan); not a movie/film company."
+    },
+    {
+      "company_name": "HT Media Limited",
+      "ticker_or_code": "HTMEDIA",
+      "reason": "Print newspapers (Hindustan Times, Mint) and FM radio (Fever FM); not a movie/film company."
+    },
+    {
+      "company_name": "The Sandesh Limited",
+      "ticker_or_code": "SANDESH",
+      "reason": "Gujarati print newspaper and news channel; not a movie/film company."
+    },
+    {
+      "company_name": "Sambhaav Media Limited",
+      "ticker_or_code": "SAMBHAAV / 511630",
+      "reason": "Regional print newspaper, OOH transit media, and FM radio; not a movie/film company."
+    },
+    {
+      "company_name": "Digicontent Limited",
+      "ticker_or_code": "DGCONTENT / 542685",
+      "reason": "Digital news/publishing & entertainment portal aggregation (HT Media group); not a movie/film company."
+    },
+    {
+      "company_name": "Diligent Media Corporation Limited",
+      "ticker_or_code": "DNAMEDIA / 540789",
+      "reason": "Digital news portal (DNA India); discontinued print newspaper; not a movie/film company."
+    },
+    {
+      "company_name": "Cyber Media (India) Limited",
+      "ticker_or_code": "CYBERMEDIA / 532640",
+      "reason": "IT/tech publishing and market research; not a movie/film company."
+    },
+    {
+      "company_name": "New Delhi Television Limited",
+      "ticker_or_code": "NDTV / 532529",
+      "reason": "Pure news television broadcaster (Adani group); not a movie/film company."
+    },
+    {
+      "company_name": "T.V. Today Network Limited",
+      "ticker_or_code": "TVTODAY / 532515",
+      "reason": "Pure news television broadcaster (Aaj Tak, India Today); not a movie/film company."
+    },
+    {
+      "company_name": "Zee Media Corporation Limited",
+      "ticker_or_code": "ZEEMEDIA / 532794",
+      "reason": "Pure news television broadcaster (Zee News); not a movie/film company."
+    },
+    {
+      "company_name": "Den Networks Limited",
+      "ticker_or_code": "DEN / 533137",
+      "reason": "Cable TV MSO and broadband distributor (Reliance group); not a movie/film company."
+    },
+    {
+      "company_name": "Hathway Cable & Datacom Limited",
+      "ticker_or_code": "HATHWAY / 533162",
+      "reason": "Cable TV MSO and broadband ISP (Reliance group); not a movie/film company."
+    },
+    {
+      "company_name": "GTPL Hathway Limited",
+      "ticker_or_code": "GTPL / 540602",
+      "reason": "Cable TV MSO and broadband ISP; not a movie/film company."
+    },
+    {
+      "company_name": "Dish TV India Limited",
+      "ticker_or_code": "DISHTV / 532839",
+      "reason": "DTH satellite TV distribution operator; not a movie/film company."
+    },
+    {
+      "company_name": "Siti Networks Limited",
+      "ticker_or_code": "SITINET",
+      "reason": "Cable TV MSO under insolvency/CIRP; not a movie/film company."
+    },
+    {
+      "company_name": "Ortel Communications Limited",
+      "ticker_or_code": "ORTEL",
+      "reason": "Regional cable TV MSO/broadband operator (BZ series); not a movie/film company."
+    },
+    {
+      "company_name": "Essen Speciality Films Limited",
+      "ticker_or_code": "ESFL",
+      "reason": "Plastic/polymer household and packaging sheets/films manufacturer (listed NSE Mainboard Nov 13, 2026); false-positive keyword 'Films'."
+    },
+    {
+      "company_name": "Garware Hi-Tech Films Limited",
+      "ticker_or_code": "GRWRHITECH",
+      "reason": "Industrial BOPET, sun-control, and paint-protection polyester sheets manufacturer; false-positive keyword 'Films'."
+    },
+    {
+      "company_name": "Jindal Poly Films Limited",
+      "ticker_or_code": "JINDALPOLY",
+      "reason": "BOPP/BOPET packaging sheets manufacturer; false-positive keyword 'Films'."
+    },
+    {
+      "company_name": "Nahar Poly Films Limited",
+      "ticker_or_code": "NAHARPOLY",
+      "reason": "BOPP flexible packaging sheets manufacturer; false-positive keyword 'Films'."
+    },
+    {
+      "company_name": "Premier Polyfilm Limited",
+      "ticker_or_code": "PREMIERPOL",
+      "reason": "PVC vinyl flooring, sheets, and artificial leather manufacturer; false-positive keyword 'Polyfilm'."
+    },
+    {
+      "company_name": "Jio Platforms Limited",
+      "ticker_or_code": "JPL",
+      "reason": "Massive telecom/digital conglomerate listed NSE Mainboard Oct 28, 2026 (parent of Reliance Jio / JioStar digital ecosystem); excluded from Tier 1 pure-play and flagged for Tier 3 (listed-parents)."
+    }
+  ]
+}

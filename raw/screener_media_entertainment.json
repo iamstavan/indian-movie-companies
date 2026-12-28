@@ -1,0 +1,4079 @@
+{
+  "fetched_at": "2026-12-24",
+  "unique_company_count": 122,
+  "categories": {
+    "IN020402001": {
+      "code": "IN020402001",
+      "label": "Film Production, Distribution & Exhibition",
+      "url": "https://www.screener.in/market/IN02/IN0204/IN020402/IN020402001/",
+      "expected_total": 33,
+      "fetched_count": 33,
+      "companies": [
+        {
+          "slug": "PVRINOX",
+          "name": "PVR Inox",
+          "screener_url": "https://www.screener.in/company/PVRINOX/consolidated/",
+          "cmp_inr": 1643.0,
+          "market_cap_inr_cr": 15814.0,
+          "raw_cols": {
+            "S.No.": "1.",
+            "Company": "PVR Inox",
+            "Rs. CMP": "1,643",
+            "P/E": "33.3",
+            "Rs.Cr. Mar Cap": "15,814",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "263.10",
+            "Qtr Profit Var": "143%",
+            "Rs.Cr. Sales Qtr": "2,105",
+            "Qtr Sales Var": "17%",
+            "ROCE": "7%"
+          }
+        },
+        {
+          "slug": "531910",
+          "name": "JOJO",
+          "screener_url": "https://www.screener.in/company/531910/",
+          "cmp_inr": 25.8,
+          "market_cap_inr_cr": 1779.0,
+          "raw_cols": {
+            "S.No.": "2.",
+            "Company": "JOJO",
+            "Rs. CMP": "25.80",
+            "P/E": "248.1",
+            "Rs.Cr. Mar Cap": "1,779",
+            "Div Yld": "0.01%",
+            "Rs.Cr. NP Qtr": "0.46",
+            "Qtr Profit Var": "557%",
+            "Rs.Cr. Sales Qtr": "5",
+            "Qtr Sales Var": "319%",
+            "ROCE": "19%"
+          }
+        },
+        {
+          "slug": "PANORAMA",
+          "name": "Panorama Studios",
+          "screener_url": "https://www.screener.in/company/PANORAMA/consolidated/",
+          "cmp_inr": 64.15,
+          "market_cap_inr_cr": 1671.0,
+          "raw_cols": {
+            "S.No.": "3.",
+            "Company": "Panorama Studios",
+            "Rs. CMP": "64.15",
+            "P/E": "54.3",
+            "Rs.Cr. Mar Cap": "1,671",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "7.80",
+            "Qtr Profit Var": "325%",
+            "Rs.Cr. Sales Qtr": "398",
+            "Qtr Sales Var": "411%",
+            "ROCE": "9%"
+          }
+        },
+        {
+          "slug": "MMWL",
+          "name": "Media Matrix",
+          "screener_url": "https://www.screener.in/company/MMWL/consolidated/",
+          "cmp_inr": 14.2,
+          "market_cap_inr_cr": 1608.0,
+          "raw_cols": {
+            "S.No.": "4.",
+            "Company": "Media Matrix",
+            "Rs. CMP": "14.20",
+            "P/E": "184.0",
+            "Rs.Cr. Mar Cap": "1,608",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "4.64",
+            "Qtr Profit Var": "115%",
+            "Rs.Cr. Sales Qtr": "667",
+            "Qtr Sales Var": "73%",
+            "ROCE": "10%"
+          }
+        },
+        {
+          "slug": "SUNSHINE",
+          "name": "Sunshine Picture",
+          "screener_url": "https://www.screener.in/company/SUNSHINE/",
+          "cmp_inr": 333.0,
+          "market_cap_inr_cr": 1038.0,
+          "raw_cols": {
+            "S.No.": "5.",
+            "Company": "Sunshine Picture",
+            "Rs. CMP": "333",
+            "P/E": "26.1",
+            "Rs.Cr. Mar Cap": "1,038",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.40",
+            "Qtr Profit Var": "-4%",
+            "Rs.Cr. Sales Qtr": "38",
+            "Qtr Sales Var": "1,168%",
+            "ROCE": "41%"
+          }
+        },
+        {
+          "slug": "CONNPLEX",
+          "name": "Connplex Cinemas",
+          "screener_url": "https://www.screener.in/company/CONNPLEX/",
+          "cmp_inr": 220.0,
+          "market_cap_inr_cr": 420.0,
+          "raw_cols": {
+            "S.No.": "6.",
+            "Company": "Connplex Cinemas",
+            "Rs. CMP": "220",
+            "P/E": "14.0",
+            "Rs.Cr. Mar Cap": "420",
+            "Div Yld": "0.23%",
+            "Rs.Cr. NP Qtr": "17.02",
+            "Qtr Profit Var": "30%",
+            "Rs.Cr. Sales Qtr": "99",
+            "Qtr Sales Var": "54%",
+            "ROCE": "44%"
+          }
+        },
+        {
+          "slug": "532011",
+          "name": "Vashu Bhagnani",
+          "screener_url": "https://www.screener.in/company/532011/consolidated/",
+          "cmp_inr": 56.5,
+          "market_cap_inr_cr": 361.0,
+          "raw_cols": {
+            "S.No.": "7.",
+            "Company": "Vashu Bhagnani",
+            "Rs. CMP": "56.50",
+            "P/E": "115.1",
+            "Rs.Cr. Mar Cap": "361",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "2.01",
+            "Qtr Profit Var": "40%",
+            "Rs.Cr. Sales Qtr": "3",
+            "Qtr Sales Var": "47%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "CINELINE",
+          "name": "Cineline India",
+          "screener_url": "https://www.screener.in/company/CINELINE/",
+          "cmp_inr": 89.0,
+          "market_cap_inr_cr": 339.0,
+          "raw_cols": {
+            "S.No.": "8.",
+            "Company": "Cineline India",
+            "Rs. CMP": "89.00",
+            "P/E": "20.8",
+            "Rs.Cr. Mar Cap": "339",
+            "Div Yld": "1.39%",
+            "Rs.Cr. NP Qtr": "7.26",
+            "Qtr Profit Var": "70%",
+            "Rs.Cr. Sales Qtr": "71",
+            "Qtr Sales Var": "14%",
+            "ROCE": "11%"
+          }
+        },
+        {
+          "slug": "UFO",
+          "name": "UFO Moviez",
+          "screener_url": "https://www.screener.in/company/UFO/consolidated/",
+          "cmp_inr": 59.1,
+          "market_cap_inr_cr": 229.0,
+          "raw_cols": {
+            "S.No.": "9.",
+            "Company": "UFO Moviez",
+            "Rs. CMP": "59.10",
+            "P/E": "10.0",
+            "Rs.Cr. Mar Cap": "229",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "6.41",
+            "Qtr Profit Var": "-15%",
+            "Rs.Cr. Sales Qtr": "129",
+            "Qtr Sales Var": "17%",
+            "ROCE": "11%"
+          }
+        },
+        {
+          "slug": "540151",
+          "name": "Diksat Transworl",
+          "screener_url": "https://www.screener.in/company/540151/",
+          "cmp_inr": 126.0,
+          "market_cap_inr_cr": 220.0,
+          "raw_cols": {
+            "S.No.": "10.",
+            "Company": "Diksat Transworl",
+            "Rs. CMP": "126",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "220",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.69",
+            "Qtr Profit Var": "40%",
+            "Rs.Cr. Sales Qtr": "0.81",
+            "Qtr Sales Var": "-54%",
+            "ROCE": "-4%"
+          }
+        },
+        {
+          "slug": "TIPSFILMS",
+          "name": "Tips Films",
+          "screener_url": "https://www.screener.in/company/TIPSFILMS/",
+          "cmp_inr": 370.0,
+          "market_cap_inr_cr": 160.0,
+          "raw_cols": {
+            "S.No.": "11.",
+            "Company": "Tips Films",
+            "Rs. CMP": "370",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "160",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.54",
+            "Qtr Profit Var": "96%",
+            "Rs.Cr. Sales Qtr": "62",
+            "Qtr Sales Var": "10%",
+            "ROCE": "-7%"
+          }
+        },
+        {
+          "slug": "532380",
+          "name": "Baba Arts",
+          "screener_url": "https://www.screener.in/company/532380/",
+          "cmp_inr": 23.05,
+          "market_cap_inr_cr": 121.0,
+          "raw_cols": {
+            "S.No.": "12.",
+            "Company": "Baba Arts",
+            "Rs. CMP": "23.05",
+            "P/E": "268.9",
+            "Rs.Cr. Mar Cap": "121",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.18",
+            "Qtr Profit Var": "-49%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "-100%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "MUKTAARTS",
+          "name": "Mukta Arts",
+          "screener_url": "https://www.screener.in/company/MUKTAARTS/consolidated/",
+          "cmp_inr": 47.13,
+          "market_cap_inr_cr": 106.0,
+          "raw_cols": {
+            "S.No.": "13.",
+            "Company": "Mukta Arts",
+            "Rs. CMP": "47.13",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "106",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.36",
+            "Qtr Profit Var": "90%",
+            "Rs.Cr. Sales Qtr": "46",
+            "Qtr Sales Var": "1%",
+            "ROCE": "4%"
+          }
+        },
+        {
+          "slug": "VELS",
+          "name": "Vels Film",
+          "screener_url": "https://www.screener.in/company/VELS/consolidated/",
+          "cmp_inr": 64.6,
+          "market_cap_inr_cr": 83.0,
+          "raw_cols": {
+            "S.No.": "14.",
+            "Company": "Vels Film",
+            "Rs. CMP": "64.60",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "83",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-3.36",
+            "Qtr Profit Var": "50%",
+            "Rs.Cr. Sales Qtr": "140",
+            "Qtr Sales Var": "10,246%",
+            "ROCE": "-10%"
+          }
+        },
+        {
+          "slug": "523277",
+          "name": "G V Films",
+          "screener_url": "https://www.screener.in/company/523277/consolidated/",
+          "cmp_inr": 0.26,
+          "market_cap_inr_cr": 48.0,
+          "raw_cols": {
+            "S.No.": "15.",
+            "Company": "G V Films",
+            "Rs. CMP": "0.26",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "48",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-44.47",
+            "Qtr Profit Var": "-6,220%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "-100%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "BAWEJA",
+          "name": "Baweja Studios L",
+          "screener_url": "https://www.screener.in/company/BAWEJA/",
+          "cmp_inr": 21.5,
+          "market_cap_inr_cr": 40.0,
+          "raw_cols": {
+            "S.No.": "16.",
+            "Company": "Baweja Studios L",
+            "Rs. CMP": "21.50",
+            "P/E": "5.2",
+            "Rs.Cr. Mar Cap": "40",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "2.99",
+            "Qtr Profit Var": "98%",
+            "Rs.Cr. Sales Qtr": "67",
+            "Qtr Sales Var": "89%",
+            "ROCE": "8%"
+          }
+        },
+        {
+          "slug": "532355",
+          "name": "Picturehouse",
+          "screener_url": "https://www.screener.in/company/532355/consolidated/",
+          "cmp_inr": 5.81,
+          "market_cap_inr_cr": 30.0,
+          "raw_cols": {
+            "S.No.": "17.",
+            "Company": "Picturehouse",
+            "Rs. CMP": "5.81",
+            "P/E": "53.3",
+            "Rs.Cr. Mar Cap": "30",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.04",
+            "Qtr Profit Var": "-100%",
+            "Rs.Cr. Sales Qtr": "0.04",
+            "Qtr Sales Var": "300%",
+            "ROCE": "11%"
+          }
+        },
+        {
+          "slug": "PNC",
+          "name": "PNC Media",
+          "screener_url": "https://www.screener.in/company/PNC/consolidated/",
+          "cmp_inr": 15.95,
+          "market_cap_inr_cr": 23.0,
+          "raw_cols": {
+            "S.No.": "18.",
+            "Company": "PNC Media",
+            "Rs. CMP": "15.95",
+            "P/E": "4.4",
+            "Rs.Cr. Mar Cap": "23",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.70",
+            "Qtr Profit Var": "177%",
+            "Rs.Cr. Sales Qtr": "20",
+            "Qtr Sales Var": "383%",
+            "ROCE": "0%"
+          }
+        },
+        {
+          "slug": "511246",
+          "name": "Bombay Talkies",
+          "screener_url": "https://www.screener.in/company/511246/",
+          "cmp_inr": 4.21,
+          "market_cap_inr_cr": 23.0,
+          "raw_cols": {
+            "S.No.": "19.",
+            "Company": "Bombay Talkies",
+            "Rs. CMP": "4.21",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "23",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.02",
+            "Qtr Profit Var": "33%",
+            "Rs.Cr. Sales Qtr": "0.06",
+            "Qtr Sales Var": "100%",
+            "ROCE": "-4%"
+          }
+        },
+        {
+          "slug": "503685",
+          "name": "Mediaone Global",
+          "screener_url": "https://www.screener.in/company/503685/",
+          "cmp_inr": 14.2,
+          "market_cap_inr_cr": 21.0,
+          "raw_cols": {
+            "S.No.": "20.",
+            "Company": "Mediaone Global",
+            "Rs. CMP": "14.20",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "21",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.40",
+            "Qtr Profit Var": "15%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "-59%"
+          }
+        },
+        {
+          "slug": "511092",
+          "name": "JMD Ventures",
+          "screener_url": "https://www.screener.in/company/511092/",
+          "cmp_inr": 5.85,
+          "market_cap_inr_cr": 17.0,
+          "raw_cols": {
+            "S.No.": "21.",
+            "Company": "JMD Ventures",
+            "Rs. CMP": "5.85",
+            "P/E": "52.8",
+            "Rs.Cr. Mar Cap": "17",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.08",
+            "Qtr Profit Var": "-47%",
+            "Rs.Cr. Sales Qtr": "0.08",
+            "Qtr Sales Var": "-38%",
+            "ROCE": "2%"
+          }
+        },
+        {
+          "slug": "531512",
+          "name": "Orient Tradelink",
+          "screener_url": "https://www.screener.in/company/531512/",
+          "cmp_inr": 3.31,
+          "market_cap_inr_cr": 13.0,
+          "raw_cols": {
+            "S.No.": "22.",
+            "Company": "Orient Tradelink",
+            "Rs. CMP": "3.31",
+            "P/E": "45.7",
+            "Rs.Cr. Mar Cap": "13",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.28",
+            "Qtr Profit Var": "-172%",
+            "Rs.Cr. Sales Qtr": "2",
+            "Qtr Sales Var": "-29%",
+            "ROCE": "5%"
+          }
+        },
+        {
+          "slug": "542654",
+          "name": "V R Films & Stud",
+          "screener_url": "https://www.screener.in/company/542654/consolidated/",
+          "cmp_inr": 11.5,
+          "market_cap_inr_cr": 13.0,
+          "raw_cols": {
+            "S.No.": "23.",
+            "Company": "V R Films & Stud",
+            "Rs. CMP": "11.50",
+            "P/E": "13.2",
+            "Rs.Cr. Mar Cap": "13",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-1.28",
+            "Qtr Profit Var": "",
+            "Rs.Cr. Sales Qtr": "0.72",
+            "Qtr Sales Var": "",
+            "ROCE": "13%"
+          }
+        },
+        {
+          "slug": "531486",
+          "name": "Filmcity Media",
+          "screener_url": "https://www.screener.in/company/531486/",
+          "cmp_inr": 2.19,
+          "market_cap_inr_cr": 11.0,
+          "raw_cols": {
+            "S.No.": "24.",
+            "Company": "Filmcity Media",
+            "Rs. CMP": "2.19",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "11",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.08",
+            "Qtr Profit Var": "-60%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "-9%"
+          }
+        },
+        {
+          "slug": "532350",
+          "name": "Padmalaya Tele.",
+          "screener_url": "https://www.screener.in/company/532350/",
+          "cmp_inr": 6.26,
+          "market_cap_inr_cr": 11.0,
+          "raw_cols": {
+            "S.No.": "25.",
+            "Company": "Padmalaya Tele.",
+            "Rs. CMP": "6.26",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "11",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.10",
+            "Qtr Profit Var": "50%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "-3%"
+          }
+        },
+        {
+          "slug": "532072",
+          "name": "Interworld Digi.",
+          "screener_url": "https://www.screener.in/company/532072/",
+          "cmp_inr": 0.19,
+          "market_cap_inr_cr": 9.09,
+          "raw_cols": {
+            "S.No.": "26.",
+            "Company": "Interworld Digi.",
+            "Rs. CMP": "0.19",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "9.09",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.07",
+            "Qtr Profit Var": "-17%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "0%"
+          }
+        },
+        {
+          "slug": "531668",
+          "name": "Vision Corpn.",
+          "screener_url": "https://www.screener.in/company/531668/",
+          "cmp_inr": 3.6,
+          "market_cap_inr_cr": 7.19,
+          "raw_cols": {
+            "S.No.": "27.",
+            "Company": "Vision Corpn.",
+            "Rs. CMP": "3.60",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "7.19",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.50",
+            "Qtr Profit Var": "-194%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "-7%"
+          }
+        },
+        {
+          "slug": "PPSL",
+          "name": "Picturepost Stu.",
+          "screener_url": "https://www.screener.in/company/PPSL/consolidated/",
+          "cmp_inr": 2.45,
+          "market_cap_inr_cr": 7.18,
+          "raw_cols": {
+            "S.No.": "28.",
+            "Company": "Picturepost Stu.",
+            "Rs. CMP": "2.45",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "7.18",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-3.61",
+            "Qtr Profit Var": "-1,604%",
+            "Rs.Cr. Sales Qtr": "3.30",
+            "Qtr Sales Var": "-73%",
+            "ROCE": "4%"
+          }
+        },
+        {
+          "slug": "511664",
+          "name": "BGIL Films & Tec",
+          "screener_url": "https://www.screener.in/company/511664/",
+          "cmp_inr": 6.21,
+          "market_cap_inr_cr": 7.04,
+          "raw_cols": {
+            "S.No.": "29.",
+            "Company": "BGIL Films & Tec",
+            "Rs. CMP": "6.21",
+            "P/E": "29.3",
+            "Rs.Cr. Mar Cap": "7.04",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.05",
+            "Qtr Profit Var": "38%",
+            "Rs.Cr. Sales Qtr": "0.06",
+            "Qtr Sales Var": "-14%",
+            "ROCE": "1%"
+          }
+        },
+        {
+          "slug": "540159",
+          "name": "Purple Agrotech Industries",
+          "screener_url": "https://www.screener.in/company/540159/",
+          "cmp_inr": 6.85,
+          "market_cap_inr_cr": 5.92,
+          "raw_cols": {
+            "S.No.": "30.",
+            "Company": "Purple Agrotech Industries",
+            "Rs. CMP": "6.85",
+            "P/E": "74.0",
+            "Rs.Cr. Mar Cap": "5.92",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.11",
+            "Qtr Profit Var": "-8%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "4%"
+          }
+        },
+        {
+          "slug": "531420",
+          "name": "BMB Music",
+          "screener_url": "https://www.screener.in/company/531420/",
+          "cmp_inr": 8.01,
+          "market_cap_inr_cr": 4.85,
+          "raw_cols": {
+            "S.No.": "31.",
+            "Company": "BMB Music",
+            "Rs. CMP": "8.01",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "4.85",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-1.81",
+            "Qtr Profit Var": "-9,150%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "-100%",
+            "ROCE": "13%"
+          }
+        },
+        {
+          "slug": "532378",
+          "name": "Universal Arts",
+          "screener_url": "https://www.screener.in/company/532378/consolidated/",
+          "cmp_inr": 3.94,
+          "market_cap_inr_cr": 3.93,
+          "raw_cols": {
+            "S.No.": "32.",
+            "Company": "Universal Arts",
+            "Rs. CMP": "3.94",
+            "P/E": "98.2",
+            "Rs.Cr. Mar Cap": "3.93",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.04",
+            "Qtr Profit Var": "-300%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "2%"
+          }
+        },
+        {
+          "slug": "539352",
+          "name": "P. B. Films",
+          "screener_url": "https://www.screener.in/company/539352/",
+          "cmp_inr": 1.32,
+          "market_cap_inr_cr": 1.9,
+          "raw_cols": {
+            "S.No.": "33.",
+            "Company": "P. B. Films",
+            "Rs. CMP": "1.32",
+            "P/E": "21.1",
+            "Rs.Cr. Mar Cap": "1.90",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.05",
+            "Qtr Profit Var": "-67%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "1%"
+          }
+        }
+      ]
+    },
+    "IN020402003": {
+      "code": "IN020402003",
+      "label": "Media & Entertainment",
+      "url": "https://www.screener.in/market/IN02/IN0204/IN020402/IN020402003/",
+      "expected_total": 24,
+      "fetched_count": 24,
+      "companies": [
+        {
+          "slug": "PFOCUS",
+          "name": "Prime Focus",
+          "screener_url": "https://www.screener.in/company/PFOCUS/consolidated/",
+          "cmp_inr": 241.0,
+          "market_cap_inr_cr": 18784.0,
+          "raw_cols": {
+            "S.No.": "1.",
+            "Company": "Prime Focus",
+            "Rs. CMP": "241",
+            "P/E": "83.7",
+            "Rs.Cr. Mar Cap": "18,784",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "58.27",
+            "Qtr Profit Var": "1,278%",
+            "Rs.Cr. Sales Qtr": "1,429",
+            "Qtr Sales Var": "35%",
+            "ROCE": "11%"
+          }
+        },
+        {
+          "slug": "SAREGAMA",
+          "name": "Saregama India",
+          "screener_url": "https://www.screener.in/company/SAREGAMA/consolidated/",
+          "cmp_inr": 570.0,
+          "market_cap_inr_cr": 11000.0,
+          "raw_cols": {
+            "S.No.": "2.",
+            "Company": "Saregama India",
+            "Rs. CMP": "570",
+            "P/E": "44.2",
+            "Rs.Cr. Mar Cap": "11,000",
+            "Div Yld": "0.78%",
+            "Rs.Cr. NP Qtr": "64.17",
+            "Qtr Profit Var": "48%",
+            "Rs.Cr. Sales Qtr": "314",
+            "Qtr Sales Var": "37%",
+            "ROCE": "17%"
+          }
+        },
+        {
+          "slug": "TIPSMUSIC",
+          "name": "Tips Music",
+          "screener_url": "https://www.screener.in/company/TIPSMUSIC/",
+          "cmp_inr": 770.0,
+          "market_cap_inr_cr": 9793.0,
+          "raw_cols": {
+            "S.No.": "3.",
+            "Company": "Tips Music",
+            "Rs. CMP": "770",
+            "P/E": "43.1",
+            "Rs.Cr. Mar Cap": "9,793",
+            "Div Yld": "1.68%",
+            "Rs.Cr. NP Qtr": "65.74",
+            "Qtr Profit Var": "24%",
+            "Rs.Cr. Sales Qtr": "120",
+            "Qtr Sales Var": "35%",
+            "ROCE": "118%"
+          }
+        },
+        {
+          "slug": "NETWORK18",
+          "name": "Netwrk.18 Media",
+          "screener_url": "https://www.screener.in/company/NETWORK18/consolidated/",
+          "cmp_inr": 23.59,
+          "market_cap_inr_cr": 3638.0,
+          "raw_cols": {
+            "S.No.": "4.",
+            "Company": "Netwrk.18 Media",
+            "Rs. CMP": "23.59",
+            "P/E": "386.2",
+            "Rs.Cr. Mar Cap": "3,638",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "52.96",
+            "Qtr Profit Var": "27%",
+            "Rs.Cr. Sales Qtr": "545",
+            "Qtr Sales Var": "9%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "BALAJITELE",
+          "name": "Balaji Telefilms",
+          "screener_url": "https://www.screener.in/company/BALAJITELE/consolidated/",
+          "cmp_inr": 89.3,
+          "market_cap_inr_cr": 1089.0,
+          "raw_cols": {
+            "S.No.": "5.",
+            "Company": "Balaji Telefilms",
+            "Rs. CMP": "89.30",
+            "P/E": "65.9",
+            "Rs.Cr. Mar Cap": "1,089",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "32.51",
+            "Qtr Profit Var": "773%",
+            "Rs.Cr. Sales Qtr": "181",
+            "Qtr Sales Var": "271%",
+            "ROCE": "-10%"
+          }
+        },
+        {
+          "slug": "OPTIMYSTIX",
+          "name": "Optimystix Entertainment",
+          "screener_url": "https://www.screener.in/company/OPTIMYSTIX/",
+          "cmp_inr": 160.0,
+          "market_cap_inr_cr": 372.0,
+          "raw_cols": {
+            "S.No.": "6.",
+            "Company": "Optimystix Entertainment",
+            "Rs. CMP": "160",
+            "P/E": "13.8",
+            "Rs.Cr. Mar Cap": "372",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "14.60",
+            "Qtr Profit Var": "26%",
+            "Rs.Cr. Sales Qtr": "72",
+            "Qtr Sales Var": "-1%",
+            "ROCE": ""
+          }
+        },
+        {
+          "slug": "GRETEX",
+          "name": "Gretex Industrie",
+          "screener_url": "https://www.screener.in/company/GRETEX/consolidated/",
+          "cmp_inr": 233.0,
+          "market_cap_inr_cr": 361.0,
+          "raw_cols": {
+            "S.No.": "7.",
+            "Company": "Gretex Industrie",
+            "Rs. CMP": "233",
+            "P/E": "160.4",
+            "Rs.Cr. Mar Cap": "361",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.99",
+            "Qtr Profit Var": "67%",
+            "Rs.Cr. Sales Qtr": "169",
+            "Qtr Sales Var": "503%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "ENIL",
+          "name": "Ent.Network",
+          "screener_url": "https://www.screener.in/company/ENIL/consolidated/",
+          "cmp_inr": 68.65,
+          "market_cap_inr_cr": 327.0,
+          "raw_cols": {
+            "S.No.": "8.",
+            "Company": "Ent.Network",
+            "Rs. CMP": "68.65",
+            "P/E": "558.3",
+            "Rs.Cr. Mar Cap": "327",
+            "Div Yld": "2.92%",
+            "Rs.Cr. NP Qtr": "-4.85",
+            "Qtr Profit Var": "-18%",
+            "Rs.Cr. Sales Qtr": "117",
+            "Qtr Sales Var": "-17%",
+            "ROCE": "-2%"
+          }
+        },
+        {
+          "slug": "BASILIC",
+          "name": "Basilic Fly Stud",
+          "screener_url": "https://www.screener.in/company/BASILIC/consolidated/",
+          "cmp_inr": 126.0,
+          "market_cap_inr_cr": 318.0,
+          "raw_cols": {
+            "S.No.": "9.",
+            "Company": "Basilic Fly Stud",
+            "Rs. CMP": "126",
+            "P/E": "7.9",
+            "Rs.Cr. Mar Cap": "318",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "7.30",
+            "Qtr Profit Var": "-62%",
+            "Rs.Cr. Sales Qtr": "107",
+            "Qtr Sales Var": "13%",
+            "ROCE": "22%"
+          }
+        },
+        {
+          "slug": "SHEMAROO",
+          "name": "Shemaroo Entert.",
+          "screener_url": "https://www.screener.in/company/SHEMAROO/consolidated/",
+          "cmp_inr": 74.0,
+          "market_cap_inr_cr": 213.0,
+          "raw_cols": {
+            "S.No.": "10.",
+            "Company": "Shemaroo Entert.",
+            "Rs. CMP": "74.00",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "213",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-7.27",
+            "Qtr Profit Var": "83%",
+            "Rs.Cr. Sales Qtr": "141",
+            "Qtr Sales Var": "-1%",
+            "ROCE": "-39%"
+          }
+        },
+        {
+          "slug": "RADIOCITY",
+          "name": "Music Broadcast",
+          "screener_url": "https://www.screener.in/company/RADIOCITY/",
+          "cmp_inr": 5.83,
+          "market_cap_inr_cr": 202.0,
+          "raw_cols": {
+            "S.No.": "11.",
+            "Company": "Music Broadcast",
+            "Rs. CMP": "5.83",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "202",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "6.68",
+            "Qtr Profit Var": "197%",
+            "Rs.Cr. Sales Qtr": "41",
+            "Qtr Sales Var": "8%",
+            "ROCE": "-9%"
+          }
+        },
+        {
+          "slug": "PHANTOMFX",
+          "name": "Phantom Digital",
+          "screener_url": "https://www.screener.in/company/PHANTOMFX/consolidated/",
+          "cmp_inr": 102.0,
+          "market_cap_inr_cr": 163.0,
+          "raw_cols": {
+            "S.No.": "12.",
+            "Company": "Phantom Digital",
+            "Rs. CMP": "102",
+            "P/E": "7.5",
+            "Rs.Cr. Mar Cap": "163",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "9.74",
+            "Qtr Profit Var": "-18%",
+            "Rs.Cr. Sales Qtr": "103",
+            "Qtr Sales Var": "54%",
+            "ROCE": "12%"
+          }
+        },
+        {
+          "slug": "MAXPOSURE",
+          "name": "Maxposure",
+          "screener_url": "https://www.screener.in/company/MAXPOSURE/consolidated/",
+          "cmp_inr": 24.9,
+          "market_cap_inr_cr": 57.0,
+          "raw_cols": {
+            "S.No.": "13.",
+            "Company": "Maxposure",
+            "Rs. CMP": "24.90",
+            "P/E": "7.9",
+            "Rs.Cr. Mar Cap": "57",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "2.77",
+            "Qtr Profit Var": "-46%",
+            "Rs.Cr. Sales Qtr": "42",
+            "Qtr Sales Var": "-8%",
+            "ROCE": "15%"
+          }
+        },
+        {
+          "slug": "DIGIKORE",
+          "name": "Digikore Studios",
+          "screener_url": "https://www.screener.in/company/DIGIKORE/consolidated/",
+          "cmp_inr": 37.0,
+          "market_cap_inr_cr": 47.0,
+          "raw_cols": {
+            "S.No.": "14.",
+            "Company": "Digikore Studios",
+            "Rs. CMP": "37.00",
+            "P/E": "6.2",
+            "Rs.Cr. Mar Cap": "47",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.01",
+            "Qtr Profit Var": "-83%",
+            "Rs.Cr. Sales Qtr": "23",
+            "Qtr Sales Var": "-32%",
+            "ROCE": "25%"
+          }
+        },
+        {
+          "slug": "STUDIOLSD",
+          "name": "Studio LSD",
+          "screener_url": "https://www.screener.in/company/STUDIOLSD/",
+          "cmp_inr": 8.0,
+          "market_cap_inr_cr": 42.0,
+          "raw_cols": {
+            "S.No.": "15.",
+            "Company": "Studio LSD",
+            "Rs. CMP": "8.00",
+            "P/E": "11.5",
+            "Rs.Cr. Mar Cap": "42",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.11",
+            "Qtr Profit Var": "132%",
+            "Rs.Cr. Sales Qtr": "50",
+            "Qtr Sales Var": "27%",
+            "ROCE": "-3%"
+          }
+        },
+        {
+          "slug": "CRESTO",
+          "name": "CRESTO TECHNO",
+          "screener_url": "https://www.screener.in/company/CRESTO/",
+          "cmp_inr": 22.5,
+          "market_cap_inr_cr": 31.0,
+          "raw_cols": {
+            "S.No.": "16.",
+            "Company": "CRESTO TECHNO",
+            "Rs. CMP": "22.50",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "31",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.25",
+            "Qtr Profit Var": "-279%",
+            "Rs.Cr. Sales Qtr": "2",
+            "Qtr Sales Var": "-10%",
+            "ROCE": "-15%"
+          }
+        },
+        {
+          "slug": "IDENTICAL",
+          "name": "Identical Brains",
+          "screener_url": "https://www.screener.in/company/IDENTICAL/",
+          "cmp_inr": 13.5,
+          "market_cap_inr_cr": 19.0,
+          "raw_cols": {
+            "S.No.": "17.",
+            "Company": "Identical Brains",
+            "Rs. CMP": "13.50",
+            "P/E": "27.1",
+            "Rs.Cr. Mar Cap": "19",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.49",
+            "Qtr Profit Var": "-64%",
+            "Rs.Cr. Sales Qtr": "8",
+            "Qtr Sales Var": "-13%",
+            "ROCE": "5%"
+          }
+        },
+        {
+          "slug": "512499",
+          "name": "Shalimar Prod.",
+          "screener_url": "https://www.screener.in/company/512499/",
+          "cmp_inr": 0.19,
+          "market_cap_inr_cr": 19.0,
+          "raw_cols": {
+            "S.No.": "18.",
+            "Company": "Shalimar Prod.",
+            "Rs. CMP": "0.19",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "19",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.73",
+            "Qtr Profit Var": "-284%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "-1%"
+          }
+        },
+        {
+          "slug": "NEXTMEDIA",
+          "name": "Next Mediaworks",
+          "screener_url": "https://www.screener.in/company/NEXTMEDIA/",
+          "cmp_inr": 2.65,
+          "market_cap_inr_cr": 18.0,
+          "raw_cols": {
+            "S.No.": "19.",
+            "Company": "Next Mediaworks",
+            "Rs. CMP": "2.65",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "18",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-1.25",
+            "Qtr Profit Var": "-9%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "-1%"
+          }
+        },
+        {
+          "slug": "539175",
+          "name": "Starbeam Ventures",
+          "screener_url": "https://www.screener.in/company/539175/",
+          "cmp_inr": 0.26,
+          "market_cap_inr_cr": 17.0,
+          "raw_cols": {
+            "S.No.": "20.",
+            "Company": "Starbeam Ventures",
+            "Rs. CMP": "0.26",
+            "P/E": "154.5",
+            "Rs.Cr. Mar Cap": "17",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-3.13",
+            "Qtr Profit Var": "-367%",
+            "Rs.Cr. Sales Qtr": "4",
+            "Qtr Sales Var": "",
+            "ROCE": "8%"
+          }
+        },
+        {
+          "slug": "INSPIRE",
+          "name": "Inspire Films",
+          "screener_url": "https://www.screener.in/company/INSPIRE/",
+          "cmp_inr": 12.1,
+          "market_cap_inr_cr": 16.0,
+          "raw_cols": {
+            "S.No.": "21.",
+            "Company": "Inspire Films",
+            "Rs. CMP": "12.10",
+            "P/E": "7.3",
+            "Rs.Cr. Mar Cap": "16",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.17",
+            "Qtr Profit Var": "110%",
+            "Rs.Cr. Sales Qtr": "3",
+            "Qtr Sales Var": "-58%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "RADIOWALLA",
+          "name": "Radiowalla",
+          "screener_url": "https://www.screener.in/company/RADIOWALLA/consolidated/",
+          "cmp_inr": 20.45,
+          "market_cap_inr_cr": 14.0,
+          "raw_cols": {
+            "S.No.": "22.",
+            "Company": "Radiowalla",
+            "Rs. CMP": "20.45",
+            "P/E": "110.8",
+            "Rs.Cr. Mar Cap": "14",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.14",
+            "Qtr Profit Var": "-65%",
+            "Rs.Cr. Sales Qtr": "11",
+            "Qtr Sales Var": "7%",
+            "ROCE": "2%"
+          }
+        },
+        {
+          "slug": "RADAAN",
+          "name": "Radaan Media.",
+          "screener_url": "https://www.screener.in/company/RADAAN/consolidated/",
+          "cmp_inr": 2.24,
+          "market_cap_inr_cr": 12.0,
+          "raw_cols": {
+            "S.No.": "23.",
+            "Company": "Radaan Media.",
+            "Rs. CMP": "2.24",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "12",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.07",
+            "Qtr Profit Var": "95%",
+            "Rs.Cr. Sales Qtr": "3",
+            "Qtr Sales Var": "37%",
+            "ROCE": "-38%"
+          }
+        },
+        {
+          "slug": "CREATIVEYE",
+          "name": "Creative Eye",
+          "screener_url": "https://www.screener.in/company/CREATIVEYE/",
+          "cmp_inr": 5.74,
+          "market_cap_inr_cr": 12.0,
+          "raw_cols": {
+            "S.No.": "24.",
+            "Company": "Creative Eye",
+            "Rs. CMP": "5.74",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "12",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.10",
+            "Qtr Profit Var": "85%",
+            "Rs.Cr. Sales Qtr": "0.47",
+            "Qtr Sales Var": "",
+            "ROCE": "-5%"
+          }
+        }
+      ]
+    },
+    "IN020402004": {
+      "code": "IN020402004",
+      "label": "TV Broadcasting & Software Production",
+      "url": "https://www.screener.in/market/IN02/IN0204/IN020402/IN020402004/",
+      "expected_total": 20,
+      "fetched_count": 20,
+      "companies": [
+        {
+          "slug": "SUNTV",
+          "name": "Sun TV Network",
+          "screener_url": "https://www.screener.in/company/SUNTV/consolidated/",
+          "cmp_inr": 552.65,
+          "market_cap_inr_cr": 21779.0,
+          "raw_cols": {
+            "S.No.": "1.",
+            "Company": "Sun TV Network",
+            "Rs. CMP": "552.65",
+            "P/E": "13.7",
+            "Rs.Cr. Mar Cap": "21,779",
+            "Div Yld": "2.29%",
+            "Rs.Cr. NP Qtr": "364.59",
+            "Qtr Profit Var": "3%",
+            "Rs.Cr. Sales Qtr": "940",
+            "Qtr Sales Var": "-28%",
+            "ROCE": "16%"
+          }
+        },
+        {
+          "slug": "ZEEL",
+          "name": "Zee Entertainmen",
+          "screener_url": "https://www.screener.in/company/ZEEL/consolidated/",
+          "cmp_inr": 59.13,
+          "market_cap_inr_cr": 5290.0,
+          "raw_cols": {
+            "S.No.": "2.",
+            "Company": "Zee Entertainmen",
+            "Rs. CMP": "59.13",
+            "P/E": "29.6",
+            "Rs.Cr. Mar Cap": "5,290",
+            "Div Yld": "3.35%",
+            "Rs.Cr. NP Qtr": "45.60",
+            "Qtr Profit Var": "-40%",
+            "Rs.Cr. Sales Qtr": "2,225",
+            "Qtr Sales Var": "13%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "HATHWAY",
+          "name": "Hathway Cable",
+          "screener_url": "https://www.screener.in/company/HATHWAY/consolidated/",
+          "cmp_inr": 8.71,
+          "market_cap_inr_cr": 1542.0,
+          "raw_cols": {
+            "S.No.": "3.",
+            "Company": "Hathway Cable",
+            "Rs. CMP": "8.71",
+            "P/E": "22.7",
+            "Rs.Cr. Mar Cap": "1,542",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "10.16",
+            "Qtr Profit Var": "-44%",
+            "Rs.Cr. Sales Qtr": "568",
+            "Qtr Sales Var": "6%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "DEN",
+          "name": "Den Networks",
+          "screener_url": "https://www.screener.in/company/DEN/consolidated/",
+          "cmp_inr": 23.16,
+          "market_cap_inr_cr": 1105.0,
+          "raw_cols": {
+            "S.No.": "4.",
+            "Company": "Den Networks",
+            "Rs. CMP": "23.16",
+            "P/E": "7.4",
+            "Rs.Cr. Mar Cap": "1,105",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "36.77",
+            "Qtr Profit Var": "4%",
+            "Rs.Cr. Sales Qtr": "233",
+            "Qtr Sales Var": "-4%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "NDTV",
+          "name": "NDTV",
+          "screener_url": "https://www.screener.in/company/NDTV/consolidated/",
+          "cmp_inr": 59.01,
+          "market_cap_inr_cr": 666.0,
+          "raw_cols": {
+            "S.No.": "5.",
+            "Company": "NDTV",
+            "Rs. CMP": "59.01",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "666",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-63.51",
+            "Qtr Profit Var": "15%",
+            "Rs.Cr. Sales Qtr": "129",
+            "Qtr Sales Var": "6%",
+            "ROCE": "-73%"
+          }
+        },
+        {
+          "slug": "GTPL",
+          "name": "GTPL Hathway",
+          "screener_url": "https://www.screener.in/company/GTPL/consolidated/",
+          "cmp_inr": 51.47,
+          "market_cap_inr_cr": 579.0,
+          "raw_cols": {
+            "S.No.": "6.",
+            "Company": "GTPL Hathway",
+            "Rs. CMP": "51.47",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "579",
+            "Div Yld": "3.89%",
+            "Rs.Cr. NP Qtr": "-3.55",
+            "Qtr Profit Var": "-110%",
+            "Rs.Cr. Sales Qtr": "1,143",
+            "Qtr Sales Var": "19%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "TVTODAY",
+          "name": "T.V. Today Netw.",
+          "screener_url": "https://www.screener.in/company/TVTODAY/consolidated/",
+          "cmp_inr": 94.5,
+          "market_cap_inr_cr": 564.0,
+          "raw_cols": {
+            "S.No.": "7.",
+            "Company": "T.V. Today Netw.",
+            "Rs. CMP": "94.50",
+            "P/E": "19.2",
+            "Rs.Cr. Mar Cap": "564",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "7.75",
+            "Qtr Profit Var": "36%",
+            "Rs.Cr. Sales Qtr": "194",
+            "Qtr Sales Var": "5%",
+            "ROCE": "4%"
+          }
+        },
+        {
+          "slug": "ZEEMEDIA",
+          "name": "Zee Media",
+          "screener_url": "https://www.screener.in/company/ZEEMEDIA/consolidated/",
+          "cmp_inr": 6.24,
+          "market_cap_inr_cr": 409.0,
+          "raw_cols": {
+            "S.No.": "8.",
+            "Company": "Zee Media",
+            "Rs. CMP": "6.24",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "409",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-25.59",
+            "Qtr Profit Var": "-65%",
+            "Rs.Cr. Sales Qtr": "181",
+            "Qtr Sales Var": "2%",
+            "ROCE": "5%"
+          }
+        },
+        {
+          "slug": "DISHTV",
+          "name": "Dish TV India",
+          "screener_url": "https://www.screener.in/company/DISHTV/consolidated/",
+          "cmp_inr": 1.71,
+          "market_cap_inr_cr": 315.0,
+          "raw_cols": {
+            "S.No.": "9.",
+            "Company": "Dish TV India",
+            "Rs. CMP": "1.71",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "315",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-295.74",
+            "Qtr Profit Var": "-123%",
+            "Rs.Cr. Sales Qtr": "292",
+            "Qtr Sales Var": "0%",
+            "ROCE": ""
+          }
+        },
+        {
+          "slug": "AQYLON",
+          "name": "Aqylon Nexus",
+          "screener_url": "https://www.screener.in/company/AQYLON/",
+          "cmp_inr": 10.66,
+          "market_cap_inr_cr": 270.0,
+          "raw_cols": {
+            "S.No.": "10.",
+            "Company": "Aqylon Nexus",
+            "Rs. CMP": "10.66",
+            "P/E": "35.7",
+            "Rs.Cr. Mar Cap": "270",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "3.64",
+            "Qtr Profit Var": "516%",
+            "Rs.Cr. Sales Qtr": "8",
+            "Qtr Sales Var": "90%",
+            "ROCE": "2%"
+          }
+        },
+        {
+          "slug": "BAGFILMS",
+          "name": "BAG Films",
+          "screener_url": "https://www.screener.in/company/BAGFILMS/consolidated/",
+          "cmp_inr": 3.64,
+          "market_cap_inr_cr": 79.0,
+          "raw_cols": {
+            "S.No.": "11.",
+            "Company": "BAG Films",
+            "Rs. CMP": "3.64",
+            "P/E": "15.1",
+            "Rs.Cr. Mar Cap": "79",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.22",
+            "Qtr Profit Var": "156%",
+            "Rs.Cr. Sales Qtr": "34",
+            "Qtr Sales Var": "-4%",
+            "ROCE": "5%"
+          }
+        },
+        {
+          "slug": "SITINET",
+          "name": "Siti Networks",
+          "screener_url": "https://www.screener.in/company/SITINET/consolidated/",
+          "cmp_inr": 0.49,
+          "market_cap_inr_cr": 43.0,
+          "raw_cols": {
+            "S.No.": "12.",
+            "Company": "Siti Networks",
+            "Rs. CMP": "0.49",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "43",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-43.57",
+            "Qtr Profit Var": "22%",
+            "Rs.Cr. Sales Qtr": "296",
+            "Qtr Sales Var": "-2%",
+            "ROCE": ""
+          }
+        },
+        {
+          "slug": "RAJTV",
+          "name": "Raj Television",
+          "screener_url": "https://www.screener.in/company/RAJTV/",
+          "cmp_inr": 7.71,
+          "market_cap_inr_cr": 40.0,
+          "raw_cols": {
+            "S.No.": "13.",
+            "Company": "Raj Television",
+            "Rs. CMP": "7.71",
+            "P/E": "42.6",
+            "Rs.Cr. Mar Cap": "40",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.68",
+            "Qtr Profit Var": "888%",
+            "Rs.Cr. Sales Qtr": "18",
+            "Qtr Sales Var": "17%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "540821",
+          "name": "Crystal Business",
+          "screener_url": "https://www.screener.in/company/540821/",
+          "cmp_inr": 1.78,
+          "market_cap_inr_cr": 18.0,
+          "raw_cols": {
+            "S.No.": "14.",
+            "Company": "Crystal Business",
+            "Rs. CMP": "1.78",
+            "P/E": "148.7",
+            "Rs.Cr. Mar Cap": "18",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.46",
+            "Qtr Profit Var": "34%",
+            "Rs.Cr. Sales Qtr": "0.92",
+            "Qtr Sales Var": "-42%",
+            "ROCE": "3%"
+          }
+        },
+        {
+          "slug": "540023",
+          "name": "Colorchips New",
+          "screener_url": "https://www.screener.in/company/540023/",
+          "cmp_inr": 10.08,
+          "market_cap_inr_cr": 17.0,
+          "raw_cols": {
+            "S.No.": "15.",
+            "Company": "Colorchips New",
+            "Rs. CMP": "10.08",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "17",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.52",
+            "Qtr Profit Var": "20%",
+            "Rs.Cr. Sales Qtr": "0.01",
+            "Qtr Sales Var": "-93%",
+            "ROCE": "-9%"
+          }
+        },
+        {
+          "slug": "521062",
+          "name": "Perfect-Octave",
+          "screener_url": "https://www.screener.in/company/521062/",
+          "cmp_inr": 3.27,
+          "market_cap_inr_cr": 11.0,
+          "raw_cols": {
+            "S.No.": "16.",
+            "Company": "Perfect-Octave",
+            "Rs. CMP": "3.27",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "11",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.08",
+            "Qtr Profit Var": "38%",
+            "Rs.Cr. Sales Qtr": "0.06",
+            "Qtr Sales Var": "-33%",
+            "ROCE": "8%"
+          }
+        },
+        {
+          "slug": "509073",
+          "name": "Hathway Bhawani",
+          "screener_url": "https://www.screener.in/company/509073/consolidated/",
+          "cmp_inr": 10.3,
+          "market_cap_inr_cr": 8.0,
+          "raw_cols": {
+            "S.No.": "17.",
+            "Company": "Hathway Bhawani",
+            "Rs. CMP": "10.30",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "8",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.10",
+            "Qtr Profit Var": "-400%",
+            "Rs.Cr. Sales Qtr": "0.52",
+            "Qtr Sales Var": "-13%",
+            "ROCE": "-9%"
+          }
+        },
+        {
+          "slug": "ORTEL",
+          "name": "Ortel Commu.",
+          "screener_url": "https://www.screener.in/company/ORTEL/",
+          "cmp_inr": 1.45,
+          "market_cap_inr_cr": 5.0,
+          "raw_cols": {
+            "S.No.": "18.",
+            "Company": "Ortel Commu.",
+            "Rs. CMP": "1.45",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "5",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-9.31",
+            "Qtr Profit Var": "-278%",
+            "Rs.Cr. Sales Qtr": "10",
+            "Qtr Sales Var": "-42%",
+            "ROCE": "-13%"
+          }
+        },
+        {
+          "slug": "TVVISION",
+          "name": "TV Vision",
+          "screener_url": "https://www.screener.in/company/TVVISION/consolidated/",
+          "cmp_inr": 1.18,
+          "market_cap_inr_cr": 5.0,
+          "raw_cols": {
+            "S.No.": "19.",
+            "Company": "TV Vision",
+            "Rs. CMP": "1.18",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "5",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-3.64",
+            "Qtr Profit Var": "30%",
+            "Rs.Cr. Sales Qtr": "0.24",
+            "Qtr Sales Var": "-97%",
+            "ROCE": ""
+          }
+        },
+        {
+          "slug": "533268",
+          "name": "Sea TV Network",
+          "screener_url": "https://www.screener.in/company/533268/consolidated/",
+          "cmp_inr": 2.3,
+          "market_cap_inr_cr": 3.0,
+          "raw_cols": {
+            "S.No.": "20.",
+            "Company": "Sea TV Network",
+            "Rs. CMP": "2.30",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "3",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.71",
+            "Qtr Profit Var": "-273%",
+            "Rs.Cr. Sales Qtr": "1",
+            "Qtr Sales Var": "-38%",
+            "ROCE": ""
+          }
+        }
+      ]
+    },
+    "IN020402002": {
+      "code": "IN020402002",
+      "label": "Digital Entertainment",
+      "url": "https://www.screener.in/market/IN02/IN0204/IN020402/IN020402002/",
+      "expected_total": 4,
+      "fetched_count": 4,
+      "companies": [
+        {
+          "slug": "NAZARA",
+          "name": "Nazara Technolo.",
+          "screener_url": "https://www.screener.in/company/NAZARA/consolidated/",
+          "cmp_inr": 375.0,
+          "market_cap_inr_cr": 15332.0,
+          "raw_cols": {
+            "S.No.": "1.",
+            "Company": "Nazara Technolo.",
+            "Rs. CMP": "375",
+            "P/E": "1,140.8",
+            "Rs.Cr. Mar Cap": "15,332",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "35.36",
+            "Qtr Profit Var": "120%",
+            "Rs.Cr. Sales Qtr": "803",
+            "Qtr Sales Var": "53%",
+            "ROCE": "27%"
+          }
+        },
+        {
+          "slug": "540874",
+          "name": "7Seas Enter.",
+          "screener_url": "https://www.screener.in/company/540874/",
+          "cmp_inr": 120.0,
+          "market_cap_inr_cr": 277.0,
+          "raw_cols": {
+            "S.No.": "2.",
+            "Company": "7Seas Enter.",
+            "Rs. CMP": "120",
+            "P/E": "113.7",
+            "Rs.Cr. Mar Cap": "277",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.60",
+            "Qtr Profit Var": "9%",
+            "Rs.Cr. Sales Qtr": "7",
+            "Qtr Sales Var": "30%",
+            "ROCE": "9%"
+          }
+        },
+        {
+          "slug": "BAGDIGITAL",
+          "name": "B.A.G. Converge.",
+          "screener_url": "https://www.screener.in/company/BAGDIGITAL/",
+          "cmp_inr": 112.0,
+          "market_cap_inr_cr": 238.0,
+          "raw_cols": {
+            "S.No.": "3.",
+            "Company": "B.A.G. Converge.",
+            "Rs. CMP": "112",
+            "P/E": "21.8",
+            "Rs.Cr. Mar Cap": "238",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "6.14",
+            "Qtr Profit Var": "2%",
+            "Rs.Cr. Sales Qtr": "23",
+            "Qtr Sales Var": "4%",
+            "ROCE": "33%"
+          }
+        },
+        {
+          "slug": "BTML",
+          "name": "Bodhi Tree",
+          "screener_url": "https://www.screener.in/company/BTML/consolidated/",
+          "cmp_inr": 6.04,
+          "market_cap_inr_cr": 110.0,
+          "raw_cols": {
+            "S.No.": "4.",
+            "Company": "Bodhi Tree",
+            "Rs. CMP": "6.04",
+            "P/E": "16.2",
+            "Rs.Cr. Mar Cap": "110",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "3.67",
+            "Qtr Profit Var": "8%",
+            "Rs.Cr. Sales Qtr": "39",
+            "Qtr Sales Var": "66%",
+            "ROCE": "17%"
+          }
+        }
+      ]
+    },
+    "IN020401": {
+      "code": "IN020401",
+      "label": "Media",
+      "url": "https://www.screener.in/market/IN02/IN0204/IN020401/",
+      "expected_total": 41,
+      "fetched_count": 41,
+      "companies": [
+        {
+          "slug": "DBCORP",
+          "name": "D B Corp",
+          "screener_url": "https://www.screener.in/company/DBCORP/consolidated/",
+          "cmp_inr": 137.0,
+          "market_cap_inr_cr": 2444.0,
+          "raw_cols": {
+            "S.No.": "1.",
+            "Company": "D B Corp",
+            "Rs. CMP": "137",
+            "P/E": "7.4",
+            "Rs.Cr. Mar Cap": "2,444",
+            "Div Yld": "5.10%",
+            "Rs.Cr. NP Qtr": "68.62",
+            "Qtr Profit Var": "-27%",
+            "Rs.Cr. Sales Qtr": "581",
+            "Qtr Sales Var": "-5%",
+            "ROCE": "18%"
+          }
+        },
+        {
+          "slug": "JAGRAN",
+          "name": "Jagran Prakashan",
+          "screener_url": "https://www.screener.in/company/JAGRAN/consolidated/",
+          "cmp_inr": 63.41,
+          "market_cap_inr_cr": 1380.0,
+          "raw_cols": {
+            "S.No.": "2.",
+            "Company": "Jagran Prakashan",
+            "Rs. CMP": "63.41",
+            "P/E": "8.1",
+            "Rs.Cr. Mar Cap": "1,380",
+            "Div Yld": "11.03%",
+            "Rs.Cr. NP Qtr": "42.81",
+            "Qtr Profit Var": "-30%",
+            "Rs.Cr. Sales Qtr": "493",
+            "Qtr Sales Var": "6%",
+            "ROCE": "12%"
+          }
+        },
+        {
+          "slug": "SIGNPOST",
+          "name": "Signpost India",
+          "screener_url": "https://www.screener.in/company/SIGNPOST/",
+          "cmp_inr": 205.0,
+          "market_cap_inr_cr": 1093.0,
+          "raw_cols": {
+            "S.No.": "3.",
+            "Company": "Signpost India",
+            "Rs. CMP": "205",
+            "P/E": "14.9",
+            "Rs.Cr. Mar Cap": "1,093",
+            "Div Yld": "0.25%",
+            "Rs.Cr. NP Qtr": "15.80",
+            "Qtr Profit Var": "1%",
+            "Rs.Cr. Sales Qtr": "135",
+            "Qtr Sales Var": "0%",
+            "ROCE": "25%"
+          }
+        },
+        {
+          "slug": "HMVL",
+          "name": "Hindustan Media",
+          "screener_url": "https://www.screener.in/company/HMVL/consolidated/",
+          "cmp_inr": 102.0,
+          "market_cap_inr_cr": 754.0,
+          "raw_cols": {
+            "S.No.": "4.",
+            "Company": "Hindustan Media",
+            "Rs. CMP": "102",
+            "P/E": "3.7",
+            "Rs.Cr. Mar Cap": "754",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "52.04",
+            "Qtr Profit Var": "63%",
+            "Rs.Cr. Sales Qtr": "197",
+            "Qtr Sales Var": "12%",
+            "ROCE": "11%"
+          }
+        },
+        {
+          "slug": "SANDESH",
+          "name": "Sandesh",
+          "screener_url": "https://www.screener.in/company/SANDESH/consolidated/",
+          "cmp_inr": 946.0,
+          "market_cap_inr_cr": 716.0,
+          "raw_cols": {
+            "S.No.": "5.",
+            "Company": "Sandesh",
+            "Rs. CMP": "946",
+            "P/E": "6.9",
+            "Rs.Cr. Mar Cap": "716",
+            "Div Yld": "0.53%",
+            "Rs.Cr. NP Qtr": "-2.00",
+            "Qtr Profit Var": "-152%",
+            "Rs.Cr. Sales Qtr": "144",
+            "Qtr Sales Var": "85%",
+            "ROCE": "7%"
+          }
+        },
+        {
+          "slug": "BRIGHTOUTD",
+          "name": "Bright Outdoor",
+          "screener_url": "https://www.screener.in/company/BRIGHTOUTD/",
+          "cmp_inr": 307.0,
+          "market_cap_inr_cr": 670.0,
+          "raw_cols": {
+            "S.No.": "6.",
+            "Company": "Bright Outdoor",
+            "Rs. CMP": "307",
+            "P/E": "26.8",
+            "Rs.Cr. Mar Cap": "670",
+            "Div Yld": "0.17%",
+            "Rs.Cr. NP Qtr": "7.05",
+            "Qtr Profit Var": "4%",
+            "Rs.Cr. Sales Qtr": "42",
+            "Qtr Sales Var": "24%",
+            "ROCE": "19%"
+          }
+        },
+        {
+          "slug": "SIMCA",
+          "name": "Simca Advertis.",
+          "screener_url": "https://www.screener.in/company/SIMCA/",
+          "cmp_inr": 490.0,
+          "market_cap_inr_cr": 587.0,
+          "raw_cols": {
+            "S.No.": "7.",
+            "Company": "Simca Advertis.",
+            "Rs. CMP": "490",
+            "P/E": "27.7",
+            "Rs.Cr. Mar Cap": "587",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "12.14",
+            "Qtr Profit Var": "60%",
+            "Rs.Cr. Sales Qtr": "109",
+            "Qtr Sales Var": "124%",
+            "ROCE": "110%"
+          }
+        },
+        {
+          "slug": "HTMEDIA",
+          "name": "H T Media",
+          "screener_url": "https://www.screener.in/company/HTMEDIA/consolidated/",
+          "cmp_inr": 24.2,
+          "market_cap_inr_cr": 563.0,
+          "raw_cols": {
+            "S.No.": "8.",
+            "Company": "H T Media",
+            "Rs. CMP": "24.20",
+            "P/E": "3.7",
+            "Rs.Cr. Mar Cap": "563",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "35.94",
+            "Qtr Profit Var": "42%",
+            "Rs.Cr. Sales Qtr": "442",
+            "Qtr Sales Var": "2%",
+            "ROCE": "6%"
+          }
+        },
+        {
+          "slug": "ONMOBILE",
+          "name": "OnMobile Global",
+          "screener_url": "https://www.screener.in/company/ONMOBILE/consolidated/",
+          "cmp_inr": 46.36,
+          "market_cap_inr_cr": 493.0,
+          "raw_cols": {
+            "S.No.": "9.",
+            "Company": "OnMobile Global",
+            "Rs. CMP": "46.36",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "493",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-10.54",
+            "Qtr Profit Var": "-274%",
+            "Rs.Cr. Sales Qtr": "127",
+            "Qtr Sales Var": "-1%",
+            "ROCE": "0%"
+          }
+        },
+        {
+          "slug": "QUINT",
+          "name": "Quint Digital",
+          "screener_url": "https://www.screener.in/company/QUINT/consolidated/",
+          "cmp_inr": 81.62,
+          "market_cap_inr_cr": 452.0,
+          "raw_cols": {
+            "S.No.": "10.",
+            "Company": "Quint Digital",
+            "Rs. CMP": "81.62",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "452",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-2.86",
+            "Qtr Profit Var": "-12,900%",
+            "Rs.Cr. Sales Qtr": "37",
+            "Qtr Sales Var": "372%",
+            "ROCE": "-1%"
+          }
+        },
+        {
+          "slug": "RKSWAMY",
+          "name": "R K Swamy",
+          "screener_url": "https://www.screener.in/company/RKSWAMY/consolidated/",
+          "cmp_inr": 71.34,
+          "market_cap_inr_cr": 360.0,
+          "raw_cols": {
+            "S.No.": "11.",
+            "Company": "R K Swamy",
+            "Rs. CMP": "71.34",
+            "P/E": "14.4",
+            "Rs.Cr. Mar Cap": "360",
+            "Div Yld": "2.81%",
+            "Rs.Cr. NP Qtr": "1.11",
+            "Qtr Profit Var": "106%",
+            "Rs.Cr. Sales Qtr": "85",
+            "Qtr Sales Var": "15%",
+            "ROCE": "12%"
+          }
+        },
+        {
+          "slug": "PELATRO",
+          "name": "Pelatro",
+          "screener_url": "https://www.screener.in/company/PELATRO/consolidated/",
+          "cmp_inr": 335.0,
+          "market_cap_inr_cr": 355.0,
+          "raw_cols": {
+            "S.No.": "12.",
+            "Company": "Pelatro",
+            "Rs. CMP": "335",
+            "P/E": "14.9",
+            "Rs.Cr. Mar Cap": "355",
+            "Div Yld": "0.31%",
+            "Rs.Cr. NP Qtr": "7.14",
+            "Qtr Profit Var": "54%",
+            "Rs.Cr. Sales Qtr": "41",
+            "Qtr Sales Var": "22%",
+            "ROCE": "19%"
+          }
+        },
+        {
+          "slug": "544735",
+          "name": "Novus Loyalty",
+          "screener_url": "https://www.screener.in/company/544735/",
+          "cmp_inr": 213.0,
+          "market_cap_inr_cr": 331.0,
+          "raw_cols": {
+            "S.No.": "13.",
+            "Company": "Novus Loyalty",
+            "Rs. CMP": "213",
+            "P/E": "28.9",
+            "Rs.Cr. Mar Cap": "331",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "7.57",
+            "Qtr Profit Var": "32%",
+            "Rs.Cr. Sales Qtr": "98",
+            "Qtr Sales Var": "37%",
+            "ROCE": "33%"
+          }
+        },
+        {
+          "slug": "VERTOZ",
+          "name": "Vertoz",
+          "screener_url": "https://www.screener.in/company/VERTOZ/consolidated/",
+          "cmp_inr": 31.61,
+          "market_cap_inr_cr": 269.0,
+          "raw_cols": {
+            "S.No.": "14.",
+            "Company": "Vertoz",
+            "Rs. CMP": "31.61",
+            "P/E": "10.1",
+            "Rs.Cr. Mar Cap": "269",
+            "Div Yld": "0.31%",
+            "Rs.Cr. NP Qtr": "7.93",
+            "Qtr Profit Var": "2%",
+            "Rs.Cr. Sales Qtr": "84",
+            "Qtr Sales Var": "16%",
+            "ROCE": "14%"
+          }
+        },
+        {
+          "slug": "VALUE360",
+          "name": "Value 360 Commu.",
+          "screener_url": "https://www.screener.in/company/VALUE360/consolidated/",
+          "cmp_inr": 102.0,
+          "market_cap_inr_cr": 164.0,
+          "raw_cols": {
+            "S.No.": "15.",
+            "Company": "Value 360 Commu.",
+            "Rs. CMP": "102",
+            "P/E": "40.6",
+            "Rs.Cr. Mar Cap": "164",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.86",
+            "Qtr Profit Var": "-120%",
+            "Rs.Cr. Sales Qtr": "53",
+            "Qtr Sales Var": "61%",
+            "ROCE": "39%"
+          }
+        },
+        {
+          "slug": "YAAP",
+          "name": "Yaap Digital",
+          "screener_url": "https://www.screener.in/company/YAAP/consolidated/",
+          "cmp_inr": 72.95,
+          "market_cap_inr_cr": 156.0,
+          "raw_cols": {
+            "S.No.": "16.",
+            "Company": "Yaap Digital",
+            "Rs. CMP": "72.95",
+            "P/E": "29.2",
+            "Rs.Cr. Mar Cap": "156",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-8.02",
+            "Qtr Profit Var": "-410%",
+            "Rs.Cr. Sales Qtr": "51",
+            "Qtr Sales Var": "4%",
+            "ROCE": "28%"
+          }
+        },
+        {
+          "slug": "CUDML",
+          "name": "Cash UR Drive",
+          "screener_url": "https://www.screener.in/company/CUDML/",
+          "cmp_inr": 85.0,
+          "market_cap_inr_cr": 150.0,
+          "raw_cols": {
+            "S.No.": "17.",
+            "Company": "Cash UR Drive",
+            "Rs. CMP": "85.00",
+            "P/E": "5.0",
+            "Rs.Cr. Mar Cap": "150",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "11.70",
+            "Qtr Profit Var": "8%",
+            "Rs.Cr. Sales Qtr": "80",
+            "Qtr Sales Var": "3%",
+            "ROCE": "38%"
+          }
+        },
+        {
+          "slug": "544435",
+          "name": "Adcounty Media.",
+          "screener_url": "https://www.screener.in/company/544435/consolidated/",
+          "cmp_inr": 61.0,
+          "market_cap_inr_cr": 137.0,
+          "raw_cols": {
+            "S.No.": "18.",
+            "Company": "Adcounty Media.",
+            "Rs. CMP": "61.00",
+            "P/E": "6.8",
+            "Rs.Cr. Mar Cap": "137",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "3.25",
+            "Qtr Profit Var": "-25%",
+            "Rs.Cr. Sales Qtr": "23",
+            "Qtr Sales Var": "40%",
+            "ROCE": "37%"
+          }
+        },
+        {
+          "slug": "544747",
+          "name": "Emiac Technologies",
+          "screener_url": "https://www.screener.in/company/544747/",
+          "cmp_inr": 99.5,
+          "market_cap_inr_cr": 122.0,
+          "raw_cols": {
+            "S.No.": "19.",
+            "Company": "Emiac Technologies",
+            "Rs. CMP": "99.50",
+            "P/E": "58.3",
+            "Rs.Cr. Mar Cap": "122",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "3.02",
+            "Qtr Profit Var": "-34%",
+            "Rs.Cr. Sales Qtr": "30",
+            "Qtr Sales Var": "112%",
+            "ROCE": "31%"
+          }
+        },
+        {
+          "slug": "PRAMARA",
+          "name": "Pramara Promotio",
+          "screener_url": "https://www.screener.in/company/PRAMARA/consolidated/",
+          "cmp_inr": 83.1,
+          "market_cap_inr_cr": 116.0,
+          "raw_cols": {
+            "S.No.": "20.",
+            "Company": "Pramara Promotio",
+            "Rs. CMP": "83.10",
+            "P/E": "14.3",
+            "Rs.Cr. Mar Cap": "116",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "4.21",
+            "Qtr Profit Var": "-31%",
+            "Rs.Cr. Sales Qtr": "52",
+            "Qtr Sales Var": "-3%",
+            "ROCE": "15%"
+          }
+        },
+        {
+          "slug": "DGCONTENT",
+          "name": "Digicontent",
+          "screener_url": "https://www.screener.in/company/DGCONTENT/consolidated/",
+          "cmp_inr": 18.91,
+          "market_cap_inr_cr": 110.0,
+          "raw_cols": {
+            "S.No.": "21.",
+            "Company": "Digicontent",
+            "Rs. CMP": "18.91",
+            "P/E": "9.4",
+            "Rs.Cr. Mar Cap": "110",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "4.27",
+            "Qtr Profit Var": "-55%",
+            "Rs.Cr. Sales Qtr": "133",
+            "Qtr Sales Var": "1%",
+            "ROCE": "24%"
+          }
+        },
+        {
+          "slug": "SAMBHAAV",
+          "name": "Sambhaav Media",
+          "screener_url": "https://www.screener.in/company/SAMBHAAV/consolidated/",
+          "cmp_inr": 5.2,
+          "market_cap_inr_cr": 99.0,
+          "raw_cols": {
+            "S.No.": "22.",
+            "Company": "Sambhaav Media",
+            "Rs. CMP": "5.20",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "99",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.26",
+            "Qtr Profit Var": "19%",
+            "Rs.Cr. Sales Qtr": "11",
+            "Qtr Sales Var": "9%",
+            "ROCE": "2%"
+          }
+        },
+        {
+          "slug": "CRAYONS",
+          "name": "Crayons Advertis",
+          "screener_url": "https://www.screener.in/company/CRAYONS/consolidated/",
+          "cmp_inr": 29.9,
+          "market_cap_inr_cr": 73.0,
+          "raw_cols": {
+            "S.No.": "23.",
+            "Company": "Crayons Advertis",
+            "Rs. CMP": "29.90",
+            "P/E": "26.9",
+            "Rs.Cr. Mar Cap": "73",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "2.55",
+            "Qtr Profit Var": "-33%",
+            "Rs.Cr. Sales Qtr": "111",
+            "Qtr Sales Var": "-22%",
+            "ROCE": "6%"
+          }
+        },
+        {
+          "slug": "544946",
+          "name": "Liqvd Digital",
+          "screener_url": "https://www.screener.in/company/544946/consolidated/",
+          "cmp_inr": 24.5,
+          "market_cap_inr_cr": 55.0,
+          "raw_cols": {
+            "S.No.": "24.",
+            "Company": "Liqvd Digital",
+            "Rs. CMP": "24.50",
+            "P/E": "8.1",
+            "Rs.Cr. Mar Cap": "55",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.59",
+            "Qtr Profit Var": "-4%",
+            "Rs.Cr. Sales Qtr": "33",
+            "Qtr Sales Var": "2%",
+            "ROCE": ""
+          }
+        },
+        {
+          "slug": "544546",
+          "name": "Chatterbox Tech",
+          "screener_url": "https://www.screener.in/company/544546/",
+          "cmp_inr": 34.24,
+          "market_cap_inr_cr": 48.0,
+          "raw_cols": {
+            "S.No.": "25.",
+            "Company": "Chatterbox Tech",
+            "Rs. CMP": "34.24",
+            "P/E": "4.6",
+            "Rs.Cr. Mar Cap": "48",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "5.96",
+            "Qtr Profit Var": "27%",
+            "Rs.Cr. Sales Qtr": "53",
+            "Qtr Sales Var": "48%",
+            "ROCE": "26%"
+          }
+        },
+        {
+          "slug": "GRAPHISAD",
+          "name": "Graphisads",
+          "screener_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+          "cmp_inr": 24.0,
+          "market_cap_inr_cr": 44.0,
+          "raw_cols": {
+            "S.No.": "26.",
+            "Company": "Graphisads",
+            "Rs. CMP": "24.00",
+            "P/E": "20.7",
+            "Rs.Cr. Mar Cap": "44",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.57",
+            "Qtr Profit Var": "-79%",
+            "Rs.Cr. Sales Qtr": "60.95",
+            "Qtr Sales Var": "1%",
+            "ROCE": "7%"
+          }
+        },
+        {
+          "slug": "CYBERMEDIA",
+          "name": "Cyber Media Ind",
+          "screener_url": "https://www.screener.in/company/CYBERMEDIA/consolidated/",
+          "cmp_inr": 16.15,
+          "market_cap_inr_cr": 42.0,
+          "raw_cols": {
+            "S.No.": "27.",
+            "Company": "Cyber Media Ind",
+            "Rs. CMP": "16.15",
+            "P/E": "12.7",
+            "Rs.Cr. Mar Cap": "42",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "1.02",
+            "Qtr Profit Var": "-49%",
+            "Rs.Cr. Sales Qtr": "46.77",
+            "Qtr Sales Var": "93%",
+            "ROCE": "60%"
+          }
+        },
+        {
+          "slug": "531259",
+          "name": "Esha Media",
+          "screener_url": "https://www.screener.in/company/531259/",
+          "cmp_inr": 40.54,
+          "market_cap_inr_cr": 36.0,
+          "raw_cols": {
+            "S.No.": "28.",
+            "Company": "Esha Media",
+            "Rs. CMP": "40.54",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "36",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.29",
+            "Qtr Profit Var": "15%",
+            "Rs.Cr. Sales Qtr": "0.82",
+            "Qtr Sales Var": "17%",
+            "ROCE": ""
+          }
+        },
+        {
+          "slug": "544928",
+          "name": "Century Business",
+          "screener_url": "https://www.screener.in/company/544928/",
+          "cmp_inr": 39.5,
+          "market_cap_inr_cr": 35.0,
+          "raw_cols": {
+            "S.No.": "29.",
+            "Company": "Century Business",
+            "Rs. CMP": "39.50",
+            "P/E": "5.9",
+            "Rs.Cr. Mar Cap": "35",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "3.37",
+            "Qtr Profit Var": "11%",
+            "Rs.Cr. Sales Qtr": "26.09",
+            "Qtr Sales Var": "22%",
+            "ROCE": "39%"
+          }
+        },
+        {
+          "slug": "541799",
+          "name": "Sungold Media",
+          "screener_url": "https://www.screener.in/company/541799/",
+          "cmp_inr": 31.45,
+          "market_cap_inr_cr": 35.0,
+          "raw_cols": {
+            "S.No.": "30.",
+            "Company": "Sungold Media",
+            "Rs. CMP": "31.45",
+            "P/E": "1,153.3",
+            "Rs.Cr. Mar Cap": "35",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.02",
+            "Qtr Profit Var": "100%",
+            "Rs.Cr. Sales Qtr": "0.40",
+            "Qtr Sales Var": "-7%",
+            "ROCE": "0%"
+          }
+        },
+        {
+          "slug": "544303",
+          "name": "Toss The Coin",
+          "screener_url": "https://www.screener.in/company/544303/",
+          "cmp_inr": 135.0,
+          "market_cap_inr_cr": 26.0,
+          "raw_cols": {
+            "S.No.": "31.",
+            "Company": "Toss The Coin",
+            "Rs. CMP": "135",
+            "P/E": "20.1",
+            "Rs.Cr. Mar Cap": "26",
+            "Div Yld": "5.56%",
+            "Rs.Cr. NP Qtr": "0",
+            "Qtr Profit Var": "-100%",
+            "Rs.Cr. Sales Qtr": "6.07",
+            "Qtr Sales Var": "-12%",
+            "ROCE": "27%"
+          }
+        },
+        {
+          "slug": "539310",
+          "name": "Thinkink Picture",
+          "screener_url": "https://www.screener.in/company/539310/",
+          "cmp_inr": 0.16,
+          "market_cap_inr_cr": 23.0,
+          "raw_cols": {
+            "S.No.": "32.",
+            "Company": "Thinkink Picture",
+            "Rs. CMP": "0.16",
+            "P/E": "49.5",
+            "Rs.Cr. Mar Cap": "23",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.13",
+            "Qtr Profit Var": "-750%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "-100%",
+            "ROCE": "1%"
+          }
+        },
+        {
+          "slug": "543341",
+          "name": "Sharpline Broadc",
+          "screener_url": "https://www.screener.in/company/543341/consolidated/",
+          "cmp_inr": 7.77,
+          "market_cap_inr_cr": 22.0,
+          "raw_cols": {
+            "S.No.": "33.",
+            "Company": "Sharpline Broadc",
+            "Rs. CMP": "7.77",
+            "P/E": "3.8",
+            "Rs.Cr. Mar Cap": "22",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-5.50",
+            "Qtr Profit Var": "-130%",
+            "Rs.Cr. Sales Qtr": "14.04",
+            "Qtr Sales Var": "-33%",
+            "ROCE": "26%"
+          }
+        },
+        {
+          "slug": "DNAMEDIA",
+          "name": "Diligent Media",
+          "screener_url": "https://www.screener.in/company/DNAMEDIA/",
+          "cmp_inr": 1.87,
+          "market_cap_inr_cr": 22.0,
+          "raw_cols": {
+            "S.No.": "34.",
+            "Company": "Diligent Media",
+            "Rs. CMP": "1.87",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "22",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.14",
+            "Qtr Profit Var": "121%",
+            "Rs.Cr. Sales Qtr": "1.45",
+            "Qtr Sales Var": "-46%",
+            "ROCE": "-1%"
+          }
+        },
+        {
+          "slug": "CMRSL",
+          "name": "Cyber Media Res.",
+          "screener_url": "https://www.screener.in/company/CMRSL/consolidated/",
+          "cmp_inr": 68.0,
+          "market_cap_inr_cr": 20.0,
+          "raw_cols": {
+            "S.No.": "35.",
+            "Company": "Cyber Media Res.",
+            "Rs. CMP": "68.00",
+            "P/E": "4.6",
+            "Rs.Cr. Mar Cap": "20",
+            "Div Yld": "2.94%",
+            "Rs.Cr. NP Qtr": "1.19",
+            "Qtr Profit Var": "43%",
+            "Rs.Cr. Sales Qtr": "41.98",
+            "Qtr Sales Var": "99%",
+            "ROCE": "22%"
+          }
+        },
+        {
+          "slug": "543651",
+          "name": "DAPS Advertising",
+          "screener_url": "https://www.screener.in/company/543651/",
+          "cmp_inr": 30.9,
+          "market_cap_inr_cr": 16.0,
+          "raw_cols": {
+            "S.No.": "36.",
+            "Company": "DAPS Advertising",
+            "Rs. CMP": "30.90",
+            "P/E": "11.4",
+            "Rs.Cr. Mar Cap": "16",
+            "Div Yld": "0.81%",
+            "Rs.Cr. NP Qtr": "0.49",
+            "Qtr Profit Var": "9%",
+            "Rs.Cr. Sales Qtr": "9.37",
+            "Qtr Sales Var": "-5%",
+            "ROCE": "10%"
+          }
+        },
+        {
+          "slug": "543905",
+          "name": "Innokaiz India",
+          "screener_url": "https://www.screener.in/company/543905/",
+          "cmp_inr": 10.18,
+          "market_cap_inr_cr": 10.0,
+          "raw_cols": {
+            "S.No.": "37.",
+            "Company": "Innokaiz India",
+            "Rs. CMP": "10.18",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "10",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-1.74",
+            "Qtr Profit Var": "-102%",
+            "Rs.Cr. Sales Qtr": "5.76",
+            "Qtr Sales Var": "3%",
+            "ROCE": "-6%"
+          }
+        },
+        {
+          "slug": "VERITAAS",
+          "name": "Veritaas Adver.",
+          "screener_url": "https://www.screener.in/company/VERITAAS/",
+          "cmp_inr": 26.7,
+          "market_cap_inr_cr": 8.0,
+          "raw_cols": {
+            "S.No.": "38.",
+            "Company": "Veritaas Adver.",
+            "Rs. CMP": "26.70",
+            "P/E": "5.2",
+            "Rs.Cr. Mar Cap": "8",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.41",
+            "Qtr Profit Var": "-61%",
+            "Rs.Cr. Sales Qtr": "5.57",
+            "Qtr Sales Var": "-26%",
+            "ROCE": "17%"
+          }
+        },
+        {
+          "slug": "526441",
+          "name": "Vision Cinemas",
+          "screener_url": "https://www.screener.in/company/526441/consolidated/",
+          "cmp_inr": 0.97,
+          "market_cap_inr_cr": 7.0,
+          "raw_cols": {
+            "S.No.": "39.",
+            "Company": "Vision Cinemas",
+            "Rs. CMP": "0.97",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "7",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.16",
+            "Qtr Profit Var": "-500%",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "-100%",
+            "ROCE": "-2%"
+          }
+        },
+        {
+          "slug": "530733",
+          "name": "Encode Packaging",
+          "screener_url": "https://www.screener.in/company/530733/",
+          "cmp_inr": 12.5,
+          "market_cap_inr_cr": 4.0,
+          "raw_cols": {
+            "S.No.": "40.",
+            "Company": "Encode Packaging",
+            "Rs. CMP": "12.50",
+            "P/E": "",
+            "Rs.Cr. Mar Cap": "4",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "-0.03",
+            "Qtr Profit Var": "",
+            "Rs.Cr. Sales Qtr": "0",
+            "Qtr Sales Var": "",
+            "ROCE": "0%"
+          }
+        },
+        {
+          "slug": "GRADIENTE",
+          "name": "Gradiente Info.",
+          "screener_url": "https://www.screener.in/company/GRADIENTE/",
+          "cmp_inr": 1.67,
+          "market_cap_inr_cr": 4.0,
+          "raw_cols": {
+            "S.No.": "41.",
+            "Company": "Gradiente Info.",
+            "Rs. CMP": "1.67",
+            "P/E": "0.8",
+            "Rs.Cr. Mar Cap": "4",
+            "Div Yld": "0%",
+            "Rs.Cr. NP Qtr": "0.78",
+            "Qtr Profit Var": "117%",
+            "Rs.Cr. Sales Qtr": "28.78",
+            "Qtr Sales Var": "1,603%",
+            "ROCE": "1%"
+          }
+        }
+      ]
+    }
+  },
+  "unique_companies": [
+    {
+      "slug": "SUNTV",
+      "name": "Sun TV Network",
+      "screener_url": "https://www.screener.in/company/SUNTV/consolidated/",
+      "cmp_inr": 552.65,
+      "market_cap_inr_cr": 21779.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "PFOCUS",
+      "name": "Prime Focus",
+      "screener_url": "https://www.screener.in/company/PFOCUS/consolidated/",
+      "cmp_inr": 241.0,
+      "market_cap_inr_cr": 18784.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "PVRINOX",
+      "name": "PVR Inox",
+      "screener_url": "https://www.screener.in/company/PVRINOX/consolidated/",
+      "cmp_inr": 1643.0,
+      "market_cap_inr_cr": 15814.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "NAZARA",
+      "name": "Nazara Technolo.",
+      "screener_url": "https://www.screener.in/company/NAZARA/consolidated/",
+      "cmp_inr": 375.0,
+      "market_cap_inr_cr": 15332.0,
+      "categories": [
+        "Digital Entertainment"
+      ],
+      "category_codes": [
+        "IN020402002"
+      ]
+    },
+    {
+      "slug": "SAREGAMA",
+      "name": "Saregama India",
+      "screener_url": "https://www.screener.in/company/SAREGAMA/consolidated/",
+      "cmp_inr": 570.0,
+      "market_cap_inr_cr": 11000.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "TIPSMUSIC",
+      "name": "Tips Music",
+      "screener_url": "https://www.screener.in/company/TIPSMUSIC/",
+      "cmp_inr": 770.0,
+      "market_cap_inr_cr": 9793.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "ZEEL",
+      "name": "Zee Entertainmen",
+      "screener_url": "https://www.screener.in/company/ZEEL/consolidated/",
+      "cmp_inr": 59.13,
+      "market_cap_inr_cr": 5290.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "NETWORK18",
+      "name": "Netwrk.18 Media",
+      "screener_url": "https://www.screener.in/company/NETWORK18/consolidated/",
+      "cmp_inr": 23.59,
+      "market_cap_inr_cr": 3638.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "DBCORP",
+      "name": "D B Corp",
+      "screener_url": "https://www.screener.in/company/DBCORP/consolidated/",
+      "cmp_inr": 137.0,
+      "market_cap_inr_cr": 2444.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "531910",
+      "name": "JOJO",
+      "screener_url": "https://www.screener.in/company/531910/",
+      "cmp_inr": 25.8,
+      "market_cap_inr_cr": 1779.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "PANORAMA",
+      "name": "Panorama Studios",
+      "screener_url": "https://www.screener.in/company/PANORAMA/consolidated/",
+      "cmp_inr": 64.15,
+      "market_cap_inr_cr": 1671.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "MMWL",
+      "name": "Media Matrix",
+      "screener_url": "https://www.screener.in/company/MMWL/consolidated/",
+      "cmp_inr": 14.2,
+      "market_cap_inr_cr": 1608.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "HATHWAY",
+      "name": "Hathway Cable",
+      "screener_url": "https://www.screener.in/company/HATHWAY/consolidated/",
+      "cmp_inr": 8.71,
+      "market_cap_inr_cr": 1542.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "JAGRAN",
+      "name": "Jagran Prakashan",
+      "screener_url": "https://www.screener.in/company/JAGRAN/consolidated/",
+      "cmp_inr": 63.41,
+      "market_cap_inr_cr": 1380.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "DEN",
+      "name": "Den Networks",
+      "screener_url": "https://www.screener.in/company/DEN/consolidated/",
+      "cmp_inr": 23.16,
+      "market_cap_inr_cr": 1105.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "SIGNPOST",
+      "name": "Signpost India",
+      "screener_url": "https://www.screener.in/company/SIGNPOST/",
+      "cmp_inr": 205.0,
+      "market_cap_inr_cr": 1093.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "BALAJITELE",
+      "name": "Balaji Telefilms",
+      "screener_url": "https://www.screener.in/company/BALAJITELE/consolidated/",
+      "cmp_inr": 89.3,
+      "market_cap_inr_cr": 1089.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "SUNSHINE",
+      "name": "Sunshine Picture",
+      "screener_url": "https://www.screener.in/company/SUNSHINE/",
+      "cmp_inr": 333.0,
+      "market_cap_inr_cr": 1038.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "HMVL",
+      "name": "Hindustan Media",
+      "screener_url": "https://www.screener.in/company/HMVL/consolidated/",
+      "cmp_inr": 102.0,
+      "market_cap_inr_cr": 754.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "SANDESH",
+      "name": "Sandesh",
+      "screener_url": "https://www.screener.in/company/SANDESH/consolidated/",
+      "cmp_inr": 946.0,
+      "market_cap_inr_cr": 716.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "BRIGHTOUTD",
+      "name": "Bright Outdoor",
+      "screener_url": "https://www.screener.in/company/BRIGHTOUTD/",
+      "cmp_inr": 307.0,
+      "market_cap_inr_cr": 670.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "NDTV",
+      "name": "NDTV",
+      "screener_url": "https://www.screener.in/company/NDTV/consolidated/",
+      "cmp_inr": 59.01,
+      "market_cap_inr_cr": 666.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "SIMCA",
+      "name": "Simca Advertis.",
+      "screener_url": "https://www.screener.in/company/SIMCA/",
+      "cmp_inr": 490.0,
+      "market_cap_inr_cr": 587.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "GTPL",
+      "name": "GTPL Hathway",
+      "screener_url": "https://www.screener.in/company/GTPL/consolidated/",
+      "cmp_inr": 51.47,
+      "market_cap_inr_cr": 579.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "TVTODAY",
+      "name": "T.V. Today Netw.",
+      "screener_url": "https://www.screener.in/company/TVTODAY/consolidated/",
+      "cmp_inr": 94.5,
+      "market_cap_inr_cr": 564.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "HTMEDIA",
+      "name": "H T Media",
+      "screener_url": "https://www.screener.in/company/HTMEDIA/consolidated/",
+      "cmp_inr": 24.2,
+      "market_cap_inr_cr": 563.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "ONMOBILE",
+      "name": "OnMobile Global",
+      "screener_url": "https://www.screener.in/company/ONMOBILE/consolidated/",
+      "cmp_inr": 46.36,
+      "market_cap_inr_cr": 493.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "QUINT",
+      "name": "Quint Digital",
+      "screener_url": "https://www.screener.in/company/QUINT/consolidated/",
+      "cmp_inr": 81.62,
+      "market_cap_inr_cr": 452.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "CONNPLEX",
+      "name": "Connplex Cinemas",
+      "screener_url": "https://www.screener.in/company/CONNPLEX/",
+      "cmp_inr": 220.0,
+      "market_cap_inr_cr": 420.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "ZEEMEDIA",
+      "name": "Zee Media",
+      "screener_url": "https://www.screener.in/company/ZEEMEDIA/consolidated/",
+      "cmp_inr": 6.24,
+      "market_cap_inr_cr": 409.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "OPTIMYSTIX",
+      "name": "Optimystix Entertainment",
+      "screener_url": "https://www.screener.in/company/OPTIMYSTIX/",
+      "cmp_inr": 160.0,
+      "market_cap_inr_cr": 372.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "532011",
+      "name": "Vashu Bhagnani",
+      "screener_url": "https://www.screener.in/company/532011/consolidated/",
+      "cmp_inr": 56.5,
+      "market_cap_inr_cr": 361.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "GRETEX",
+      "name": "Gretex Industrie",
+      "screener_url": "https://www.screener.in/company/GRETEX/consolidated/",
+      "cmp_inr": 233.0,
+      "market_cap_inr_cr": 361.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "RKSWAMY",
+      "name": "R K Swamy",
+      "screener_url": "https://www.screener.in/company/RKSWAMY/consolidated/",
+      "cmp_inr": 71.34,
+      "market_cap_inr_cr": 360.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "PELATRO",
+      "name": "Pelatro",
+      "screener_url": "https://www.screener.in/company/PELATRO/consolidated/",
+      "cmp_inr": 335.0,
+      "market_cap_inr_cr": 355.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "CINELINE",
+      "name": "Cineline India",
+      "screener_url": "https://www.screener.in/company/CINELINE/",
+      "cmp_inr": 89.0,
+      "market_cap_inr_cr": 339.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "544735",
+      "name": "Novus Loyalty",
+      "screener_url": "https://www.screener.in/company/544735/",
+      "cmp_inr": 213.0,
+      "market_cap_inr_cr": 331.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "ENIL",
+      "name": "Ent.Network",
+      "screener_url": "https://www.screener.in/company/ENIL/consolidated/",
+      "cmp_inr": 68.65,
+      "market_cap_inr_cr": 327.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "BASILIC",
+      "name": "Basilic Fly Stud",
+      "screener_url": "https://www.screener.in/company/BASILIC/consolidated/",
+      "cmp_inr": 126.0,
+      "market_cap_inr_cr": 318.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "DISHTV",
+      "name": "Dish TV India",
+      "screener_url": "https://www.screener.in/company/DISHTV/consolidated/",
+      "cmp_inr": 1.71,
+      "market_cap_inr_cr": 315.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "540874",
+      "name": "7Seas Enter.",
+      "screener_url": "https://www.screener.in/company/540874/",
+      "cmp_inr": 120.0,
+      "market_cap_inr_cr": 277.0,
+      "categories": [
+        "Digital Entertainment"
+      ],
+      "category_codes": [
+        "IN020402002"
+      ]
+    },
+    {
+      "slug": "AQYLON",
+      "name": "Aqylon Nexus",
+      "screener_url": "https://www.screener.in/company/AQYLON/",
+      "cmp_inr": 10.66,
+      "market_cap_inr_cr": 270.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "VERTOZ",
+      "name": "Vertoz",
+      "screener_url": "https://www.screener.in/company/VERTOZ/consolidated/",
+      "cmp_inr": 31.61,
+      "market_cap_inr_cr": 269.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "BAGDIGITAL",
+      "name": "B.A.G. Converge.",
+      "screener_url": "https://www.screener.in/company/BAGDIGITAL/",
+      "cmp_inr": 112.0,
+      "market_cap_inr_cr": 238.0,
+      "categories": [
+        "Digital Entertainment"
+      ],
+      "category_codes": [
+        "IN020402002"
+      ]
+    },
+    {
+      "slug": "UFO",
+      "name": "UFO Moviez",
+      "screener_url": "https://www.screener.in/company/UFO/consolidated/",
+      "cmp_inr": 59.1,
+      "market_cap_inr_cr": 229.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "540151",
+      "name": "Diksat Transworl",
+      "screener_url": "https://www.screener.in/company/540151/",
+      "cmp_inr": 126.0,
+      "market_cap_inr_cr": 220.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "SHEMAROO",
+      "name": "Shemaroo Entert.",
+      "screener_url": "https://www.screener.in/company/SHEMAROO/consolidated/",
+      "cmp_inr": 74.0,
+      "market_cap_inr_cr": 213.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "RADIOCITY",
+      "name": "Music Broadcast",
+      "screener_url": "https://www.screener.in/company/RADIOCITY/",
+      "cmp_inr": 5.83,
+      "market_cap_inr_cr": 202.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "VALUE360",
+      "name": "Value 360 Commu.",
+      "screener_url": "https://www.screener.in/company/VALUE360/consolidated/",
+      "cmp_inr": 102.0,
+      "market_cap_inr_cr": 164.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "PHANTOMFX",
+      "name": "Phantom Digital",
+      "screener_url": "https://www.screener.in/company/PHANTOMFX/consolidated/",
+      "cmp_inr": 102.0,
+      "market_cap_inr_cr": 163.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "TIPSFILMS",
+      "name": "Tips Films",
+      "screener_url": "https://www.screener.in/company/TIPSFILMS/",
+      "cmp_inr": 370.0,
+      "market_cap_inr_cr": 160.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "YAAP",
+      "name": "Yaap Digital",
+      "screener_url": "https://www.screener.in/company/YAAP/consolidated/",
+      "cmp_inr": 72.95,
+      "market_cap_inr_cr": 156.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "CUDML",
+      "name": "Cash UR Drive",
+      "screener_url": "https://www.screener.in/company/CUDML/",
+      "cmp_inr": 85.0,
+      "market_cap_inr_cr": 150.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "544435",
+      "name": "Adcounty Media.",
+      "screener_url": "https://www.screener.in/company/544435/consolidated/",
+      "cmp_inr": 61.0,
+      "market_cap_inr_cr": 137.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "544747",
+      "name": "Emiac Technologies",
+      "screener_url": "https://www.screener.in/company/544747/",
+      "cmp_inr": 99.5,
+      "market_cap_inr_cr": 122.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "532380",
+      "name": "Baba Arts",
+      "screener_url": "https://www.screener.in/company/532380/",
+      "cmp_inr": 23.05,
+      "market_cap_inr_cr": 121.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "PRAMARA",
+      "name": "Pramara Promotio",
+      "screener_url": "https://www.screener.in/company/PRAMARA/consolidated/",
+      "cmp_inr": 83.1,
+      "market_cap_inr_cr": 116.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "BTML",
+      "name": "Bodhi Tree",
+      "screener_url": "https://www.screener.in/company/BTML/consolidated/",
+      "cmp_inr": 6.04,
+      "market_cap_inr_cr": 110.0,
+      "categories": [
+        "Digital Entertainment"
+      ],
+      "category_codes": [
+        "IN020402002"
+      ]
+    },
+    {
+      "slug": "DGCONTENT",
+      "name": "Digicontent",
+      "screener_url": "https://www.screener.in/company/DGCONTENT/consolidated/",
+      "cmp_inr": 18.91,
+      "market_cap_inr_cr": 110.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "MUKTAARTS",
+      "name": "Mukta Arts",
+      "screener_url": "https://www.screener.in/company/MUKTAARTS/consolidated/",
+      "cmp_inr": 47.13,
+      "market_cap_inr_cr": 106.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "SAMBHAAV",
+      "name": "Sambhaav Media",
+      "screener_url": "https://www.screener.in/company/SAMBHAAV/consolidated/",
+      "cmp_inr": 5.2,
+      "market_cap_inr_cr": 99.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "VELS",
+      "name": "Vels Film",
+      "screener_url": "https://www.screener.in/company/VELS/consolidated/",
+      "cmp_inr": 64.6,
+      "market_cap_inr_cr": 83.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "BAGFILMS",
+      "name": "BAG Films",
+      "screener_url": "https://www.screener.in/company/BAGFILMS/consolidated/",
+      "cmp_inr": 3.64,
+      "market_cap_inr_cr": 79.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "CRAYONS",
+      "name": "Crayons Advertis",
+      "screener_url": "https://www.screener.in/company/CRAYONS/consolidated/",
+      "cmp_inr": 29.9,
+      "market_cap_inr_cr": 73.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "MAXPOSURE",
+      "name": "Maxposure",
+      "screener_url": "https://www.screener.in/company/MAXPOSURE/consolidated/",
+      "cmp_inr": 24.9,
+      "market_cap_inr_cr": 57.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "544946",
+      "name": "Liqvd Digital",
+      "screener_url": "https://www.screener.in/company/544946/consolidated/",
+      "cmp_inr": 24.5,
+      "market_cap_inr_cr": 55.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "523277",
+      "name": "G V Films",
+      "screener_url": "https://www.screener.in/company/523277/consolidated/",
+      "cmp_inr": 0.26,
+      "market_cap_inr_cr": 48.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "544546",
+      "name": "Chatterbox Tech",
+      "screener_url": "https://www.screener.in/company/544546/",
+      "cmp_inr": 34.24,
+      "market_cap_inr_cr": 48.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "DIGIKORE",
+      "name": "Digikore Studios",
+      "screener_url": "https://www.screener.in/company/DIGIKORE/consolidated/",
+      "cmp_inr": 37.0,
+      "market_cap_inr_cr": 47.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "GRAPHISAD",
+      "name": "Graphisads",
+      "screener_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "cmp_inr": 24.0,
+      "market_cap_inr_cr": 44.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "SITINET",
+      "name": "Siti Networks",
+      "screener_url": "https://www.screener.in/company/SITINET/consolidated/",
+      "cmp_inr": 0.49,
+      "market_cap_inr_cr": 43.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "STUDIOLSD",
+      "name": "Studio LSD",
+      "screener_url": "https://www.screener.in/company/STUDIOLSD/",
+      "cmp_inr": 8.0,
+      "market_cap_inr_cr": 42.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "CYBERMEDIA",
+      "name": "Cyber Media Ind",
+      "screener_url": "https://www.screener.in/company/CYBERMEDIA/consolidated/",
+      "cmp_inr": 16.15,
+      "market_cap_inr_cr": 42.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "BAWEJA",
+      "name": "Baweja Studios L",
+      "screener_url": "https://www.screener.in/company/BAWEJA/",
+      "cmp_inr": 21.5,
+      "market_cap_inr_cr": 40.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "RAJTV",
+      "name": "Raj Television",
+      "screener_url": "https://www.screener.in/company/RAJTV/",
+      "cmp_inr": 7.71,
+      "market_cap_inr_cr": 40.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "531259",
+      "name": "Esha Media",
+      "screener_url": "https://www.screener.in/company/531259/",
+      "cmp_inr": 40.54,
+      "market_cap_inr_cr": 36.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "544928",
+      "name": "Century Business",
+      "screener_url": "https://www.screener.in/company/544928/",
+      "cmp_inr": 39.5,
+      "market_cap_inr_cr": 35.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "541799",
+      "name": "Sungold Media",
+      "screener_url": "https://www.screener.in/company/541799/",
+      "cmp_inr": 31.45,
+      "market_cap_inr_cr": 35.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "CRESTO",
+      "name": "CRESTO TECHNO",
+      "screener_url": "https://www.screener.in/company/CRESTO/",
+      "cmp_inr": 22.5,
+      "market_cap_inr_cr": 31.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "532355",
+      "name": "Picturehouse",
+      "screener_url": "https://www.screener.in/company/532355/consolidated/",
+      "cmp_inr": 5.81,
+      "market_cap_inr_cr": 30.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "544303",
+      "name": "Toss The Coin",
+      "screener_url": "https://www.screener.in/company/544303/",
+      "cmp_inr": 135.0,
+      "market_cap_inr_cr": 26.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "PNC",
+      "name": "PNC Media",
+      "screener_url": "https://www.screener.in/company/PNC/consolidated/",
+      "cmp_inr": 15.95,
+      "market_cap_inr_cr": 23.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "511246",
+      "name": "Bombay Talkies",
+      "screener_url": "https://www.screener.in/company/511246/",
+      "cmp_inr": 4.21,
+      "market_cap_inr_cr": 23.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "539310",
+      "name": "Thinkink Picture",
+      "screener_url": "https://www.screener.in/company/539310/",
+      "cmp_inr": 0.16,
+      "market_cap_inr_cr": 23.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "543341",
+      "name": "Sharpline Broadc",
+      "screener_url": "https://www.screener.in/company/543341/consolidated/",
+      "cmp_inr": 7.77,
+      "market_cap_inr_cr": 22.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "DNAMEDIA",
+      "name": "Diligent Media",
+      "screener_url": "https://www.screener.in/company/DNAMEDIA/",
+      "cmp_inr": 1.87,
+      "market_cap_inr_cr": 22.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "503685",
+      "name": "Mediaone Global",
+      "screener_url": "https://www.screener.in/company/503685/",
+      "cmp_inr": 14.2,
+      "market_cap_inr_cr": 21.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "CMRSL",
+      "name": "Cyber Media Res.",
+      "screener_url": "https://www.screener.in/company/CMRSL/consolidated/",
+      "cmp_inr": 68.0,
+      "market_cap_inr_cr": 20.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "IDENTICAL",
+      "name": "Identical Brains",
+      "screener_url": "https://www.screener.in/company/IDENTICAL/",
+      "cmp_inr": 13.5,
+      "market_cap_inr_cr": 19.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "512499",
+      "name": "Shalimar Prod.",
+      "screener_url": "https://www.screener.in/company/512499/",
+      "cmp_inr": 0.19,
+      "market_cap_inr_cr": 19.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "NEXTMEDIA",
+      "name": "Next Mediaworks",
+      "screener_url": "https://www.screener.in/company/NEXTMEDIA/",
+      "cmp_inr": 2.65,
+      "market_cap_inr_cr": 18.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "540821",
+      "name": "Crystal Business",
+      "screener_url": "https://www.screener.in/company/540821/",
+      "cmp_inr": 1.78,
+      "market_cap_inr_cr": 18.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "511092",
+      "name": "JMD Ventures",
+      "screener_url": "https://www.screener.in/company/511092/",
+      "cmp_inr": 5.85,
+      "market_cap_inr_cr": 17.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "539175",
+      "name": "Starbeam Ventures",
+      "screener_url": "https://www.screener.in/company/539175/",
+      "cmp_inr": 0.26,
+      "market_cap_inr_cr": 17.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "540023",
+      "name": "Colorchips New",
+      "screener_url": "https://www.screener.in/company/540023/",
+      "cmp_inr": 10.08,
+      "market_cap_inr_cr": 17.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "INSPIRE",
+      "name": "Inspire Films",
+      "screener_url": "https://www.screener.in/company/INSPIRE/",
+      "cmp_inr": 12.1,
+      "market_cap_inr_cr": 16.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "543651",
+      "name": "DAPS Advertising",
+      "screener_url": "https://www.screener.in/company/543651/",
+      "cmp_inr": 30.9,
+      "market_cap_inr_cr": 16.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "RADIOWALLA",
+      "name": "Radiowalla",
+      "screener_url": "https://www.screener.in/company/RADIOWALLA/consolidated/",
+      "cmp_inr": 20.45,
+      "market_cap_inr_cr": 14.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "531512",
+      "name": "Orient Tradelink",
+      "screener_url": "https://www.screener.in/company/531512/",
+      "cmp_inr": 3.31,
+      "market_cap_inr_cr": 13.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "542654",
+      "name": "V R Films & Stud",
+      "screener_url": "https://www.screener.in/company/542654/consolidated/",
+      "cmp_inr": 11.5,
+      "market_cap_inr_cr": 13.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "RADAAN",
+      "name": "Radaan Media.",
+      "screener_url": "https://www.screener.in/company/RADAAN/consolidated/",
+      "cmp_inr": 2.24,
+      "market_cap_inr_cr": 12.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "CREATIVEYE",
+      "name": "Creative Eye",
+      "screener_url": "https://www.screener.in/company/CREATIVEYE/",
+      "cmp_inr": 5.74,
+      "market_cap_inr_cr": 12.0,
+      "categories": [
+        "Media & Entertainment"
+      ],
+      "category_codes": [
+        "IN020402003"
+      ]
+    },
+    {
+      "slug": "531486",
+      "name": "Filmcity Media",
+      "screener_url": "https://www.screener.in/company/531486/",
+      "cmp_inr": 2.19,
+      "market_cap_inr_cr": 11.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "532350",
+      "name": "Padmalaya Tele.",
+      "screener_url": "https://www.screener.in/company/532350/",
+      "cmp_inr": 6.26,
+      "market_cap_inr_cr": 11.0,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "521062",
+      "name": "Perfect-Octave",
+      "screener_url": "https://www.screener.in/company/521062/",
+      "cmp_inr": 3.27,
+      "market_cap_inr_cr": 11.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "543905",
+      "name": "Innokaiz India",
+      "screener_url": "https://www.screener.in/company/543905/",
+      "cmp_inr": 10.18,
+      "market_cap_inr_cr": 10.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "532072",
+      "name": "Interworld Digi.",
+      "screener_url": "https://www.screener.in/company/532072/",
+      "cmp_inr": 0.19,
+      "market_cap_inr_cr": 9.09,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "509073",
+      "name": "Hathway Bhawani",
+      "screener_url": "https://www.screener.in/company/509073/consolidated/",
+      "cmp_inr": 10.3,
+      "market_cap_inr_cr": 8.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "VERITAAS",
+      "name": "Veritaas Adver.",
+      "screener_url": "https://www.screener.in/company/VERITAAS/",
+      "cmp_inr": 26.7,
+      "market_cap_inr_cr": 8.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "531668",
+      "name": "Vision Corpn.",
+      "screener_url": "https://www.screener.in/company/531668/",
+      "cmp_inr": 3.6,
+      "market_cap_inr_cr": 7.19,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "PPSL",
+      "name": "Picturepost Stu.",
+      "screener_url": "https://www.screener.in/company/PPSL/consolidated/",
+      "cmp_inr": 2.45,
+      "market_cap_inr_cr": 7.18,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "511664",
+      "name": "BGIL Films & Tec",
+      "screener_url": "https://www.screener.in/company/511664/",
+      "cmp_inr": 6.21,
+      "market_cap_inr_cr": 7.04,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "526441",
+      "name": "Vision Cinemas",
+      "screener_url": "https://www.screener.in/company/526441/consolidated/",
+      "cmp_inr": 0.97,
+      "market_cap_inr_cr": 7.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "540159",
+      "name": "Purple Agrotech Industries",
+      "screener_url": "https://www.screener.in/company/540159/",
+      "cmp_inr": 6.85,
+      "market_cap_inr_cr": 5.92,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "ORTEL",
+      "name": "Ortel Commu.",
+      "screener_url": "https://www.screener.in/company/ORTEL/",
+      "cmp_inr": 1.45,
+      "market_cap_inr_cr": 5.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "TVVISION",
+      "name": "TV Vision",
+      "screener_url": "https://www.screener.in/company/TVVISION/consolidated/",
+      "cmp_inr": 1.18,
+      "market_cap_inr_cr": 5.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "531420",
+      "name": "BMB Music",
+      "screener_url": "https://www.screener.in/company/531420/",
+      "cmp_inr": 8.01,
+      "market_cap_inr_cr": 4.85,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "530733",
+      "name": "Encode Packaging",
+      "screener_url": "https://www.screener.in/company/530733/",
+      "cmp_inr": 12.5,
+      "market_cap_inr_cr": 4.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "GRADIENTE",
+      "name": "Gradiente Info.",
+      "screener_url": "https://www.screener.in/company/GRADIENTE/",
+      "cmp_inr": 1.67,
+      "market_cap_inr_cr": 4.0,
+      "categories": [
+        "Media"
+      ],
+      "category_codes": [
+        "IN020401"
+      ]
+    },
+    {
+      "slug": "532378",
+      "name": "Universal Arts",
+      "screener_url": "https://www.screener.in/company/532378/consolidated/",
+      "cmp_inr": 3.94,
+      "market_cap_inr_cr": 3.93,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    },
+    {
+      "slug": "533268",
+      "name": "Sea TV Network",
+      "screener_url": "https://www.screener.in/company/533268/consolidated/",
+      "cmp_inr": 2.3,
+      "market_cap_inr_cr": 3.0,
+      "categories": [
+        "TV Broadcasting & Software Production"
+      ],
+      "category_codes": [
+        "IN020402004"
+      ]
+    },
+    {
+      "slug": "539352",
+      "name": "P. B. Films",
+      "screener_url": "https://www.screener.in/company/539352/",
+      "cmp_inr": 1.32,
+      "market_cap_inr_cr": 1.9,
+      "categories": [
+        "Film Production, Distribution & Exhibition"
+      ],
+      "category_codes": [
+        "IN020402001"
+      ]
+    }
+  ]
+}

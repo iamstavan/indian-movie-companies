@@ -1,0 +1,533 @@
+{
+  "worker": "auditor-unlisted",
+  "generated_at": "2026-12-25",
+  "add": [
+    {
+      "company_name": "SVC Cinemas Private Limited",
+      "brand_or_dba": "SVC Cinemas",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Telugu / Tollywood",
+        "Pan-India"
+      ],
+      "hq_city": "Hyderabad, Telangana",
+      "parent_or_group": "Dil Raju Group (Sri Venkateswara Creations)",
+      "key_subsidiaries_or_brands": [
+        "SVC Cinemas",
+        "SVC Multiplexes LLP (affiliate, LLPIN: AAP-7065)"
+      ],
+      "business_summary": "Dedicated multiplex exhibition company of the Dil Raju Group (founded alongside Sri Venkateswara Creations), operating regional multiplexes across Telangana and Andhra Pradesh (including Gadwal and Eluru).",
+      "notable_credits_or_scale": "CIN U92412TG2013PTC088747 (inc. Jul 2, 2013, RoC Hyderabad); FY25 revenue INR 99.73 Cr (+1.08% YoY, net loss), 146 EPFO employees. Expanded into Eluru (Jan 2024) and Gadwal (3 screens, 979 seats, Jul 2023).",
+      "website": "",
+      "source_urls": [
+        "https://www.thecompanycheck.com/company/svc-cinemas-private-limited/U92412TG2013PTC088747",
+        "https://www.zaubacorp.com/SVC-CINEMAS-PRIVATE-LIMITED-U92412TG2013PTC088747",
+        "https://www.tofler.in/svc-multiplexes-llp/company/AAP-7065",
+        "https://www.123telugu.com/mnews/svc-cinemas-inaugurate-their-new-multiplex.html"
+      ],
+      "notes": "Shares directors with Sri Venkateswara Creations Pvt. Ltd. and Dilraju Productions LLP (Anantha Venkata Narasimha Reddy Velamakucha, Velama Kucha Venkata Ramana Reddy). Distinct exhibition entity from production/distribution record Sri Venkateswara Creations. Director filings also list JV Dil Raju Goldmines Production Pvt Ltd (CIN U59120MH2024PTC422784)."
+    },
+    {
+      "company_name": "Muzik 247",
+      "brand_or_dba": "Muzik247",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Music & Audio Rights",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Malayalam / Mollywood",
+        "Tamil / Kollywood",
+        "Tulu"
+      ],
+      "hq_city": "Chennai, Tamil Nadu (Kochi, Kerala operations)",
+      "parent_or_group": "Independent (founder Naveen Bhandari)",
+      "key_subsidiaries_or_brands": [
+        "Muzik 247",
+        "Muzik247 YouTube Network"
+      ],
+      "business_summary": "Major South Indian film music record label founded in 2012 by Naveen Bhandari, acquiring and distributing soundtrack audio rights across Malayalam, Tamil, and Tulu cinema on streaming platforms and YouTube.",
+      "notable_credits_or_scale": "Major Malayalam soundtrack catalogue including Drishyam (2013), Premam (2015), Charlie (2015), Poomaram (2018), Oru Adaar Love (2018), Koode (2018), Helen (2019), Anjaam Pathiraa (2020), Minnal Murali (2021), and Thallumaala (2022). Actively publishing through Dec 2026.",
+      "website": "",
+      "source_urls": [
+        "https://en.wikipedia.org/wiki/Muzik_247",
+        "https://vidiq.com/youtube-stats/channel/@muzik247/videos/"
+      ],
+      "notes": "Deferred by unlisted_malayalam_kannada.json (logged in excluded_candidates) to unlisted-exh-music-post and missed in draft_merged.json."
+    },
+    {
+      "company_name": "Jhankar Music",
+      "brand_or_dba": "Jhankar Music / Jhenkar Audio",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Music & Audio Rights",
+      "secondary_verticals": [
+        "Film Distribution & Syndication"
+      ],
+      "film_industries": [
+        "Kannada / Sandalwood"
+      ],
+      "hq_city": "Bengaluru, Karnataka",
+      "parent_or_group": "Independent (Suresh Jain family / Bharath Jain)",
+      "key_subsidiaries_or_brands": [
+        "Jhankar Music",
+        "Jhankar Music Golden Songs",
+        "Mars Recording Studio (legacy)"
+      ],
+      "business_summary": "Long-running Bengaluru-based Kannada film music record label and audio rights holder (founded by late Suresh Jain; creative head Bharath Jain), holding a deep Sandalwood soundtrack and devotional catalogue.",
+      "notable_credits_or_scale": "Soundtrack releases include Putnanja (1995), Durgi, Maasthi Gudi (2017), and hundreds of Kannada feature film and devotional albums actively streamed on YouTube Music and JioSaavn through Dec 2026.",
+      "website": "https://music.youtube.com/channel/UCqgts67ZwDd-gAasDQbZrnQ",
+      "source_urls": [
+        "https://www.thehindu.com/features/metroplus/652-thriller-in-the-woods/article6594481.ece",
+        "https://www.ibtimes.co.in/duniya-vijays-maasthi-gudi-masti-gudi-audio-launched-sadhu-kokilas-melodious-songs-instantly-717211",
+        "https://en.wikipedia.org/wiki/Putnanja",
+        "https://music.youtube.com/channel/UCqgts67ZwDd-gAasDQbZrnQ"
+      ],
+      "notes": "Deferred by unlisted_malayalam_kannada.json (logged in excluded_candidates) to unlisted-exh-music-post and missed in draft_merged.json. Legal corporate suffix unverified in MCA search."
+    },
+    {
+      "company_name": "Geet MP3 Private Limited",
+      "brand_or_dba": "Geet MP3",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Music & Audio Rights",
+      "secondary_verticals": [
+        "Film Production"
+      ],
+      "film_industries": [
+        "Punjabi (Pollywood)"
+      ],
+      "hq_city": "Mohali, Punjab",
+      "parent_or_group": "Independent (KV Dhillon / Keval Singh)",
+      "key_subsidiaries_or_brands": [
+        "Geet MP3",
+        "Geet MP3 Distribution Private Limited"
+      ],
+      "business_summary": "Major Punjabi music record label and film production house founded in 2016 by KV Dhillon (Keval Singh) in Mohali, distributing hit Punjabi singles, film soundtracks, and commercial Pollywood features.",
+      "notable_credits_or_scale": "CIN U92490PB2021PTC053230 (inc. Apr 15, 2021; FY25 rev INR 20.9L); affiliate Geet MP3 Distribution Pvt Ltd CIN U92490PB2022PTC056000 (inc. May 23, 2022; FY25 rev INR 2.46 Cr). YouTube channel holds 36.9M subscribers and 16.49B+ total views (Dec 2026). Films: Sikander 2 (2019), Shooter (2020), Jatt Brothers (2022), Lover (2022).",
+      "website": "https://www.youtube.com/geetmp3",
+      "source_urls": [
+        "https://www.zaubacorp.com/GEET-MP3-PRIVATE-LIMITED-U92490PB2021PTC053230",
+        "https://tracxn.com/d/legal-entities/india/geet-mp3-distribution-private-limited/__OdKzuO_wSGepv9s0irSJnS7O8hAlmS_7A9Gx3vGYuFo",
+        "https://en.wikipedia.org/wiki/KV_Dhillon",
+        "https://www.nexlev.io/youtube-stats/@geetmp3"
+      ],
+      "notes": "Key Punjabi music label gap alongside Speed Records, Saga Music, and White Hill Music. Registered office: Aerocity, Mohali, Punjab (RoC Chandigarh)."
+    },
+    {
+      "company_name": "Rohini Silver Screens",
+      "brand_or_dba": "Rohini Silver Screens / Rohini Theatre",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Tamil / Kollywood",
+        "Telugu / Tollywood",
+        "Malayalam / Mollywood",
+        "Hindi / Bollywood",
+        "Hollywood / International"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (Nikilesh Surya family)",
+      "key_subsidiaries_or_brands": [
+        "Rohini Silver Screens Koyambedu"
+      ],
+      "business_summary": "Iconic multi-screen theatrical exhibition landmark in Koyambedu, Chennai, widely recognized as the hub of Tamil cinema's first-day-first-show (FDFS) fan culture with 4K RGB laser and Dolby Atmos auditoriums.",
+      "notable_credits_or_scale": "Major independent Chennai multiplex featuring 4K RGB Laser, Dolby Atmos, and Dolby 7.1 auditoriums; active daily screenings verified on BookMyShow through Dec 25, 2026.",
+      "website": "https://in.bookmyshow.com/cinemas/chennai/rohini-silver-screens-koyambedu/buytickets/RSSC/",
+      "source_urls": [
+        "https://in.bookmyshow.com/cinemas/chennai/rohini-silver-screens-koyambedu/buytickets/RSSC/",
+        "https://indianexpress.com/article/cities/chennai/know-your-city-rohini-silver-screens-chennai-8304316/",
+        "https://www.thehindu.com/news/cities/chennai/single-screen-theatres-hit-hard-by-plastic-ban/article25927245.ece"
+      ],
+      "notes": "Led by Executive Director Nikilesh Surya; partnered with Mukta A2 Cinemas in 2017 for select operations."
+    },
+    {
+      "company_name": "Vettri Theatres",
+      "brand_or_dba": "Vettri Theatres / Vettri Chromepet",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Tamil / Kollywood",
+        "Telugu / Tollywood",
+        "Malayalam / Mollywood",
+        "Hollywood / International"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent (Rakesh Gowthaman)",
+      "key_subsidiaries_or_brands": [
+        "Vettri Theatres (VOLT & Krish screens)"
+      ],
+      "business_summary": "Prominent Chromepet, Chennai theatrical exhibitor led by proprietor/MD Rakesh Gowthaman, renowned for pioneering premium projection and immersive audio upgrades among independent South Indian cinemas.",
+      "notable_credits_or_scale": "Made Indian cinema history in August 2026 by installing India's first acoustically transparent Tricorne Premium LED cinema screen (at VOLT) alongside DTS:X for IAB immersive audio (at Krish) with GDC Technology.",
+      "website": "",
+      "source_urls": [
+        "https://www.boxofficepro.com/india-makes-cinema-history-with-first-acoustically-transparent-led-screen-and-dtsx-audio-upgrade-at-vettri-theatres-chennai/",
+        "https://www.gdc-tech.com/press-release/india-makes-cinema-history-with-first-acoustically-transparent-led-screen-and-dtsx-audio-upgrade-at-vettri-theatres-chennai/?lang=ja",
+        "https://www.thehindu.com/news/cities/chennai/for-theatre-owners-bucking-the-trend-makes-sense/article7486410.ece"
+      ],
+      "notes": "Key independent South Indian exhibitor innovation benchmark in 2026; filming location for Vikram (2022)."
+    },
+    {
+      "company_name": "Kamala Cinemas",
+      "brand_or_dba": "Kamala Cinemas Vadapalani",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Tamil / Kollywood",
+        "Telugu / Tollywood",
+        "Malayalam / Mollywood",
+        "Hindi / Bollywood"
+      ],
+      "hq_city": "Chennai, Tamil Nadu",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "Kamala Cinemas (2 screens)"
+      ],
+      "business_summary": "Historic twin-screen cinema hall established in 1972 on Arcot Road, Vadapalani (Chennai), operating 4K RGB laser projection and Dolby 7.1 sound for first-run Tamil releases and classic re-releases.",
+      "notable_credits_or_scale": "Operating since 1972 with 2 screens upgraded to 4K RGB laser / Dolby 7.1; actively ticketing on BookMyShow and District through late 2026.",
+      "website": "",
+      "source_urls": [
+        "https://theatresdb.com/chennai/kamala-cinemas/",
+        "https://ticketradar.in/single-screens/kamala-cinemas-chennai",
+        "https://cinemahalls.in/chennai/kamala-cinemas-vadapalani"
+      ],
+      "notes": "Included alongside fellow iconic Chennai independent exhibitors Devi Cineplex, Rohini Silver Screens, and Vettri Theatres."
+    },
+    {
+      "company_name": "DD Cinemas",
+      "brand_or_dba": "DD Cinemas / DD Plex",
+      "listing_tier": "5_unlisted_indian",
+      "exchanges": [],
+      "nse_symbol": "",
+      "bse_code": "",
+      "isin": "",
+      "market_cap_inr_cr": null,
+      "market_cap_as_of": "",
+      "trading_status": "Unlisted",
+      "primary_vertical": "Film Exhibition (Multiplexes & Cinemas)",
+      "secondary_verticals": [],
+      "film_industries": [
+        "Hindi / Bollywood",
+        "Bhojpuri",
+        "Pan-India"
+      ],
+      "hq_city": "Aligarh / Lucknow, Uttar Pradesh",
+      "parent_or_group": "Independent",
+      "key_subsidiaries_or_brands": [
+        "DD Cinemas Aligarh (Vadra Cinema)",
+        "Antas DD Cinemas Lucknow",
+        "DD Cinemas Awadh Avenue Mall Barabanki",
+        "Rang Tarang DD Cinemas Bhadohi"
+      ],
+      "business_summary": "Regional North Indian multiplex operator running modern multi-screen and Dolby Atmos cinema properties across Tier-2 and Tier-3 cities in Uttar Pradesh.",
+      "notable_credits_or_scale": "Active properties across Aligarh, Lucknow (Gomti Nagar), Barabanki (Awadh Avenue Mall, Dolby Atmos), and Bhadohi; active daily ticketing on BookMyShow and District through Dec 25, 2026.",
+      "website": "https://www.ddcinemas.in/",
+      "source_urls": [
+        "https://www.ddcinemas.in/",
+        "https://in.bookmyshow.com/cinemas/aligarh/dd-cinemas-aligarh-vadra-cinema/buytickets/VDRC/20261225",
+        "https://in.bookmyshow.com/cinemas/lucknow/antas-dd-cinemas-lucknow/buytickets/ADDC/",
+        "https://www.district.in/movies/rang-tarang-dd-cinemas-bhadohi-CD1102176"
+      ],
+      "notes": "Regional UP multiplex chain previously unchecked in draft_merged.json."
+    }
+  ],
+  "update": [
+    {
+      "match_company_name": "Prasad Productions Private Limited",
+      "fields": {
+        "hq_city": "Chennai, Tamil Nadu (Mumbai office / PGI member)",
+        "notable_credits_or_scale": "CIN U92490TN1956PTC003433 (inc. Sep 6, 1956, RoC Chennai; 28 Arunachalam Rd, Saligramam, Chennai 600093); FY25 revenue INR 45.4 Cr (Tracxn/MCA). Active Producers Guild of India member (Mumbai office, MIDC Marol). Historic Bollywood hits include Ek Duuje Ke Liye, Himmatwala, and Tohfa.",
+        "notes": "Distinct legal entity from sister L. V. Prasad Group companies: Prasad Corporation Pvt. Ltd. (CIN U32301TN1994PTC028160, labs/DI/VFX/restoration), Prasad Media Corporation Pvt. Ltd. (CIN U92199TG2001PTC036120, Prasads Multiplex Hyderabad), subsidiary Prasad Film Laboratories Pvt. Ltd. (CIN U92111TG1979PTC002529), and subsidiary Prasad Extreme Digital Cinema Network Pvt. Ltd. (CIN U74900TN2013PTC089281). Directors: Akkeneni Saiprasad, Akkeneni Ramesh, Akkeneni Prasad Abhishek.",
+        "source_urls": [
+          "https://www.zaubacorp.com/PRASAD-PRODUCTIONS-PRIVATE-LIMITED-U92490TN1956PTC003433",
+          "https://tracxn.com/d/legal-entities/india/prasad-productions-private-limited/__E8_2IZ6qeSCRNxDY1le_fJdlolncJmxGElNAUr9vcUw",
+          "https://producersguildindia.com/Home/MembersDirectory"
+        ]
+      },
+      "reason": "Corrected HQ from Mumbai to Chennai (RoC Chennai CIN U92490TN1956PTC003433), added FY25 revenue and explicit CIN cross-references to all L. V. Prasad Group sister/subsidiary entities."
+    },
+    {
+      "match_company_name": "Bhansali Productions Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "Dec 16, 2025 Investment Agreement / COMPLETED Jan 30, 2026: listed Saregama India Ltd (NSE: SAREGAMA) completed INR 325 Cr primary infusion via subscription of 9,960 CCPS (face value INR 10), converting to 28.0%-49.9% equity in Oct 2028 with a 2030 option up to 51.0% majority control, plus exclusive future music rights. Credits: Hum Dil De Chuke Sanam, Devdas, Bajirao Mastani, Padmaavat, Gangubai Kathiawadi, Heeramandi (Netflix), Do Deewane Seher Mein (2026).",
+        "notes": "Remains an unlisted private company as of Dec 2026; Saregama's INR 325 Cr CCPS subscription completed Jan 30, 2026 (creative control remains with Sanjay Leela Bhansali; financial oversight with Saregama; majority conversion contingent on 2028/2030 milestones).",
+        "source_urls": [
+          "https://www.bseindia.com/xml-data/corpfiling/Attachhis/068a8f3c-36a4-4d9b-a20c-90f83975f90a.pdf",
+          "https://scanx.trade/stock-market-news/orders-deals/saregama-india-completes-inr-325-crore-acquisition-of-bhansali-productions/31337865",
+          "https://www.business-standard.com/companies/news/saregama-india-to-invest-325-cr-in-bhansali-productions-to-boost-business-125121601093_1.html",
+          "https://legal.economictimes.indiatimes.com/news/industry/sanjay-leela-bhansalis-production-partners-with-saregama-for-inr-325-crore-deal/126040850",
+          "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2026"
+        ]
+      },
+      "reason": "Updated Saregama INR 325 Cr CCPS deal from 'subscription due Feb 2026' to confirmed completion on Jan 30, 2026."
+    },
+    {
+      "match_company_name": "Dharma Productions Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "CIN U92100MH1976PTC018964 (inc. Apr 14, 1976); FY25 revenue INR 555.27 Cr (+6.74% YoY, profitable), 88 EPFO employees. Oct 2024 deal: Adar Poonawalla-led Serene Productions LLP (inc. Oct 14, 2024, Pune) invested INR 1,000 Cr for a 50% stake at INR 2,000 Cr valuation. Credits include Kill (2024), Bad Newz (2024), Yodha (2024), Mr. & Mrs. Mahi (2024), Jigra (2024), Kesari Chapter 2 (2025), Dhadak 2 (2025), Homebound (2025, India's official entry & shortlist for 2026 Academy Awards), Sunny Sanskari Ki Tulsi Kumari (2025), Chand Mera Dil (2026), and Ramayana (2026, co-distributor).",
+        "source_urls": [
+          "https://dharma-production.com/",
+          "https://www.thecompanycheck.com/company/dharma-productions-private-limited/U92100MH1976PTC018964",
+          "https://en.wikipedia.org/wiki/Dharma_Productions",
+          "https://www.jsalaw.com/deals-matter/adar-poonawalla-led-serene-productions-llp-to-acquire-50-stake-in-dharma-productions-private-limited-and-dharmatic-entertainment-private-limited/",
+          "https://www.hindustantimes.com/entertainment/bollywood/karan-johar-says-he-s-accountable-to-adar-poonawalla-after-selling-50-stake-of-dharma-productions-101759740557648.html"
+        ]
+      },
+      "reason": "Added verified CIN, FY25 revenue (INR 555.27 Cr), Serene Productions LLP incorporation/equal-ownership confirmation, and Homebound Oscars shortlist."
+    },
+    {
+      "match_company_name": "Excel Entertainment Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "CIN U92100MH1999PTC120787. Jan 5, 2026 deal (COMPLETED by Mar 5, 2026 per UMG FY25 earnings release): Universal Music India (UMG) acquired a 30% equity stake at an enterprise valuation of INR 2,400 Cr (~$267M); UMI CEO Devraj Sanyal joined Excel's board. Launched dedicated Excel Music label on Aug 4, 2026 (debuting with Mirzapur: The Movie, Sep 4, 2026). Credits include Dil Chahta Hai, Don franchise, Gully Boy, Madgaon Express (2024), Yudhra (2024), Agni (2024), Superboys of Malegaon (2025), Ground Zero (2025), 120 Bahadur (2025), and Mirzapur: The Movie (2026, INR 325.10 Cr WW).",
+        "notes": "Remains an unlisted Indian company following completion of UMG/Universal Music India's 30% minority investment in Q1 2026 and launch of Excel Music (Aug 4, 2026).",
+        "source_urls": [
+          "https://www.excelmovies.com/",
+          "https://en.wikipedia.org/wiki/Excel_Entertainment",
+          "https://brandequity.economictimes.indiatimes.com/news/media/universal-music-acquires-30-stake-in-excel-entertainment-at-inr-2400-cr-valuation/126347616",
+          "https://brandequity.economictimes.indiatimes.com/news/media/ritesh-sidhwani-and-farhan-akhtars-excel-entertainment-launches-excel-music/132828801",
+          "https://www.prnewswire.com/news-releases/universal-music-group-nv-reports-financial-results-for-the-fourth-quarter-and-full-year-ended-december-31-2025-302705513.html"
+        ]
+      },
+      "reason": "Updated UMG/UMI 30% deal from 'agreed' to completed (confirmed in UMG FY25 release Mar 5, 2026), added CIN and Aug 4, 2026 Excel Music launch."
+    },
+    {
+      "match_company_name": "RBEP Entertainment Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "CIN U72900MH2006PTC160603; FY23 revenue INR 239 Cr per Tracxn. NCLT Mumbai Bench-II admitted Prudent ARC Limited's Section 7 insolvency petition on Oct 14, 2025 (CP (IB) No. 235/MB/2023; (2025) ibclaw.in 2243 NCLT); NPV Insolvency Professionals Pvt Ltd (IBBI/IPE-0040/IPA-2/2022-23/50021) appointed IRP/RP (active NCLT Mumbai Court-II cause list through Nov 27, 2026).",
+        "source_urls": [
+          "https://ibclaw.in/prudent-arc-ltd-vs-rbep-entertainment-pvt-ltd-nclt-mumbai-bench/",
+          "https://nclt.gov.in/gen_pdf.php?filepath=/Efile_Document/ncltdoc/casedoc/2709138076382022/04/Order-Challenge/04_order-Challange_004_1760440542158029792168ee30def1335.pdf",
+          "https://nclt.gov.in/sites/default/files/pdf_cause_list/CAUSE%20LIST%20-%20Mumbai%20-%20Bench%20-%20Court%20No.%20-II%2027%20Nov%202026%20SPECIAL%20BENCH.pdf",
+          "https://tracxn.com/d/legal-entities/india/rbep-entertainment-private-limited/__-vTq6_s6xjZ-wAJiG_e7ubE-sBeSI84mGsH2dQ3gXlY"
+        ]
+      },
+      "reason": "Added exact NCLT Mumbai Bench-II admission date (Oct 14, 2025), petition CP (IB) No. 235/MB/2023, ibclaw citation, and official order PDF URL."
+    },
+    {
+      "match_company_name": "Big Tree Entertainment Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "CIN U99999MH1999PTC120990; Series E (definitive agreement Aug 2026, CCI approval Dec 3, 2026, shareholder approval/allotment Dec 2026): INR 349.9 Cr (~$38M) via 4,29,412 CCPS (+100 equity) at INR 8,148.78/share to KKR's Singapore vehicle Broadway Asia Holdings II (~5.7% stake; ~INR 6,139 Cr / ~$662M post-money). FY25 operating revenue INR 1,831 Cr (ticketing INR 828 Cr, live events INR 756 Cr, +66% YoY), net profit INR 192 Cr (FY24 profit INR 109 Cr).",
+        "notes": "Listed NSE: NETWORK18 (Wave 1) dilutes from 39.3% to ~36.93% associate stake (no participation); Accel ~19.77%, co-founders ~16.6%, Stripes ~8.55%, TPG Growth ~6.35%, Broadway Asia (KKR) ~5.7%, SAIF Partners ~5.25%.",
+        "source_urls": [
+          "https://www.bigtree.in/",
+          "https://bestmediainfo.com/mediainfo/mediainfo-marketing/bookmyshow-kkr-350-crore-valuation-32-times-profit-live-events-12929768",
+          "https://amaravatipatrika.in/article/bookmyshow-350-crore-series-e-broadway-asia-india",
+          "https://legal.economictimes.indiatimes.com/news/regulators/global-investment-firm-kkr-gets-cci-nod-to-acquire-minority-stake-in-bookmyshow/136425966",
+          "https://www.zaubacorp.com/BIG-TREE-ENTERTAINMENT-PRIVATE-LIMITED-U99999MH1999PTC120990"
+        ]
+      },
+      "reason": "Added verified Dec 2026 MCA Series E allotment terms, Broadway Asia Holdings II vehicle, FY25 revenue/profit split, and post-round cap table."
+    },
+    {
+      "match_company_name": "Anibrain Digital Technologies Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "CIN U92100PN2006PTC173436 (inc. Feb 7, 2006, RoC Pune); FY25 revenue INR 54.44 Cr (+25% YoY), 321 employees (Aug 2025 per Tracxn/MCA; historical ~700 peak on PitchBook). Operating subsidiary at Cerebrum IT Park, Kalyani Nagar, Pune.",
+        "notes": "Acquired Jan 7, 2018 by Framestore; shares directors William Desmond Sargent and Melanie Sullivan with Framestore India Pvt Ltd (separate CIN U74999MH2019FTC333907, Mumbai). Ultimate parent Cultural Investment Holdings Co., Ltd. (SSE: 600715).",
+        "source_urls": [
+          "https://www.zaubacorp.com/ANIBRAIN-DIGITAL-TECHNOLOGIES-PRIVATELIMITED-U92100PN2006PTC173436",
+          "https://tracxn.com/d/legal-entities/india/anibrain-digital-technologies-private-limited/__YHAcee872lhA1pSMjdTS-nEkFbcbeBwtszfZ8mDZBz0",
+          "https://www.thecompanycheck.com/people-profile/william-desmond-sargent/07851879",
+          "https://vfxvoice.com/south-and-east-asian-vfx-studios-meet-local-and-global-demand/"
+        ]
+      },
+      "reason": "Added Anibrain's own verified CIN U92100PN2006PTC173436 and FY25 financials; removed accidentally shared Framestore India U74999MH2019FTC333907 URL."
+    },
+    {
+      "match_company_name": "Playhouse Motion Pictures Private Limited",
+      "fields": {
+        "source_urls": [
+          "https://www.thecompanycheck.com/company/playhouse-motion-pictures-private-limited/U92100KL2009PTC024087"
+        ]
+      },
+      "reason": "Removed mismatched Mammoottykampany Films ZaubaCorp URL (U92100KL2021PTC069707) from Playhouse's source_urls."
+    },
+    {
+      "match_company_name": "Big Animation (India) Private Limited",
+      "fields": {
+        "trading_status": "Unlisted",
+        "notable_credits_or_scale": "CIN U92113KA2005PTC036818 (inc. Jul 21, 2005, RoC Bangalore); MCA status remains Active; FY25 revenue INR 1 Cr (-53% YoY per Tracxn/MCA), 99.7% corporate owned; operational slate moved to sister entity Reliance Animation Studios Pvt Ltd (Pune/Mumbai).",
+        "notes": "Predecessor legal entity (still Active on MCA) alongside active Reliance Animation Studios Pvt Ltd (CIN U22300MH2020PTC335509); not legally amalgamated. Related Reliance Animation LLP (AAK/AAN-9068) is Strike Off.",
+        "source_urls": [
+          "https://www.zaubacorp.com/BIG-ANIMATION-INDIA-PRIVATE-LIMITED-U92113KA2005PTC036818",
+          "https://tracxn.com/d/legal-entities/india/big-animation-india-private-limited/__nTIIrk8mtd-88XgfC8vF9meHzFXRZoKDZRhGJS2Fb3Y",
+          "https://www.relianceanimation.com/media-releases.php/"
+        ]
+      },
+      "reason": "Corrected trading_status from Merged to Unlisted because MCA confirms CIN U92113KA2005PTC036818 remains Active (FY25 revenue INR 1 Cr), distinct from U22300MH2020PTC335509."
+    },
+    {
+      "match_company_name": "Labyrinth Cinematic Solutions",
+      "fields": {
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Kalki_2898_AD",
+          "https://www.metacritic.com/movie/sitaare-zameen-par/credits/",
+          "https://shotonwhat.com/causeway-2022",
+          "https://www.youtube.com/watch?v=gNAjUNt15cE"
+        ]
+      },
+      "reason": "Replaced disallowed grokipedia.com URL with verified Metacritic (Sitaare Zameen Par) and ShotOnWhat (Causeway) credits URLs."
+    },
+    {
+      "match_company_name": "Goldmines Telefilms Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "CIN U30007MH2000PTC123494 (inc. Jan 5, 2000, Goregaon W, Mumbai). Operates massive Hindi-dubbed YouTube network (Goldmines crossed 111M subscribers / 14K videos as of late 2026), linear TV channels (Goldmines, Goldmines Movies, Goldmines Bollywood), and Goldmines Play Prime Video channel (launched Feb 2026). Distributed Hindi rights for Pushpa: The Rise and signed to produce Kanchana 4.",
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Goldmines_Telefilms",
+          "https://economictimes.indiatimes.com/company/goldmines-telefilms-private-limited/U30007MH2000PTC123494",
+          "https://www.bollywoodhungama.com/company/goldmines-telefilms-pvt-ltd/",
+          "https://www.youtube.com/@GoldminesTelefilms/videos"
+        ]
+      },
+      "reason": "Replaced fandom.com URL with verified Economic Times CIN page (U30007MH2000PTC123494) and Bollywood Hungama company profile; updated YouTube subscriber count to 111M."
+    },
+    {
+      "match_company_name": "88 Pictures",
+      "fields": {
+        "notable_credits_or_scale": "Indian operating entity: 88 Pictures Film Productions Private Limited (CIN U92490MH2021PTC357865, inc. Mar 25, 2021; FY25 rev INR 7.86 Cr, subsidiary of Eightyeight Pictures Cgtech Limited). Founded Aug 2016; signed strategic CG partnership with WildBrain (TSX: WILD) on Nov 4, 2026; joined new Darkwing Duck series (Sep 2026). Credits: Star Wars: Visions Vol. 2, Pushpa 2: The Rule (2024), Fast & Furious Spy Racers Pt 2 (2025), Carmen Sandiego Christmas (Dec 2026), Baahubali: The Eternal War – Part 1 (2027).",
+        "source_urls": [
+          "https://88.pictures/about/",
+          "https://www.zaubacorp.com/88-PICTURES-FILM-PRODUCTIONS-PRIVATE-LIMITED-U92490MH2021PTC357865",
+          "https://www.thecompanycheck.com/company/88-pictures-film-productions-private-limited/U92490MH2021PTC357865",
+          "https://www.animationxpress.com/latest-news/wildbrain-announces-strategic-partnership-with-eightyeight-pictures-to-strengthen-premium-cg-production/",
+          "https://mib.gov.in/sites/default/files/2025-06/a-studio-called-india_0.pdf"
+        ]
+      },
+      "reason": "Replaced fandom.com URL with official 88.pictures, ZaubaCorp/TheCompanyCheck CIN U92490MH2021PTC357865, and AnimationXpress WildBrain/Darkwing Duck sources."
+    },
+    {
+      "match_company_name": "Sony Pictures Imageworks India",
+      "fields": {
+        "notable_credits_or_scale": "CIN U74130TN2000PTC045474 (launched via 51% acquisition of Chennai's FrameFlow in 2007). Peak ~140 staff; contributed to Men in Black 3, The Amazing Spider-Man 1 & 2, Oz the Great and Powerful, and The Smurfs 2 before closing Mar–May 2014 (~100 layoffs) as Sony consolidated into Vancouver.",
+        "source_urls": [
+          "https://en.wikipedia.org/wiki/Sony_Pictures_Imageworks",
+          "https://m.economictimes.com/industry/media/entertainment/sony-to-shut-down-its-chennai-animation-unit-by-march-31/articleshow/30301917.cms",
+          "https://www.awn.com/news/sony-imageworks-close-india-facility",
+          "https://economictimes.indiatimes.com/company/sony-pictures-imageworks-india-private-limited/U74130TN2000PTC045474"
+        ]
+      },
+      "reason": "Replaced fandom.com URL with verified Wikipedia, Economic Times (2014 closure & CIN U74130TN2000PTC045474), and AWN sources."
+    },
+    {
+      "match_company_name": "Maddock Films Private Limited",
+      "fields": {
+        "notable_credits_or_scale": "FY26 revenue INR 831 Cr (-20% YoY from FY25 peak per Tracxn/MCA); CIN U74120MH2010PTC210861. Blockbusters include Stree 2 (2024, INR 874.58–912 Cr WW), Chhaava (2025, INR 797.34–809 Cr WW), Munjya (2024, INR 132 Cr), Teri Baaton Mein Aisa Uljha Jiya (2024, INR 133 Cr), Thamma (2025, INR 170 Cr), Sky Force (2025), Bhool Chuk Maaf (2025), Param Sundari (2025), Ikkis (2026), Cocktail 2 (2026), and Eetha (Dec 2026).",
+        "source_urls": [
+          "https://maddockfilms.com/",
+          "https://en.wikipedia.org/wiki/Maddock_Films",
+          "https://tracxn.com/d/legal-entities/india/maddock-films-private-limited/__laNQmmDib6dtlOr9WZQx-xYjorlxUBgKm4gEwqjbsP8",
+          "https://www.zaubacorp.com/MADDOCK-FILMS-PRIVATE-LIMITED-U74120MH2010PTC210861",
+          "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2025"
+        ]
+      },
+      "reason": "Added Maddock Films Wikipedia URL and late-2026 theatrical release Eetha (Dec 2026)."
+    }
+  ],
+  "merge_duplicates": [
+    {
+      "keep": "Kleem Productions LLP",
+      "drop": "Kleem Productions",
+      "backfill_fields": {
+        "hq_city": "Faridabad, Haryana (RoC-Haryana; Mumbai ops)",
+        "notable_credits_or_scale": "LLPIN ACX-0935 (inc. Apr 9, 2026, RoC-Haryana; partners Ashwin Kumar Baluja & Shilpaa Dhawan; affiliate Kleem Ahobal LLP ABB-0350). Produced 'Mahavatar Narsimha' (Jul 2025, presented by Hombale Films, distributed by AA Films), grossing INR 300.82–325 Cr WW (#2 Kannada chart 2025 / #5 Hindi net 2025; Oscar General Entry eligible). Next: 'Mahavatar Parshuram'.",
+        "notes": "Merged duplicate 'Kleem Productions' (unlisted_bollywood_national.json) into 'Kleem Productions LLP' (unlisted_malayalam_kannada.json). Registered office: Plot No. 35, 3rd Floor, Sector 27A, Faridabad, Haryana 121007; partners also operate KleemVFX Pvt Ltd (U74999HR2020PTC087339) and Kleem Ahobal LLP (ABB-0350).",
+        "source_urls": [
+          "https://www.kleemproductions.com/",
+          "https://www.falconebiz.com/LLP/KLEEM-PRODUCTIONS-LLP-ACX-0935",
+          "https://en.wikipedia.org/wiki/Mahavatar_Narsimha",
+          "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2025",
+          "https://en.wikipedia.org/wiki/List_of_Kannada_films_of_2025"
+        ]
+      },
+      "reason": "True cross-batch duplicate (unlisted_bollywood_national.json vs unlisted_malayalam_kannada.json): identical studio, website (kleemproductions.com), founders, and flagship film Mahavatar Narsimha."
+    },
+    {
+      "keep": "Chalk N Cheese Films Production LLP",
+      "drop": "Chalk and Cheese Films",
+      "backfill_fields": {
+        "film_industries": [
+          "Hindi / Bollywood",
+          "Marathi"
+        ],
+        "notable_credits_or_scale": "LLPIN AAG-2168 (inc. Apr 22, 2016, RoC Mumbai I; Bandra West, Mumbai; partners Nidhi Parmar Hiranandani & Tushar Ashok Hiranandani). Co-produced National Award-winning biopic Srikanth (May 2024, w/ T-Series) and Ata Thambaycha Naay! (May 2025, w/ Film Jazz & Zee Studios, INR 7.45 Cr WW — swept 6 Filmfare Awards Marathi 2026).",
+        "notes": "Merged duplicate 'Chalk and Cheese Films' (unlisted_regional_cinema.json) into legal entity 'Chalk N Cheese Films Production LLP' (unlisted_bollywood_national.json). Upcoming slate includes Ragda 25 (announced Sep 2026).",
+        "source_urls": [
+          "https://www.zaubacorp.com/CHALK-N-CHEESE-FILMS-PRODUCTION-LLP-AAG-2168",
+          "https://www.bollywoodhungama.com/news/features/exclusive-srikanth-producer-nidhi-parmar-hiranandani-talks-about-national-award-win-and-busts-lobbying-perception-the-jury-liked-our-film-and-awarded-us-explains/",
+          "https://en.wikipedia.org/wiki/Ata_Thambaycha_Naay!",
+          "https://en.wikipedia.org/wiki/List_of_Marathi_films_of_2025",
+          "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2024"
+        ]
+      },
+      "reason": "True cross-batch duplicate (unlisted_bollywood_national.json vs unlisted_regional_cinema.json): same Mumbai LLP (AAG-2168) led by Tushar Hiranandani & Nidhi Parmar Hiranandani."
+    },
+    {
+      "keep": "Company3 Studios India Private Limited",
+      "drop": "Method Studios India (Company3 Method India)",
+      "backfill_fields": {
+        "notable_credits_or_scale": "CIN U09213PN2002FTC199668 (inc. Jul 17, 2002); FY26 revenue INR 175.32 Cr (+9.9% YoY), profitable (PAT INR 10–100 Cr band), ~1,349 EPFO employees (Dec 2026); 300+ Hollywood blockbusters contributed by global teams (Gladiator II, Wicked, The Wild Robot, Shogun, Andor).",
+        "notes": "Merged duplicate 'Method Studios India (Company3 Method India)' (shared identical CIN U09213PN2002FTC199668). Framestore acquired Deluxe's creative divisions (Company 3, Method Studios, Stereo D, Encore) in Nov 2020; Method's film/episodic VFX migrated into Framestore (2021–2023) and Method Finishing integrated fully into Company 3 in May 2025 (methodstudios.com redirects to company3.com). Separate from Platinum Equity-owned Deluxe Entertainment Distribution India Pvt Ltd (Bengaluru).",
+        "source_urls": [
+          "https://www.thecompanycheck.com/company/company3-studios-india-private-limited/U09213PN2002FTC199668",
+          "https://en.wikipedia.org/wiki/Framestore",
+          "https://en.wikipedia.org/wiki/Method_Studios",
+          "https://jobvfx.com/studios/method-studios/",
+          "https://event.animationxpress.com/vam-2025/"
+        ]
+      },
+      "reason": "Shared identical CIN U09213PN2002FTC199668 with no separate Indian legal entity for Method Studios India; global Method Finishing integrated into Company 3 in May 2025."
+    }
+  ],
+  "remove": []
+}
