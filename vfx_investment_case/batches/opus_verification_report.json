@@ -1,0 +1,898 @@
+{
+  "audit_metadata": {
+    "auditor_agent": "vfx-opus-auditor",
+    "auditor_model": "gemini-4-neon-xhigh",
+    "model_switch_note": "Quota fallback from claude-opus-5-5-high to gemini-4-neon-xhigh per coordinator instruction #40 after claude-opus-5-5-high hit 5-hour third-party usage limit.",
+    "audited_at": "2026-12-28",
+    "audit_scope": "Full institutional factual audit, crucial-omissions sweep, forensic veto-gate calibration, and plain-English readability overhaul of v1 Indian Listed VFX Investment Case (Dec 28, 2026).",
+    "primary_evidence_verified": [
+      "Local Screener.in cached HTMLs (raw/screener_*.html) and consolidated balance-sheet schedules APIs",
+      "Prime Focus Ltd: Dec 2026 Investor Presentation (raw/pfl_pres_dec2026.pdf), FY26 Annual Report, Dec 17 2026 EOGM Notice, Dec 24 2026 Brahma AI Reg 30 filing",
+      "Basilic Fly Studio Ltd: FY26 Annual Report (127p), Q2/H1 FY27 Unaudited Consolidated Results & Auditor IPO/QIP Utilization Certificates (Nov 5 2026), Q2 FY27 Earnings Call Transcript (Nov 13 2026), Trendlyne/NSE Sep 2026 Shareholding Pattern",
+      "Phantom Digital Effects Ltd: Dec 17 2026 Audited FY26 Standalone & Consolidated Results + Press Release + QIP Utilization Certificate, Dec 9 2026 Statutory Auditor (L.U. Krishnan & Co.) Resignation Filing, Trendlyne/NSE Oct 2026 Shareholding Pattern",
+      "Digikore Studios Ltd: Nov 14 2026 H1 FY27 Consolidated Results, Nov 3 2026 Revised Preferential Allotment Filing, Oct 26 2026 CFO Resignation Filing, Oct 2025 1:1 Bonus In-Principle Approval, Trendlyne/NSE Sep 2026 SHP & Insider/SAST Disclosures",
+      "Identical Brains Studios Ltd: FY26 Annual Report (64p), Final IPO Prospectus (356p), Nov 14 2026 H1 FY27 Results & Dec 18 2026 NSE Reply with Statutory Auditor IPO Utilization Certificate",
+      "Picturepost Studios Ltd: FY26 Annual Report (98p), Red Herring Prospectus (306p), Nov 14 2026 H1 FY27 Standalone/Consolidated Results & UK Sub Dissolution Filing, Trendlyne/NSE Sep 2026 SHP & Bulk Deals",
+      "Live SME lot sizes & 20-day ADTV as of Dec 24 2026 (newboard.in / NSE Emerge circulars)"
+    ]
+  },
+  "replan_triggers_status": {
+    "pfocus_bonus_already_ex_date": {
+      "triggered": false,
+      "details": "NO. Board approved 3:1 bonus on Dec 12, 2026; EOGM is scheduled for January 8, 2027; Record Date is NOT YET FIXED (credit expected on/before Feb 11, 2027). Paid-up shares (77,87,73,880) x ₹250 CMP = ₹19,469.35 Cr, matching Screener MCap ₹19,469 Cr — confirming ₹250 CMP on Dec 28, 2026 is 100% PRE-BONUS."
+    },
+    "delisted_suspended_or_merged_out": {
+      "triggered": false,
+      "details": "NO. All 6 peers remain actively listed and trading on NSE (and BSE for PFOCUS). Note surveillance flags: PHANTOMFX and DIGIKORE trade under NSE Emerge '-ST' (Surveillance / Trade-to-Trade), while BASILIC, IDENTICAL, and PPSL trade under '-SM'."
+    },
+    "gt_15pct_divergence_phantomfx_or_basilic": {
+      "triggered": true,
+      "severity": "HIGH — REQUIRES v2 DATA & VERDICT CORRECTION",
+      "details": "Core FY26 audited revenue/debt/receivables on Screener.in ALREADY align within <1% of PhantomFX's Dec 17, 2026 audited filing and Basilic's H1 FY27 filing. HOWEVER, TWO material >15% discrepancies exist in v1 (clean_truth_bundle.json) that distort valuation and forensic scoring: (1) PHANTOMFX TTM PAT in v1 (₹31.0 Cr) is OVERSTATED BY +43.1% vs actual Audited FY26 PAT (₹21.67 Cr), and TTM Revenue (₹188.0 Cr) is overstated by +11.0% vs Audited FY26 Revenue (₹169.34 Cr), because v1 summed Screener's stale unaudited H1 FY26 row (₹85 Cr / ₹21 Cr) with audited H2 FY26 (₹103 Cr / ₹10 Cr), whereas PhantomFX's Dec 17 audited filing restated H1 FY26 down by -21.6% on revenue (₹66.62 Cr) and -43.2% on PAT (₹11.93 Cr), and H1 FY27 remains unfiled! Additionally, 29.7% of PhantomFX's FY26 consolidated revenue (₹50.34 Cr) and assets (₹159.50 Cr) at Phantom Digital Effects UK Ltd are UNAUDITED, AS-11 forex restatement was omitted, and statutory auditor L.U. Krishnan & Co. resigned Dec 3 citing interference with independence. (2) BASILIC promoter pledge in v1 was reported as 0.0%, whereas actual promoter pledge per NSE/Trendlyne (Dec 2025–Sep 2026) and corroborated by FY26 AR Note 15 (HDFC Bank term loan secured by 'FD & Shares Pledge') is 21.47% (30,00,000 shares of co-promoter Sundaram Yogalakshmi = 88.66% of her stake). Furthermore, ₹53.2 Cr of Basilic's ₹65.3 Cr cash is ring-fenced unutilised IPO/QIP proceeds (only ~₹12.1 Cr unrestricted operating cash)."
+    }
+  },
+  "factual_audit": {
+    "DIGIKORE": {
+      "ticker": "DIGIKORE",
+      "company_name": "Digikore Studios Limited",
+      "verified_identifiers": {
+        "nse_symbol": "DIGIKORE",
+        "bse_code": null,
+        "bse_code_v1_error": "HALLUCINATED in v1: BSE 544001 belongs to Sunita Tools Ltd (an engineering company, ISIN INE0Q1S01010). Digikore Studios is NSE Emerge SME ONLY (not BSE-listed).",
+        "isin": "INE0QJ901011",
+        "isin_v1_error": "WRONG in v1: v1 had INE0NT301013. Verified ISIN from NSE filings (Oct 2025, Oct 2026), ICICI Direct, and Economic Times is INE0QJ901011.",
+        "exchange_board": "NSE Emerge (ST — Surveillance / Trade-to-Trade)",
+        "face_value_inr": 10.0,
+        "reporting_basis": "Consolidated"
+      },
+      "bonus_and_ipo_return_correction": {
+        "corporate_action": "1:1 Bonus Issue — 63,32,800 bonus equity shares of FV ₹10 each; NSE in-principle approval Oct 8, 2025; Ex-date & Record date: October 24, 2025.",
+        "v1_error": "v1 falsely stated 'No stock split post-IPO' and ignored the Oct 24, 2025 1:1 bonus issue, leaving issue price unadjusted at ₹171.00 and miscalculating post-IPO return as -78.7%.",
+        "raw_ipo_price_inr": 171.0,
+        "raw_listing_price_inr": 283.5,
+        "bonus_adjusted_ipo_price_inr": 85.5,
+        "bonus_adjusted_listing_price_inr": 141.75,
+        "cmp_inr_dec28_2026": 36.4,
+        "corrected_pct_vs_ipo_price": -57.4,
+        "share_count_reconciliation": "Pre-bonus: 63,32,800 shares (₹6.33 Cr equity capital). Post Oct 24, 2025 1:1 bonus: 1,26,65,600 shares (₹12.67 Cr equity capital on Mar 2026 & Sep 2026 BS). Including the revised Nov 3, 2026 preferential allotment of 5,14,800 shares (₹3.9999 Cr promoter loan conversion @ ₹77.70/sh) = 1,31,80,400 shares x ₹36.40 = ₹47.98 Cr, reconciling Screener MCap ₹47.9 Cr (52W H/L ₹92.0 / ₹22.0 are bonus-adjusted)."
+      },
+      "fundraising_and_corporate_actions_2025_2026": {
+        "oct_2025_qip_and_warrants": "NEVER COMPLETED. Management announced evaluating a ₹35 Cr QIP + ₹20 Cr promoter convertible warrants (Oct 1/8, 2025 filings; board passed ₹30 Cr pref/QIP + ₹15 Cr warrants on Oct 23, 2025; MD guided ₹45 Cr QIP by Nov 2025 on Nov 3 call). Zero QIP or warrant capital was raised.",
+        "promoter_loan_conversion_2026": "Initially announced 14,15,701 shares @ ₹77.70 (₹11.0 Cr loan conversion to promoter Abhishek Rameshkumar More on Jun 25, 2026). On Nov 3, 2026, Digikore filed a REVISED outcome scaling the June 25 allotment down to 5,14,800 shares @ ₹77.70 (₹3.99996 Cr). Separately, on Sep 7, 2026, the board approved another proposed promoter loan-conversion preferential issue of up to ₹9 Cr (under 'Project Abhimanyu', launched Feb 2026) and raised authorized capital to ₹18 Cr.",
+        "governance_and_audit_flags": [
+          "CFO Rakesh Nikalje resigned effective May 1, 2026 (Veerappa Bendigeri appointed May 5, 2026), yet the formal Reg 30 resignation filing with resignation letter was submitted nearly 6 months later on Oct 26/27, 2026.",
+          "Secretarial Auditor Manoj Soni resigned in Sep 2026 citing other assignments.",
+          "FY26 Consolidated results (May 27, 2026) included ₹27.2 Cr of revenue (41.2% of ₹66.02 Cr consolidated sales!) from Canadian subsidiary Effets Visual Digikore based solely on UNAUDITED management-certified figures."
+        ]
+      },
+      "financials_and_forensics_verified": {
+        "h1_fy27_consolidated": {
+          "revenue_inr_cr": 23.34,
+          "yoy_sales_growth_pct": -32.29,
+          "ebitda_inr_cr": 7.66,
+          "opm_pct": 32.82,
+          "other_income_inr_cr": 0.98,
+          "interest_inr_cr": 4.78,
+          "depreciation_inr_cr": 2.17,
+          "pbt_inr_cr": 1.69,
+          "tax_inr_cr": 0.68,
+          "pat_inr_cr": 1.01,
+          "yoy_pat_growth_pct": -83.45,
+          "h1_cfo_inr_cr": 1.93,
+          "h1_capex_inr_cr": 5.38,
+          "h1_interest_paid_inr_cr": 4.90,
+          "h1_new_st_borrowings_inr_cr": 9.01
+        },
+        "exact_cash_balance": "₹0.11 Cr (₹11.06 Lakhs) as of Sep 30, 2026 (down from ₹0.15 Cr / ₹14.82 Lakhs on Mar 31, 2026 and ₹0.33 Cr on Mar 31, 2025). Screener's integer-rounded schedule displayed '0' Cr; v1 literally wrote '₹0 cash' without checking lakhs.",
+        "borrowings_sep2026": "₹63.57 Cr total (ST ₹60.81 Cr + LT ₹2.76 Cr) vs Equity ₹48.68 Cr (D/E 1.31x; ST debt alone = 1.25x equity!).",
+        "receivables_and_other_current_assets_sep2026": "Trade Receivables ₹72.50 Cr (109.8% of FY26 sales; 370 debtor days) + Other Current Assets ₹25.89 Cr + ST Loans & Advances ₹7.71 Cr = ₹106.09 Cr (193% of TTM revenue ₹54.89 Cr!).",
+        "promoter_stake_drop_decomposed": "Promoters dropped from 66.75% (Sep 2025: 42,27,000 pre-bonus = 84,54,000 post-bonus shares) to 58.46% (Mar 2026) -> 59.84% (Jun 25, 2026: 84,26,101 shares on 1,40,81,301 denominator that prematurely included the unrevised 14,15,701 loan-conversion shares) -> 49.50% (Sep 30, 2026: 62,69,200 shares on 1,26,65,600 shares). Thus the -10.34 pts Q2 FY27 headline drop comprises: (a) reversal/non-inclusion of the 14,15,701 unrevised June 25 shares (-4.49 pts), PLUS (b) genuine open-market selling of another 7,41,200 shares in Q2 FY27 (-5.85 pts). Over 12 months (Sep 2025 -> Sep 2026), promoters genuinely sold/reduced 21,84,800 post-bonus shares (-17.25 pts), led by corporate promoter Shree MPJ Cement Works LLP selling in Feb–Apr 2026 and Q2 FY27. Of remaining 62,69,200 promoter shares, 31,40,000 (50.09%) are PLEDGED and 28,23,040 (45.03%) are IPO-LOCKED, leaving virtually zero unencumbered unlocked shares."
+      }
+    },
+    "PFOCUS": {
+      "ticker": "PFOCUS",
+      "company_name": "Prime Focus Limited",
+      "verified_identifiers": {
+        "nse_symbol": "PFOCUS",
+        "bse_code": "532748",
+        "isin": "INE367G01038",
+        "exchange_board": "NSE / BSE Mainboard",
+        "face_value_inr": 1.0,
+        "reporting_basis": "Consolidated"
+      },
+      "equity_dilution_bridge_2025_2026": {
+        "mar_2025_shares": 299986976,
+        "mar_2025_equity_capital_cr": 30.0,
+        "esop_allotments_fy26": "1,33,34,999 shares @ ₹52/sh under PFL-ESOP Scheme 2014 (99.50L on Jun 13, 2025; 28.94L on Sep 17, 2025; 0.97L on Oct 17, 2025; 3.94L on Nov 12, 2025).",
+        "preferential_allotments_sep_2025": "46,26,68,572 shares @ ₹120/sh (total ₹5,552.02 Cr, approved EOGM Jul 26, 2025; CARE Ratings monitoring agency; FY26 AR Note 44 confirms ₹390.53 Cr received in cash & balance via non-cash share swap at 2,561 PFL shares per 100 DNEG shares, with ₹278.85 Cr net-of-tax issue expense provision): Tranche 1 on Sep 17, 2025 = 27,47,28,041 shares (₹3,296.74 Cr, raising DNEG stake by 18.52% to 74.72%); Tranche 2 on Sep 23, 2025 = 18,79,40,531 shares (₹2,255.29 Cr, raising effective DNEG stake by 13.56% to 88.28%). Promoter A2R Holdings participated, while DNEG minority holders (e.g., Novator Capital 14.29%) received PFOCUS shares via swap.",
+        "mar_2026_shares": 775990547,
+        "h1_fy27_esop_exercises": 2783333,
+        "sep_2026_shares": 778773880,
+        "sep_2026_equity_capital_cr": 77.88,
+        "mcap_reconciliation": "77,87,73,880 shares x ₹250.00 CMP = ₹19,469.35 Cr (exact match to Screener ₹19,469 Cr). Proves CMP ₹250 is 100% pre-bonus."
+      },
+      "raspl_ibc_settlement_and_q1_fy27": {
+        "counterparty": "Reliance Alpha Services Private Limited (RASPL — referred to as Rasalfa/Reliance Alpha in news; NCLT Mumbai C.P. (IB)/845(MB)/2023).",
+        "timeline": "May 6, 2026: NCLT Mumbai admitted Sec 7 IBC petition over ₹353.79 Cr claim -> May 12, 2026: NCLAT stayed CIRP & ordered ₹353.79 Cr deposit (deposited May 20, 2026) -> July 2026: Amicable settlement for total payout of ₹408 Cr (₹353.79 Cr NCLAT deposit released + ~₹54.21 Cr balance); NCLAT set aside CIRP and Bombay HC countersuits withdrawn Aug 2026.",
+        "p_and_l_impact": "Per Dec 2026 Investor Pres (p. 45, Note 5) & Q2 results: ₹71.44 Cr booked as exceptional settlement/legal/tax impact in Q1 FY27 + ₹1.92 Cr in Q2 FY27 (offset by ₹6 Cr JV/sub gain = ₹67 Cr net H1 FY27 exceptional charge; Q1 headline exceptional ~₹65–66 Cr net). Headline Q1 FY27 PAT was -₹45.8 Cr (Screener -₹46 Cr), making ex-exceptional Q1 PAT ~+₹20 Cr and ex-exceptional H1 FY27 PAT ~₹80 Cr (vs ₹12 Cr headline H1 FY27 PAT)!",
+        "cash_impact": "Per Dec 2026 Investor Pres (p. 44): Directly explains the bulk of the Mar 2026 -> Sep 2026 cash drop (Cash & equivalents ₹688 Cr -> ₹158 Cr; Cash + Liquid Investments ₹924 Cr -> ₹172 Cr), alongside ₹299 Cr H1 FY27 CapEx/R&D."
+      },
+      "corporate_actions_sep_dec_2026": {
+        "qip_enabling_resolution": "Board approved (Sep 4, 2026) and shareholders approved at 29th AGM (Sep 30, 2026) an enabling resolution to raise up to ₹3,000 Cr via QIP / equity / convertible securities.",
+        "bonus_issue_3_for_1": "Board approved 3:1 bonus issue (3 new FV ₹1 shares for every 1 held) + 5x authorised capital hike (₹100 Cr -> ₹500 Cr) on Dec 12, 2026. EOGM Notice issued Dec 17, 2026 for EOGM on January 8, 2027. Record date NOT YET ANNOUNCED; credit expected on/before Feb 11, 2027. Current ₹250 CMP is PRE-BONUS.",
+        "dneg_vancouver_intra_group_transfer": "Also on Jan 8, 2027 EOGM agenda: intra-group sale of Double Negative Canada Productions Ltd ('DNEG Vancouver', FY26 turnover ₹440.30 Cr = 9.42% of group) from DNEG Ltd (UK) to DNEG Montreal for up to GBP 80 million (remains step-down subsidiary)."
+      },
+      "brahma_ai_cash_flow_mechanics": {
+        "round_size_and_valuation": "$150M investment round led by Multiples Private Equity (Multiples Gift Fund IV & Multiples Domestic Fund IV) for 7.5% stake at $2B post-money valuation (announced Sep 23, 2026).",
+        "tranche_closing": "Tranche 1 ($65M: ~$35.33M into Brahma AI Holdings Ltd [BHL] + ~$29.67M into Brahma AI Services India Ltd [Brahma India]) closed December 23, 2026 (filed Dec 24, 2026). Remaining $85M Tranche 2 is an unconditional funding obligation due on or before January 31, 2027.",
+        "critical_cash_ringfence_warning": "CRITICAL: The $65M/$150M Multiples equity proceeds flow DIRECTLY into Brahma AI entities (BHL & Brahma India) to fund AI R&D and enterprise expansion — NOT into Prime Focus parent to pay down PFOCUS's ₹5,173 Cr ex-lease consolidated debt! Moreover, DNEG Holdings capped its voting rights in BHL at 24.99% (retaining ~65.67% fully diluted economic interest), converting BHL and Brahma India into ASSOCIATE companies (deconsolidated from PFL subsidiaries as of Dec 14, 2026)."
+      },
+      "other_checks": {
+        "dneg_academy_awards": "8 Academy Awards for Best Visual Effects — VERIFIED (Inception, Interstellar, Ex Machina, Blade Runner 2049, First Man, Tenet, Dune, and Dune: Part Two [97th Oscars, Mar 2, 2025]; 6 in the last 10 years). Note: v1's credits list included Oppenheimer (notable credit, did not win VFX Oscar) while omitting Dune (2021).",
+        "ramayana_details": "Prime Focus Studios' flagship two-part mythological co-production (Part 1 targeted for Diwali 2026 per FY26 AR; content investments on Sep 2026 BS = ₹555 Cr plus advances in Other Financial Assets).",
+        "promoter_pledge": "0.0% as of Sep 2026 (cleared from 20.40% in Mar 2025 by Jun 2025 — verified on Trendlyne/BSE SHP).",
+        "hidden_working_capital_warning": "While Screener displays 36 debtor days (₹467 Cr billed trade receivables) and -242 WC days, Prime Focus's own Dec 2026 Presentation (p. 42 & p. 46) reveals ₹3,709 Cr in Current Other Financial Assets (Unbilled Revenue + Advances towards content investments) + ₹423 Cr Other Current Assets, pushing company-defined Net Working Capital to ₹3,361 Cr (up from ₹1,786 Cr in FY24)!",
+        "employees_and_locations": "10,500+ global employees (~76% in India; ~31% contingent/fixed-term) across 24 global locations (v1 cited ~10,200 from Screener summary); contracted & confirmed order book c. $682M (as of Sep 2026).",
+        "owners_pat_vs_total_pat": "FY26 total consolidated PAT = ₹301.41 Cr (before ₹82.67 Cr minority interest); PAT attributable to PFOCUS owners = ₹218.74 Cr. Screener's 86.7x P/E reflects owners' TTM PAT (~₹224.5 Cr), not ₹199 Cr headline TTM PAT."
+      }
+    },
+    "PHANTOMFX": {
+      "ticker": "PHANTOMFX",
+      "company_name": "Phantom Digital Effects Limited",
+      "verified_identifiers": {
+        "nse_symbol": "PHANTOMFX",
+        "bse_code": null,
+        "bse_code_v1_error": "MISLEADING in v1: v1 listed 'BSE: 535487'. While some data aggregators (Arihant/IDBI/ICICI Direct) carry 535487 as a CMOTS/database code, PHANTOMFX is listed and traded EXCLUSIVELY on NSE Emerge SME (not an active BSE listing).",
+        "isin": "INE0MLZ01019",
+        "isin_v1_error": "WRONG in v1: v1 had INE0NTO01015. Verified ISIN from NSE QIP Placement Document (Jul 2025) and exchange records is INE0MLZ01019.",
+        "exchange_board": "NSE Emerge (ST — Surveillance / Trade-to-Trade)",
+        "face_value_inr": 10.0,
+        "reporting_basis": "Consolidated"
+      },
+      "governance_and_audit_crisis_dec_2026": {
+        "audit_delay": "FY26 audited financial results were finally approved on Dec 16/17, 2026 — 8.5+ months after the March 31, 2026 fiscal year-end (after delay notices on May 28, Sep 12, Oct 6 and an NSE exchange fine discussed Jul 15, 2026). 10th AGM scheduled Dec 30, 2026. H1 FY27 (Sep 2026) results remain UNFILED as of Dec 28, 2026!",
+        "statutory_auditor_resignation": "CRITICAL BOMBSHELL MISSED BY v1: Erstwhile statutory auditor M/s. L. U. Krishnan & Co., Chennai (FRN 001527S — notably the EXACT same firm & partner, P. K. Manoj, who audits peer Basilic Fly Studio cleanly!) resigned effective December 3, 2026, citing verbatim: 'inadequate information, draft audit report for the financial year ended 31.03.2026 not being accepted, various messages bordering on interfering with our professional independence, our request for clarity not being replied to.'",
+        "replacement_auditor_and_internal_auditor": "On Dec 9, 2026, the Board appointed M/s. D G M S & Co., Jamnagar, Gujarat (FRN 0112187W) to fill the casual vacancy — and D G M S & Co. signed off the entire 8.5-month-delayed FY26 standalone & consolidated audit JUST 7 DAYS LATER on December 16, 2026! Board also appointed KEK & Associates as FY27 internal auditor on Dec 16/17.",
+        "audit_report_red_flags_dec16_2026": [
+          "Other Matter Para 13: Foreign currency denominated monetary items at balance sheet date were NOT restated per AS-11 (Effects of Changes in Foreign Exchange Rates).",
+          "Other Matter Para 14: Subsidiary Phantom Digital Effects UK Limited (total assets ₹159.50 Cr = 29.7% of group; revenue ₹50.34 Cr = 29.7% of group; net profit ₹3.80 Cr) was NOT AUDITED — consolidated purely on management-certified unaudited figures!",
+          "Prior FY25 audit report (L.U. Krishnan & Co.) also carried an Emphasis of Matter on a ₹14.3 Cr payment not yet taken to P&L and a qualified opinion on Internal Financial Controls (weak credit checks).",
+          "SEBI issued an administrative warning to PhantomFX on May 26, 2026 regarding QIP allotment norms; Independent Director Srinivasan Rajabather resigned June 10, 2026; high CFO/CS churn in 2024–2025."
+        ]
+      },
+      "subsidiary_hallucination_corrected": {
+        "v1_error": "FACTUAL HALLUCINATION: v1 stated PhantomFX acquired 'Lola VFX (US de-aging specialist)'. Lola VFX is a completely unrelated Los Angeles visual effects company!",
+        "verified_pmg_entities_and_stakes": {
+          "umbrella_brand": "Phantom Media Group (PMG), launched November 5, 2025.",
+          "Tippett Studio (Berkeley, CA, USA)": "80% controlling stake acquired (announced Mar 2024, integrated in FY26); founders Phil Tippett & Julie Tippett retain 10% each. COMMITMENT DUE IN 3 DAYS: Further US$3.0 million preference-share investment committed by December 31, 2026 (per Dec 17, 2026 FY26 press release).",
+          "Milk Visual Effects Ltd (London/UK/Europe) & Lola Post Production (London, UK)": "100% acquired (agreement Jul 2025, initial closing Oct 2025) for US$1.63M share consideration + US$8.57M committed over 365 days (US$5.87M preference shares + US$2.70M equity; total US$10.20M). Lola Post Production (founded 2000 in London) is Milk's UK factual/drama sister boutique (BAFTA/Emmy credits like Walking With Dinosaurs & Bad Sisters) — NOT US de-aging shop Lola VFX!",
+          "Spectre Post (Bengaluru, India)": "In-house lower-cost roto/prep/matchmove/compositing studio launched in Bengaluru.",
+          "Phantom China (Hangzhou, China)": "China subsidiary (delivered work on Creation of the Gods II: Demon Force)."
+        }
+      },
+      "major_missed_corporate_events_2025_2026": {
+        "july_2025_qip": "Raised ₹59.99 Cr via QIP (Jul 15, 2025) issuing 23,43,600 shares @ ₹256/sh (4.78% discount to floor ₹268.85). Auditor certificate (Dec 16, 2026) shows ₹29.50 Cr of the ₹65.14 Cr QIP+warrant CapEx allocation remained UNUTILISED as of Mar 31, 2026.",
+        "zee_entertainment_116cr_ccd_deal": "MISSED ENTIRELY BY v1: On April 17, 2026, Zee Entertainment Enterprises Ltd (ZEEL) announced a strategic investment of up to ₹116 Cr (₹115.70 Cr — up to 54,27,000 Compulsorily Convertible Debentures @ ₹213.93/sh, up to 24.95% post-conversion equity; ₹53 Cr earmarked for Milk & Tippett working capital). PhantomFX EGM approved on May 14, 2026 (99.99% votes in favour). Partial/pending allotment status as of late 2026 requires monitoring given the subsequent auditor exit."
+      },
+      "audited_fy26_vs_screener_reconciliation": {
+        "audited_fy26_consolidated": {
+          "revenue_from_operations_cr": 169.34,
+          "other_income_cr": 7.17,
+          "total_income_cr": 176.51,
+          "operating_ebitda_excl_other_income_cr": 34.12,
+          "operating_ebitda_margin_pct": 20.15,
+          "total_ebitda_incl_other_income_cr": 41.30,
+          "total_ebitda_margin_on_total_income_pct": 23.40,
+          "finance_costs_cr": 7.58,
+          "depreciation_cr": 6.39,
+          "pbt_cr": 27.32,
+          "pat_cr": 21.67,
+          "eps_inr": 13.61,
+          "wip_change_pl_credit_cr": 52.53
+        },
+        "v1_ttm_divergence_gt_15pct": "v1 reported TTM Revenue ₹188.0 Cr and TTM PAT ₹31.0 Cr by summing Screener's stale unaudited H1 FY26 row (₹85 Cr / ₹21 Cr) + H2 FY26 (₹103 Cr / ₹10 Cr). In the Dec 17 Audited FY26 filing, H1 FY26 was restated down to ₹66.62 Cr revenue and ₹11.93 Cr PAT, summing with H2 FY26 (₹102.72 Cr / ₹9.74 Cr) to exactly ₹169.34 Cr revenue and ₹21.67 Cr PAT. Thus v1 OVERSTATED TTM PAT by +43.1%! Meanwhile Screener's top-bar P/E of 7.18x (₹97.8 / ₹13.61 EPS; MCap ₹156 Cr / ₹21.67 Cr = 7.20x) ALREADY uses audited FY26 PAT, creating an internal contradiction in v1.",
+        "standalone_vs_consolidated_balance_sheet_forensics": {
+          "standalone_total_assets_cr": 376.99,
+          "standalone_wip_cr": 45.05,
+          "standalone_wip_pct_assets": 11.95,
+          "standalone_receivables_cr": 141.11,
+          "standalone_other_current_assets_cr": 72.34,
+          "standalone_cfo_fy26_cr": -38.72,
+          "consolidated_total_assets_cr": 536.49,
+          "consolidated_wip_cr": 96.16,
+          "consolidated_wip_pct_assets": 17.92,
+          "consolidated_receivables_cr": 165.98,
+          "consolidated_other_current_assets_cr": 76.38,
+          "consolidated_goodwill_cr": 132.14,
+          "consolidated_minority_interest_cr": -14.94,
+          "consolidated_total_borrowings_cr": 126.81,
+          "consolidated_st_borrowings_cr": 110.60,
+          "consolidated_other_current_liabilities_cr": 135.16,
+          "consolidated_cash_cr": 30.15,
+          "unutilised_qip_proceeds_cr": 29.50,
+          "implied_unrestricted_cash_cr": 0.65,
+          "consolidated_cfo_fy26_cr": 10.01,
+          "consolidated_capex_intangibles_outflow_cr": 133.39,
+          "forensic_smoking_gun": "Consolidated FY26 CFO was positive (+₹10.01 Cr) SOLELY because Other Current Liabilities exploded 28.4x (+₹130.38 Cr, from ₹4.77 Cr to ₹135.16 Cr — acquisition payables/accruals), masking massive working-capital drains in WIP (-₹55.43 Cr), Trade Receivables (-₹80.08 Cr), and Other Assets (-₹39.90 Cr). Standalone FY26 CFO was -₹38.72 Cr, and WIP + Receivables + Other Current Assets = ₹338.52 Cr (200% of FY26 revenue!). Moreover, ₹52.53 Cr of WIP inventory build-up directly reduced P&L expenses — without it, FY26 would have posted a steep operating loss."
+        },
+        "promoter_pledge_verified": "57.37% of promoter holding pledged (42,44,690 of 73,98,800 shares as of Oct 18, 2026; MD Bejoy Arputharaj has pledged 65.73% of his personal holding!). Promoter stake ticked up from 43.95% (Sep 2026) to 45.33% (Oct 18, 2026) upon conversion of 4,00,000 promoter warrants (locked-in)."
+      }
+    },
+    "BASILIC": {
+      "ticker": "BASILIC",
+      "company_name": "Basilic Fly Studio Limited",
+      "verified_identifiers": {
+        "nse_symbol": "BASILIC",
+        "bse_code": null,
+        "isin": "INE0OCC01013",
+        "exchange_board": "NSE Emerge (SM)",
+        "face_value_inr": 10.0,
+        "reporting_basis": "Consolidated"
+      },
+      "critical_pledge_correction": {
+        "v1_error": "MAJOR OMISSION / ERROR IN v1: v1 reported 0.0% promoter pledge and crowned Basilic '0% pledge — cleanest SME balance sheet' solely because Screener.in's automated Cons box did not display a pledge warning.",
+        "verified_pledge_pct": 21.47,
+        "pledge_details": "Verified via NSE/Trendlyne Shareholding Patterns (Dec 2025, Mar 2026, Jun 2026, Sep 2026): Co-promoter & Whole-Time Director Sundaram Yogalakshmi has pledged 30,00,000 of her 33,83,900 shares (88.66% of her personal holding = 21.47% of total promoter holding of 1,39,75,550 shares; MD Balakrishnan holds 1,05,88,250 shares with 0% pledged). Corroborated directly in Basilic FY26 Annual Report Note 15 (p. 202): HDFC Bank Term Loan (₹19.4 Cr @ 9.50%) lists Security as 'FD & Shares Pledge'. Note: Because the pledge backs a company corporate term loan rather than personal promoter borrowing, risk is lower than personal-debt pledges at PHANTOMFX/DIGIKORE — yet 21.47% is a material governance/margin-call watch item and CANNOT be reported as 0.0%!"
+      },
+      "one_of_us_ownership_and_equity_raise": {
+        "one_of_us_stake": "STILL 70% OWNED (NOT 100% — prior verification_audit.json wrongly claimed 100%). Confirmed on Sep 30, 2026 Unaudited Consolidated Balance Sheet: Non-Controlling Interest (NCI) = ₹12.1 Cr (₹121M), up from ₹10.2 Cr (Mar 2026) and ₹8.4 Cr (Mar 2025). Screener's Sep 2026 schedule showed 0 NCI only because it merged NCI into Reserves (₹321.3 + ₹12.1 = ₹333.4 Cr). FY26 AR does not disclose a recognized put-option financial liability for the remaining 30%; exact terms of any future buyout remain undisclosed/unverified.",
+        "equity_capital_jump_23_to_25cr": "September 19, 2025 QIP: Raised ₹85.0 Cr (₹81.7 Cr net) via allotment of 20,25,000 equity shares @ ₹419.72/share (FV ₹10 + ₹409.72 premium), lifting share count from 2,32,40,000 (₹23.24 Cr) to 2,52,65,000 (₹25.27 Cr), diluting promoter stake from 59.90% -> 55.32% and bringing in FIIs (3.44%) & DIIs (1.11%). No bonus or stock split post-IPO.",
+        "ipo_date_and_listing_price_correction": "IPO listed on NSE Emerge on September 11, 2023 (v1 wrongly stated Sep 7, 2023). Issue price ₹97.00; issue size ₹66.35 Cr (fresh ₹60.53 Cr + OFS ₹5.82 Cr). Opened/listed at ₹271.00 (+179.4%; closing day price ₹284.55)."
+      },
+      "h1_fy27_pat_drop_and_forensic_nuances": {
+        "h1_fy27_pat_drop_drivers": "H1 FY27 revenue rose +11.4% YoY (₹189.4 Cr -> ₹210.9 Cr), yet Consolidated PAT fell -47.5% YoY (₹26.5 Cr -> ₹13.9 Cr; PAT margin 14.0% -> 6.6%) due to THREE verified drivers (Q2 FY27 Results & Nov 13 Concall Transcript): (1) Depreciation & Amortisation DOUBLED (+102.9% YoY, ₹6.8 Cr -> ₹13.8 Cr; Q2 alone ₹8.5 Cr vs ₹3.5 Cr) following capitalization of ₹36.5 Cr intangible tech/AI/USD-pipeline assets out of CWIP; (2) Margin-mix dilution as lower-margin UK/Paris One of Us revenue outpaced high-margin standalone India revenue (employee costs +14.8% to ₹137.7 Cr; other expenses +42.0% to ₹36.2 Cr); (3) Higher finance costs (+25%, ₹4.0 Cr -> ₹5.0 Cr) and Q2 negative other income/FX (-₹1.3 Cr vs +₹1.0 Cr).",
+        "ringfenced_cash_warning": "Per Statutory Auditor (L.U. Krishnan & Co.) IPO/QIP Utilization Certificates as of Sep 30, 2026: ₹16.2 Cr of IPO proceeds + ₹37.0 Cr of QIP proceeds = ₹53.2 Cr remains UNUTILISED! Out of Basilic's ₹65.3 Cr total Cash & Bank Balances (₹43.4 Cr cash + ₹21.9 Cr other bank balances), ~₹53.2 Cr is earmarked issue cash, leaving only ~₹12.1 Cr unrestricted operating cash (against ₹66.6 Cr ex-lease debt!). Note also: IPO objects were varied in Sep 2026 to build a 150-seat Bengaluru creative hub (opening Jan 2027) instead of Hyderabad/Salem.",
+        "receivables_aging_and_wip": "FY26 AR Note 9.3 (p. 196): Of ₹139.0 Cr gross receivables as of Mar 31, 2026, ₹73.1 Cr (52.6%) was >6 months overdue and ₹43.5 Cr (31.3%) was >1 year overdue (₹37.4 Cr 1–2yr, ₹5.3 Cr 2–3yr, ₹0.8 Cr >3yr), with only ₹0.8 Cr (0.6%) ECL allowance! Additionally, Other Current Assets rose from ₹111.9 Cr (Mar 26: incl. ₹33.9 Cr Accrued Income + ₹25.5 Cr WIP + ₹37.8 Cr Prepaids + ₹14.0 Cr Govt/Tax balances) to ₹130.3 Cr (Sep 26). On the Q2 concall, analysts also questioned ₹130 Cr standalone parent receivables owed by overseas subsidiaries.",
+        "concentration_and_order_book": "Order book ₹186 Cr (83% executable in FY27) + ₹530 Cr bid pipeline (Sep 2026); won ~₹11 Cr Warner Bros mandate Dec 3, 2026. Top-5 client concentration moved from 55% in FY26 full year (FY26 Pres p. 43; 60% Europe / 21% NA) to 66% in H1 FY27 / Sep 2026 (Q2 FY27 Pres; 86% Europe / 10% NA). Cumulative projects ~11,800–12,000+ across 500+ clients; 777+ employees. NSE sought Reg 33 clarification on Dec 24, 2026 (monitor reply)."
+      }
+    },
+    "IDENTICAL": {
+      "ticker": "IDENTICAL",
+      "company_name": "Identical Brains Studios Limited",
+      "verified_identifiers": {
+        "nse_symbol": "IDENTICAL",
+        "bse_code": null,
+        "isin": "INE0TD101011",
+        "exchange_board": "NSE Emerge (SM)",
+        "face_value_inr": 10.0,
+        "reporting_basis": "Standalone"
+      },
+      "ipo_objects_and_utilization_audit": {
+        "ipo_details_verified": "Listed Dec 26, 2024 on NSE Emerge; 100% fresh issue of 36,94,000 shares @ ₹54/sh = ₹19.95 Cr (₹1,994.76 Lakhs); listed at ₹95.00 (+75.9%); subscribed 544x.",
+        "exact_objects_breakup_vs_sep2026_utilization": [
+          {"object": "Renovation of existing Andheri office & studio", "allocated_lakhs": 51.78, "utilized_lakhs": 0.0, "pct_utilized": 0.0},
+          {"object": "Color Grading DI & Sound Studio at new Andheri branch", "allocated_lakhs": 286.49, "utilized_lakhs": 281.90, "pct_utilized": 98.4},
+          {"object": "New branch office in Lucknow", "allocated_lakhs": 75.56, "utilized_lakhs": 35.00, "pct_utilized": 46.3},
+          {"object": "Computers, storage systems & software", "allocated_lakhs": 343.03, "utilized_lakhs": 164.41, "pct_utilized": 47.9},
+          {"object": "Incremental working capital requirements", "allocated_lakhs": 704.00, "utilized_lakhs": 134.69, "pct_utilized": 19.1},
+          {"object": "General Corporate Purposes", "allocated_lakhs": 355.97, "utilized_lakhs": 347.89, "pct_utilized": 97.7},
+          {"object": "Issue-related expenses", "allocated_lakhs": 177.93, "utilized_lakhs": 177.93, "pct_utilized": 100.0}
+        ],
+        "total_utilization_summary": "Total Utilized as of Sep 30, 2026 = ₹11.42 Cr (₹1,141.82 L = 57.2%); Total Unutilised = ₹8.53 Cr (₹852.94 L = 42.8%) — certified nil deviation by statutory auditor S C Mehra & Associates LLP (filed Nov 14 & Dec 18, 2026)."
+      },
+      "major_factual_corrections_to_v1": {
+        "cash_drop_myth_debunked": "CRITICAL CORRECTION: v1 claimed 'cash dropped from ₹12.11 Cr (Mar 2025) to ₹1.22 Cr (Sep 2026) — cash burned into receivables'. Per FY26 AR Note 11 (p. 55), Non-Current Investments (₹8.56 Cr Mar 2026; ₹7.96 Cr Sep 2026) are 100% BANK FIXED DEPOSITS (>12-month maturity) holding unutilised IPO proceeds! Thus total Cash + Bank FDs = ₹9.18 Cr (vs ₹13.04 Cr in Mar 2025 = ₹12.11 Cr cash + ₹0.93 Cr FDs). This ALSO explains why 86% of TTM PAT (₹0.60 Cr of ₹0.70 Cr) is FD interest income (FY26 Note 18: ₹56.75 L bank deposit interest). Caveat: ₹8.53 Cr of the ₹9.18 Cr is ring-fenced IPO money, leaving only ~₹0.65 Cr unrestricted cash!",
+        "false_2_projects_20cr_claim_debunked": "v1 falsely wrote 'RHP disclosed two large projects alone drove ₹20 Cr+ of FY24 revenue' — impossible when TOTAL FY24 revenue was ₹20.09 Cr and Top-10 clients combined were 76.55% (₹15.38 Cr)! Verified from Final Prospectus (p. 42 & p. 280): Top-10 customers contributed 76.55% in FY24 (80.01% FY23; 82.29% FY22), jumping to 96.41% in H1 FY25 (where the two biggest clients alone contributed 34.92% EACH = 69.84% of H1 FY25 sales).",
+        "export_mix_correction": "v1 wrote '~100% Domestic India'. Verified from Prospectus & FY26 AR: Exports were 14.24% (₹2.86 Cr) in FY24, 0.64% in H1 FY25, and rose to ₹3.6 Cr (~18.8% of ₹19.12 Cr revenue) in FY26."
+      },
+      "forensics_and_aging_verified": {
+        "receivables_aging_mar2026": "FY26 AR Note 15A (p. 55): Total Trade Receivables ₹22.17 Cr (116% of FY26 sales; 423 debtor days) — <6m: ₹10.38 Cr (46.8%), 6m–1yr: ₹5.12 Cr (23.1%), 1–2 years: ₹6.67 Cr (30.1%, up 3.75x from ₹1.78 Cr in FY25). Total >6 months overdue = ₹11.79 Cr (53.2%), with ZERO (₹0.00) doubtful-debt provision!",
+        "other_current_assets_jump": "In H1 FY27 (Sep 30, 2026), while billed Trade Receivables dipped from ₹22.17 Cr -> ₹18.50 Cr, Other Current Assets JUMPED 2.44x from ₹2.65 Cr (Mar 26: TDS ₹0.88 Cr, creditor advances ₹0.97 Cr, rent deposit ₹0.44 Cr, accrued FD interest ₹0.23 Cr) to ₹6.47 Cr (Screener includes ₹0.59 Cr DTA -> ₹7.06 Cr) — suggesting rising unbilled work/advances alongside ₹18.50 Cr debtors.",
+        "headcount_rpts_governance": "18 permanent employees + 92 contractual artists (Sep 2024 Prospectus; ₹11.45 Cr FY26 subcontracting/manpower cost vs only ₹1.21 Cr employee payroll!). RPTs are routine director/KMP salaries (₹37.30 L FY26) & reimbursements (₹16.16 L). Company Secretary Suvarna Katke resigned Nov 23, 2026; NSE sought Reg 33 clarification Dec 2, replied Dec 18, 2026. Promoters hold steady at 63.74% with 0.0% pledge (31.38% locked-in)."
+      }
+    },
+    "PPSL": {
+      "ticker": "PPSL",
+      "company_name": "Picturepost Studios Limited",
+      "verified_identifiers": {
+        "nse_symbol": "PPSL",
+        "bse_code": null,
+        "isin": "INE0YAL01017",
+        "exchange_board": "NSE Emerge (SM)",
+        "face_value_inr": 1.0,
+        "reporting_basis": "Standalone / Consolidated (Consolidated identical post UK sub dissolution; v1 used Standalone Screener)"
+      },
+      "ipo_objects_correction": {
+        "ipo_details_verified": "Listed Aug 9, 2024 on NSE Emerge; 100% fresh issue of 78,00,000 shares (FV ₹1) @ ₹24/sh = ₹18.72 Cr; listed at ₹30.00 (+25.0%); subscribed 251.5x.",
+        "v1_error": "v1 Table D falsely listed 'working capital' as an IPO Object. Per PPSL RHP (p. 72–73), the ACTUAL Objects of the ₹18.72 Cr Fresh Issue were: (1) CapEx for equipment & software = ₹8.04 Cr (₹803.76 L); (2) Repayment/prepayment of borrowings = ₹5.00 Cr (₹500.00 L); (3) General Corporate Purposes (capped at 25% of gross proceeds) + Issue Expenses (~₹5.68 Cr). Board certified IPO proceeds fully utilized with nil deviation on Nov 14, 2026."
+      },
+      "governance_crisis_and_promoter_dump_verified": {
+        "april_21_2026_mass_board_exodus": "CRITICAL BOMBSHELL MISSED BY v1 (FY26 AR Note 30, p. 94): On a SINGLE day (April 21, 2026), FIVE key directors/KMPs resigned simultaneously: Promoter-Directors Shailendra Ishwardas Chandgotia & Deepa Shailendra Chandgothia, CFO Pooja Shailendra Chandgothia, and Independent Directors Anirudh Brijkishore Ruia & Suraj Sharma (3 days after CS Abhishek Sharma resigned Apr 18, 2026)!",
+        "exact_cause_of_14_33pt_promoter_drop": "NOT dilution — PURE OPEN-MARKET DUMPING! Immediately after resigning from the Board, promoters Shailendra & Deepa Chandgotia sold EXACTLY 42,00,000 shares (-14.33% of PPSL's 2.93 Cr total shares, dropping promoter stake from 68.39% [2,00,39,000 sh] to 54.06% [1,58,39,000 sh]) in open-market bulk/insider sales across June 22 – July 15, 2026 at distressed prices of ₹2.39–₹4.47/share! Their remaining 29,50,000 shares EACH (59,00,000 total = 20.14%) are 100% under 3-year IPO lock-in — meaning the Chandgotia family dumped 100% OF EVERY UNLOCKED SHARE THEY OWNED! Promoter pledge = 0.0% (the 37.25% encumbered figure on Trendlyne is IPO lock-in, not pledge)."
+      },
+      "devastating_balance_sheet_forensics": {
+        "receivables_aging_mar2026": "FY26 AR Note 14.1 (p. 90): Total Trade Receivables ₹13.43 Cr (Sep 2026: ₹13.03 Cr = 413 TTM debtor days on ₹11.52 Cr TTM sales!). Aging as of Mar 31, 2026: <6m = ONLY ₹2.14 Cr (15.9%); 6m–1yr = ₹0.49 Cr (3.6%); 1–2 YEARS OVERDUE = ₹10.58 Cr (78.8%!!); 2–3 years = ₹0.22 Cr (1.6%). Total >6m overdue = ₹11.29 Cr (84.1%), Total >1yr overdue = ₹10.80 Cr (80.4%) — WITH ZERO (₹0.00) PROVISION FOR DOUBTFUL DEBTS!",
+        "unbilled_revenue_in_oca": "FY26 AR Note 16 (p. 91): Other Current Assets = ₹6.20 Cr (Sep 2026: ₹5.86 Cr), dominated by ₹4.74 Cr of UNBILLED REVENUE (up 95% YoY from ₹2.43 Cr even as sales crashed -45%!). Combined Trade Receivables + Unbilled Revenue = ₹18.17 Cr (158% of TTM revenue!).",
+        "residential_bungalow_on_books": "FY26 AR Note 12 (p. 90): Non-Current Investments = ₹1.92 Cr (₹192.18 L) is an Investment Property described literally as 'Residential Bunglow' (unchanged in Sep 2026 BS; Screener reclassified it from Fixed Assets to Investments in Sep 2026).",
+        "cash_and_operations_collapse": "Cash & Bank Balances collapsed to ₹0.03 Cr (₹3.22 Lakhs as of Sep 30, 2026; ₹5.84 Lakhs on Mar 31, 2026 — of which ₹4.32 L was cash on hand and only ₹1.52 L in banks!). H1 FY27 sales crashed -72.8% YoY to ₹3.30 Cr with -₹1.19 Cr EBITDA, -₹3.61 Cr PAT, and -₹0.13 Cr CFO. Dissolved dormant subsidiary Picturepost Studio UK Ltd in Nov 2026 (wrote off ₹11,073.89 payable). NSE sought Reg 33 clarification Dec 16, 2026.",
+        "business_mix_and_concentration_verified": "FY26 AR MD&A confirms 84.65% Commercial Advertisements / 15.35% Films & OTT (down from 91.51% FY25 & 96.90% FY24); 40 permanent employees; RHP customer concentration (FY24): Top-5 = 58.14%, Top-10 = 75.04%, Top-20 = 84.13%. FY26 RPTs: ₹55.50 L KMP remuneration + ₹26.00 L promoter loan from MD Parish Tekriwal (down from ₹67.44 L; ₹74.00 L Shailendra loan repaid in FY26)."
+      }
+    },
+    "industry_and_macro": {
+      "skydance_wbd_oct_2026": {
+        "verdict": "VERIFIED REAL (v1 WAS CORRECT)",
+        "details": "On October 6, 2026, Paramount Skydance Corporation completed its acquisition of Warner Bros. Discovery (WBD) for $31/share in cash ($81B equity value / $110.9B enterprise value), renaming the combined global studio giant Skydance Corporation (NYSE: SKYD). This follows the earlier Paramount-Skydance merger and intensifies Hollywood buyer consolidation."
+      },
+      "global_vfx_market_size": {
+        "verdict": "VERIFIED",
+        "details": "Market Research Future (MRFR, 2026) estimates Global VFX at ~$29.43B (2025) projected to reach $66.13B by 2035 (~10.7–11.7% CAGR; ~8.4% implied 10-yr CAGR on $29.43B->$66.13B — note minor CAGR spread across MRFR/IMARC syntheses; cite MRFR Nov 2026 report explicitly)."
+      },
+      "ficci_ey_2026_india_avgc": {
+        "verdict": "VERIFIED WITH EXACT TITLE",
+        "details": "FICCI-EY 2026 M&E Report (published March 24, 2026), exact title: 'Stories, scale and impact: Unlocking India's media and entertainment economy'. India Animation & VFX segment reached ₹105 billion in 2025 (with standalone VFX recalibrating to ₹48 billion), projected to reach ₹138 billion by 2028 (~9.5–10% CAGR)."
+      },
+      "uk_avec_vfx_uplift": {
+        "verdict": "VERIFIED",
+        "details": "Effective April 1, 2025 (eligible for UK VFX expenditure incurred from January 1, 2025), the UK Audio-Visual Expenditure Credit (AVEC) offers an enhanced 39% gross credit (~29.25% net effective after 25% UK corporation tax) on qualifying UK VFX costs, AND exempts UK VFX costs from AVEC's 80% cap on total core expenditure (GOV.UK / BFI / British Film Commission)."
+      },
+      "technicolor_feb_2025_insolvency": {
+        "verdict": "VERIFIED — RECLASSIFY SWOT NUANCE",
+        "details": "Technicolor Creative Studios (parent of MPC, The Mill, Mikros Animation) filed for UK administration and shuttered US offices on February 24, 2025. Defect in v1: v1 listed Technicolor's bankruptcy solely under 'Threats' in Industry SWOT — in reality it is a DUAL-EDGED signal: a structural MARKET-SHARE OPPORTUNITY for well-capitalized survivors (DNEG, Basilic/One of Us) AND a CAUTIONARY PROOF OF THE BUSINESS MODEL THREAT (fixed-bid leverage + strike shocks destroy even iconic VFX giants)."
+      },
+      "historical_graveyard_checks": {
+        "verdict": "VERIFIED",
+        "details": "Rhythm & Hues (Feb 2013 Ch. 11 just before Life of Pi Oscar), Technicolor Creative Studios (Feb 2025 UK administration), DQ Entertainment (2020–2022 NCLT CIRP/liquidation), Pentamedia Graphics (BSE: 500329 — delisted/defunct), Crest Animation Studios (BSE: 526785 / NSE: CRESTANI — note v1 Table line 167 wrote 'BSE: CRESTANI' instead of 'NSE: CRESTANI / BSE: 526785'!), Compact Disc India (BSE: 526141 — suspended/defunct)."
+      }
+    },
+    "numeric_and_consistency_fixes": [
+      {"field": "Post-IPO return spread (Exec Summary)", "v1_value": "nearly 600 percentage points (+499.5% to -90.0%, DIGIKORE -78.7%)", "corrected_value": "589.5 percentage points (+499.5% PFOCUS to -90.0% PPSL; DIGIKORE is -57.4% bonus-adjusted, NOT -78.7%)"},
+      {"field": "DIGIKORE BSE Code & ISIN", "v1_value": "BSE: 544001 | ISIN: INE0NT301013", "corrected_value": "NSE Emerge only (no BSE listing — 544001 is Sunita Tools Ltd) | ISIN: INE0QJ901011"},
+      {"field": "PHANTOMFX BSE Code & ISIN", "v1_value": "BSE: 535487 | ISIN: INE0NTO01015", "corrected_value": "NSE Emerge only (535487 is CMOTS database code, not active BSE listing) | ISIN: INE0MLZ01019"},
+      {"field": "PHANTOMFX TTM Rev & TTM PAT", "v1_value": "TTM Rev ₹188.0 Cr / TTM PAT ₹31.0 Cr", "corrected_value": "Audited FY26 Rev ₹169.34 Cr / Audited FY26 PAT ₹21.67 Cr (H1 FY27 unfiled; v1 overstated TTM PAT by +43.1% due to un-restated H1 FY26 on Screener)"},
+      {"field": "PHANTOMFX UK Subsidiary Name", "v1_value": "Lola VFX (US de-aging specialist)", "corrected_value": "Lola Post Production (London, UK — factual/drama sister studio of Milk VFX)"},
+      {"field": "BASILIC Promoter Pledge %", "v1_value": "0.0%", "corrected_value": "21.47% (30,00,000 shares of Sundaram Yogalakshmi pledged to HDFC Bank for corporate term loan; FY26 AR Note 15)"},
+      {"field": "BASILIC IPO Date", "v1_value": "2023-09-07", "corrected_value": "2023-09-11 (listed Sep 11, 2023 @ ₹271.00 open / ₹284.55 close)"},
+      {"field": "DIGIKORE Cash Balance", "v1_value": "₹0.0 Cr (described as ₹0 cash)", "corrected_value": "₹0.11 Cr (₹11.06 Lakhs as of Sep 30, 2026; ₹14.82 Lakhs Mar 2026)"},
+      {"field": "IDENTICAL Liquidity (Cash + FDs)", "v1_value": "Cash ₹1.22 Cr (framed as burning ₹11 Cr IPO cash into receivables)", "corrected_value": "Cash ₹1.22 Cr + Non-Current Bank FDs ₹7.96 Cr = ₹9.18 Cr total liquidity (of which ₹8.53 Cr is ring-fenced unutilised IPO proceeds -> ~₹0.65 Cr unrestricted cash)"},
+      {"field": "IDENTICAL RHP Client Concentration", "v1_value": "two large projects alone drove ₹20 Cr+ of FY24 revenue", "corrected_value": "Top-10 clients = 76.55% in FY24 (₹15.38 Cr) & 96.41% in H1 FY25 (top-2 clients = 34.92% each = 69.84% in H1 FY25)"},
+      {"field": "PPSL RHP Objects of Issue", "v1_value": "Included 'working capital'", "corrected_value": "₹8.04 Cr equipment/software CapEx + ₹5.00 Cr debt repayment + GCP & issue expenses (NO working capital object)"},
+      {"field": "Exchange Board Naming Consistency", "v1_value": "Mixed: 'NSE Emerge (SME)', 'NSE Emerge SME', 'NSE Emerge (SM)'", "corrected_value": "Standardize to: PFOCUS = 'NSE/BSE Mainboard'; BASILIC/IDENTICAL/PPSL = 'NSE Emerge (SM)'; PHANTOMFX/DIGIKORE = 'NSE Emerge (ST — Trade-to-Trade)'"},
+      {"field": "Crest Animation Ticker in Graveyard", "v1_value": "BSE: CRESTANI", "corrected_value": "NSE: CRESTANI / BSE: 526785"}
+    ]
+  },
+  "crucial_omissions": {
+    "sme_liquidity_and_lot_sizes": {
+      "as_of_date": "2026-12-24 / 2026-12-28",
+      "practical_exit_trap_warning": "Unlike mainboard stocks where you can buy or sell 1 share at any moment, NSE Emerge SME stocks trade ONLY in fixed multi-hundred/multi-thousand share lots. Worse, when an SME micro-cap falls out of favour, daily turnover collapses to ₹1–₹2 Lakh/day (as seen in IDENTICAL and PPSL), meaning even a modest ₹5–₹10 Lakh retail position can take weeks to exit — or become completely trapped on consecutive 5% lower circuits. Additionally, stocks moved into the NSE '-ST' (Surveillance / Trade-to-Trade) segment (PHANTOMFX, DIGIKORE) prohibit intraday trading and require 100% delivery/cash upfront.",
+      "peers": [
+        {
+          "ticker": "PFOCUS",
+          "exchange_board": "NSE / BSE Mainboard",
+          "surveillance_series": "EQ (Normal Mainboard)",
+          "lot_size_shares": 1,
+          "cmp_inr": 250.0,
+          "min_ticket_inr": 250,
+          "daily_liquidity_dec2026": "High — ~7.8M shares/day (~₹195 Cr/day combined NSE+BSE on Dec 24, 2026)",
+          "circuit_band": "20% (Mainboard; subject to exchange review)",
+          "liquidity_risk": "LOW — Institutional-grade exit liquidity."
+        },
+        {
+          "ticker": "BASILIC",
+          "exchange_board": "NSE Emerge",
+          "surveillance_series": "SM (Normal SME Lot)",
+          "lot_size_shares": 300,
+          "cmp_inr": 129.0,
+          "min_ticket_inr": 38700,
+          "daily_liquidity_dec2026": "Low-Moderate SME — 20-day avg ~₹0.26 Cr/day (₹26L/day; 14,100 shares on Dec 24; 83% delivery)",
+          "circuit_band": "5%–20% (SME dynamic / surveillance dependent)",
+          "liquidity_risk": "MODERATE — Liquid enough for small retail lots, but institutional exits move price."
+        },
+        {
+          "ticker": "PHANTOMFX",
+          "exchange_board": "NSE Emerge",
+          "surveillance_series": "ST (Trade-to-Trade Surveillance)",
+          "lot_size_shares": 300,
+          "cmp_inr": 97.8,
+          "min_ticket_inr": 29340,
+          "daily_liquidity_dec2026": "Moderate SME — 20-day avg ~₹0.34 Cr/day (₹34L/day; 9,300 shares on Dec 24; 74% delivery)",
+          "circuit_band": "5% (ST / Trade-to-Trade surveillance typical cap)",
+          "liquidity_risk": "HIGH — T2T settlement + auditor resignation creates severe lower-circuit gap risk."
+        },
+        {
+          "ticker": "DIGIKORE",
+          "exchange_board": "NSE Emerge",
+          "surveillance_series": "ST (Trade-to-Trade Surveillance)",
+          "lot_size_shares": 400,
+          "cmp_inr": 36.4,
+          "min_ticket_inr": 14560,
+          "daily_liquidity_dec2026": "Thin SME — 20-day avg ~₹0.22 Cr/day (₹22L/day; 6,800 shares on Dec 24; 77% delivery; lot adjusted post 1:1 bonus)",
+          "circuit_band": "5%–20% (ST / Trade-to-Trade surveillance)",
+          "liquidity_risk": "HIGH — Thin daily turnover + T2T surveillance + 50% promoter pledge overhang."
+        },
+        {
+          "ticker": "IDENTICAL",
+          "exchange_board": "NSE Emerge",
+          "surveillance_series": "SM (Normal SME Lot)",
+          "lot_size_shares": 2000,
+          "cmp_inr": 12.8,
+          "min_ticket_inr": 25600,
+          "daily_liquidity_dec2026": "EXTREMELY ILLIQUID — 20-day avg ~₹0.02 Cr/day (~₹2 Lakh/day! Only 3 lots / 6,000 shares traded Dec 24; 86% delivery)",
+          "circuit_band": "5%–20% (SME)",
+          "liquidity_risk": "SEVERE EXIT TRAP — Just 3–8 lots trade per day; exiting even ₹5 Lakh can crush price."
+        },
+        {
+          "ticker": "PPSL",
+          "exchange_board": "NSE Emerge",
+          "surveillance_series": "SM (Normal SME Lot)",
+          "lot_size_shares": 3000,
+          "cmp_inr": 2.4,
+          "min_ticket_inr": 7200,
+          "daily_liquidity_dec2026": "EXTREMELY ILLIQUID — 20-day avg ~₹0.01 Cr/day (~₹1 Lakh/day! Only 5 lots / 15,000 shares traded Dec 24; 89% delivery; lot revised from 6,000 to 3,000)",
+          "circuit_band": "5% (Penny/distressed SME)",
+          "liquidity_risk": "SEVERE EXIT TRAP — Virtually zero institutional bids; penny-stock lock-in risk."
+        }
+      ]
+    },
+    "unbilled_wip_and_other_current_assets": {
+      "why_receivables_alone_understate_risk": "In VFX accounting, studios recognize revenue gradually as artists work on shots (percentage-of-completion), long BEFORE the Hollywood/Bollywood producer approves a formal billing milestone. Until an invoice is legally raised, that recognized revenue hides inside 'Work-in-Progress (WIP)', 'Unbilled Revenue', 'Accrued Income', or 'Other Financial / Current Assets' — NOT inside Trade Receivables! Looking only at billed Debtor Days completely misses billions of rupees parked in unbilled assets (for example, Prime Focus's 36-day billed debtor metric hides ₹3,709 Cr of Current Other Financial Assets containing unbilled revenue and content advances, and PhantomFX's ₹166 Cr debtors hides another ₹96.16 Cr of WIP and ₹76.38 Cr of Other Current Assets!).",
+      "peer_breakdown": [
+        {
+          "ticker": "PFOCUS",
+          "as_of": "Sep 2026 (Dec 2026 Pres p. 46)",
+          "trade_receivables_cr": 467.0,
+          "wip_or_unbilled_or_oca_cr": 4132.0,
+          "composition_verified": "Current Other Financial Assets ₹3,709 Cr (explicitly defined as Unbilled Revenue + Advances towards content investments) + Other Current Assets ₹423 Cr. Company-defined Net Working Capital reached ₹3,361 Cr.",
+          "combined_recv_plus_oca_cr": 4599.0,
+          "combined_pct_of_fy26_rev": 98.4,
+          "receivables_aging_and_provision": "Billed receivables low (36d); real cash-collection watch is monetising the ₹3,709 Cr unbilled revenue & Ramayana content advances."
+        },
+        {
+          "ticker": "BASILIC",
+          "as_of": "Sep 2026 BS & Mar 2026 AR Notes 9.3, 11",
+          "trade_receivables_cr": 145.6,
+          "wip_or_unbilled_or_oca_cr": 130.3,
+          "composition_verified": "Other Current Assets ₹130.3 Cr Sep 2026 (Mar 2026 ₹111.9 Cr breakdown: ₹33.9 Cr Accrued Income + ₹25.5 Cr WIP = ₹59.4 Cr unbilled work, plus ₹37.8 Cr prepaid expenses & ₹14.0 Cr govt/tax balances).",
+          "combined_recv_plus_oca_cr": 275.9,
+          "combined_pct_of_fy26_rev": 67.6,
+          "receivables_aging_and_provision": "FY26 AR Note 9.3: 52.6% (₹73.1 Cr) >6 months overdue & 31.3% (₹43.5 Cr) >1 year overdue, vs only ₹0.8 Cr (0.6%) ECL allowance."
+        },
+        {
+          "ticker": "PHANTOMFX",
+          "as_of": "Mar 2026 Audited Consolidated BS (Dec 16, 2026)",
+          "trade_receivables_cr": 165.98,
+          "wip_or_unbilled_or_oca_cr": 172.54,
+          "composition_verified": "Consolidated Work-in-Progress (WIP) ₹96.16 Cr (17.9% of total assets; Standalone WIP ₹45.05 Cr = 11.95% of standalone assets) + Other Current Assets ₹76.38 Cr. WIP surged +₹55.43 Cr in FY26!",
+          "combined_recv_plus_oca_cr": 338.52,
+          "combined_pct_of_fy26_rev": 199.9,
+          "receivables_aging_and_provision": "358 debtor days; FY25 standalone AR showed ₹43.6 Cr unbilled & ₹34.8 Cr >6m overdue; FY26 CF booked ₹1.0 Cr doubtful debt + ₹4.0 Cr doubtful advances provision — still tiny vs ₹338.5 Cr exposure."
+        },
+        {
+          "ticker": "DIGIKORE",
+          "as_of": "Sep 2026 Consolidated BS",
+          "trade_receivables_cr": 72.50,
+          "wip_or_unbilled_or_oca_cr": 33.59,
+          "composition_verified": "Other Current Assets ₹25.89 Cr + Short-Term Loans & Advances ₹7.71 Cr (Inventories ₹0).",
+          "combined_recv_plus_oca_cr": 106.09,
+          "combined_pct_of_fy26_rev": 160.7,
+          "receivables_aging_and_provision": "370 debtor days (receivables alone = 110% of FY26 sales and 132% of TTM sales); funded by ₹60.81 Cr short-term borrowings."
+        },
+        {
+          "ticker": "IDENTICAL",
+          "as_of": "Sep 2026 BS & Mar 2026 AR Notes 15A, 16",
+          "trade_receivables_cr": 18.50,
+          "wip_or_unbilled_or_oca_cr": 6.55,
+          "composition_verified": "Other Current Assets jumped 2.44x in H1 FY27 from ₹2.65 Cr (Mar 26: ₹0.97 Cr creditor advances, ₹0.88 Cr TDS, ₹0.44 Cr rent deposit, ₹0.23 Cr accrued FD interest) to ₹6.47 Cr (Sep 26) + ₹0.09 Cr ST L&A.",
+          "combined_recv_plus_oca_cr": 25.05,
+          "combined_pct_of_fy26_rev": 131.0,
+          "receivables_aging_and_provision": "FY26 AR Note 15A: 53.2% (₹11.79 Cr) >6m overdue & 30.1% (₹6.67 Cr) 1–2 years overdue — ZERO (₹0.00) doubtful-debt provision!"
+        },
+        {
+          "ticker": "PPSL",
+          "as_of": "Sep 2026 BS & Mar 2026 AR Notes 14.1, 16",
+          "trade_receivables_cr": 13.03,
+          "wip_or_unbilled_or_oca_cr": 5.86,
+          "composition_verified": "FY26 AR Note 16 (₹6.20 Cr): ₹4.74 Cr (76.4%) is UNBILLED REVENUE + ₹0.84 Cr creditor advances + ₹0.50 Cr advance tax. Sep 2026 OCA stands at ₹5.86 Cr.",
+          "combined_recv_plus_oca_cr": 18.89,
+          "combined_pct_of_fy26_rev": 92.9,
+          "receivables_aging_and_provision": "FY26 AR Note 14.1: 84.1% (₹11.29 Cr) >6m overdue & 80.4% (₹10.80 Cr) 1–3 YEARS OVERDUE — ZERO (₹0.00) doubtful-debt provision! TTM debtor days = 413d."
+        }
+      ]
+    },
+    "tax_rebate_accounting_explained": {
+      "plain_english_overview": "When a Hollywood studio makes a movie in the UK, Canada, or Australia, local governments refund 25%–39% of eligible local VFX spending to keep high-paying film jobs in their country. Under the UK's enhanced Audio-Visual Expenditure Credit (AVEC, effective April 1, 2025), qualifying UK VFX costs earn a 39% gross credit (~29.25% net cash after 25% UK corporate tax), with the old 80% cap lifted completely for VFX.",
+      "how_it_hits_p_and_l": "Depending on accounting policy (Ind AS / IFRS / UK GAAP) and whether the rebate is claimed by the production SPV or passed through the VFX vendor, tax credits either: (a) reduce Direct Operating Expenses (making EBITDA margin look higher immediately as work is done), OR (b) show up inside 'Other Operating Income' / 'Other Income'. Crucially, the P&L gets the profit boost TODAY while the film is being made.",
+      "how_it_hits_balance_sheet_and_cash_flow": "Governments (UK HMRC, Canada CRA, Quebec SODEC) do NOT wire cash every month! They audit the final film return and pay out 9–18 months AFTER the financial year ends. Until the government cheque clears, the unpaid rebate sits on the Balance Sheet as 'Tax Credit Receivables' / 'Balances with Government Authorities' / 'Other Current Assets', inflating Working Capital and dragging down Cash Flow from Operations (CFO). Many large studios (like DNEG/PFOCUS) borrow short-term 'tax-credit financing' loans from banks against these government IOUs — which inflates Short-Term Debt and Interest Expense even though the counterparty is the UK or Canadian Treasury!",
+      "investor_takeaway": "Always distinguish between 'Good Working Capital' (government-backed UK/Canada tax-credit receivables awaiting HMRC/CRA payout, verifiable in notes) and 'Bad Working Capital' (1-to-2-year-old unpaid invoices from cash-strapped domestic film producers with zero bad-debt provisions)."
+    },
+    "veto_gates_design": {
+      "gate_definitions": {
+        "REVENUE_COLLAPSE": "FY26 YoY revenue < -25% OR latest H1 YoY revenue < -25%",
+        "LOSS_MAKING": "Latest half-year PAT < 0 (note: PFOCUS H1 FY27 total is +₹12 Cr; Q1 loss was one-off IBC settlement) OR TTM PAT < 0",
+        "SEVERE_RECEIVABLES_TRAP": "Debtor days > 300 days (FY26 reported or TTM on latest balance sheet)",
+        "GOVERNANCE_PLEDGE_OR_EXIT": "Promoter pledge > 25% OR genuine 1-yr/qtr promoter open-market stake drop > 10 pts (excluding pure QIP/swap dilution)",
+        "CASH_OR_CFO_CRISIS": "Cash < ₹1 Cr alongside negative PAT/CFO, OR 3-yr cumulative CFO deeply negative alongside ST debt > equity",
+        "AUDIT_DELAY_OR_RESIGNATION": "Audited annual filing delayed > 6 months, statutory auditor resignation over independence/info, OR >25% of group revenue from unaudited foreign subsidiary"
+      },
+      "grade_scale": {
+        "Grade A: Core Quality": "0 veto gates triggered AND forensic score >= 6.0/7 AND clean leverage/pledge/cash conversion",
+        "Grade B: Selective / Valuation-Watch": "0 veto gates triggered, forensic score 5.0–5.5/7, real strengths offset by specific valuation, leverage, or moderate pledge/concentration watch-items",
+        "Grade C: High-Risk Turnaround / Watch-List": "1 veto gate triggered (e.g., severe receivables trap) without acute solvency/audit crisis",
+        "Grade D: Forensic Red-Flag / Avoid": "2+ veto gates triggered OR acute audit-resignation / solvency / mass promoter-exit crisis"
+      },
+      "peer_evaluations": {
+        "PFOCUS": {
+          "vetoes_triggered": [],
+          "veto_count": 0,
+          "revised_7pt_score": 5.5,
+          "v1_score": 5.5,
+          "forensic_grade": "Grade B: Selective / Valuation-Watch",
+          "gate_details": {
+            "REVENUE_COLLAPSE": false,
+            "LOSS_MAKING": false,
+            "SEVERE_RECEIVABLES_TRAP": false,
+            "GOVERNANCE_PLEDGE_OR_EXIT": false,
+            "CASH_OR_CFO_CRISIS": false,
+            "AUDIT_DELAY_OR_RESIGNATION": false
+          },
+          "grade_rationale": "Zero hard vetoes triggered; best cash conversion (73% CFO/EBITDA) and 0% pledge. Held at Grade B (not Grade A) due to 2.45x ex-lease D/E (₹5,173 Cr ex-lease debt), ₹3,709 Cr parked in unbilled revenue/content advances, and rich 86.7x P/E pricing Brahma AI & Ramayana upside."
+        },
+        "BASILIC": {
+          "vetoes_triggered": [],
+          "veto_count": 0,
+          "revised_7pt_score": 5.5,
+          "v1_score": 6.0,
+          "forensic_grade": "Grade B: Selective / Valuation-Watch",
+          "gate_details": {
+            "REVENUE_COLLAPSE": false,
+            "LOSS_MAKING": false,
+            "SEVERE_RECEIVABLES_TRAP": false,
+            "GOVERNANCE_PLEDGE_OR_EXIT": false,
+            "CASH_OR_CFO_CRISIS": false,
+            "AUDIT_DELAY_OR_RESIGNATION": false
+          },
+          "grade_rationale": "Zero hard vetoes triggered, making BASILIC the highest-quality SME peer at 8.09x P/E & 0.91x P/B. HOWEVER, revised down from v1's 6.0/7 to 5.5/7 and held at Grade B (not Grade A) because of 21.47% promoter pledge (Sundaram Yogalakshmi's 30L shares pledged to HDFC Bank — just under the 25% hard veto!), H1 FY27 PAT drop (-47.5%), 52.6% of receivables >6m overdue, 66% top-5 concentration, and ₹53.2 Cr of its ₹65.3 Cr cash being unutilised IPO/QIP funds."
+        },
+        "IDENTICAL": {
+          "vetoes_triggered": ["SEVERE_RECEIVABLES_TRAP"],
+          "veto_count": 1,
+          "revised_7pt_score": 4.0,
+          "v1_score": 4.0,
+          "forensic_grade": "Grade C: High-Risk Turnaround / Watch-List",
+          "gate_details": {
+            "REVENUE_COLLAPSE": false,
+            "LOSS_MAKING": false,
+            "SEVERE_RECEIVABLES_TRAP": true,
+            "GOVERNANCE_PLEDGE_OR_EXIT": false,
+            "CASH_OR_CFO_CRISIS": false,
+            "AUDIT_DELAY_OR_RESIGNATION": false
+          },
+          "grade_rationale": "Triggers SEVERE_RECEIVABLES_TRAP (423 debtor days; 53.2% >6m & 30.1% 1–2yr overdue with zero provision). Near-trigger on REVENUE_COLLAPSE (-24.96% FY26) and LOSS_MAKING (ex-FD-interest core PAT is just ₹0.10 Cr TTM). Saved from Grade D only by 0% pledge, steady 63.74% promoter holding, and ₹9.18 Cr Cash+Bank FDs (though ₹8.53 Cr is ring-fenced IPO money). Severe ₹2L/day SME exit trap."
+        },
+        "PHANTOMFX": {
+          "vetoes_triggered": ["SEVERE_RECEIVABLES_TRAP", "GOVERNANCE_PLEDGE_OR_EXIT", "AUDIT_DELAY_OR_RESIGNATION"],
+          "veto_count": 3,
+          "revised_7pt_score": 2.5,
+          "v1_score": 3.5,
+          "forensic_grade": "Grade D: Forensic Red-Flag / Avoid",
+          "gate_details": {
+            "REVENUE_COLLAPSE": false,
+            "LOSS_MAKING": false,
+            "SEVERE_RECEIVABLES_TRAP": true,
+            "GOVERNANCE_PLEDGE_OR_EXIT": true,
+            "CASH_OR_CFO_CRISIS": false,
+            "AUDIT_DELAY_OR_RESIGNATION": true
+          },
+          "grade_rationale": "DOWNGRADED HARD vs v1: Triggers 3 veto gates — (1) AUDIT_DELAY_OR_RESIGNATION (8.5-month delayed FY26 audit; statutory auditor L.U. Krishnan & Co. resigned Dec 3 citing interference with independence; 29.7% UK sub unaudited; AS-11 omitted), (2) GOVERNANCE_PLEDGE_OR_EXIT (57.37% promoter pledge), (3) SEVERE_RECEIVABLES_TRAP (358d debtors + ₹96.16 Cr WIP + ₹76.38 Cr OCA = 200% of sales). Also near-trigger on CASH_OR_CFO_CRISIS (₹0.65 Cr unrestricted cash, -₹38.7 Cr standalone CFO, $3M Tippett obligation due Dec 31, 2026). Uninvestable until clean H1 FY27 audit, pledge reduction, and real cash collection."
+        },
+        "DIGIKORE": {
+          "vetoes_triggered": ["REVENUE_COLLAPSE", "SEVERE_RECEIVABLES_TRAP", "GOVERNANCE_PLEDGE_OR_EXIT", "CASH_OR_CFO_CRISIS", "AUDIT_DELAY_OR_RESIGNATION"],
+          "veto_count": 5,
+          "revised_7pt_score": 1.5,
+          "v1_score": 1.5,
+          "forensic_grade": "Grade D: Forensic Red-Flag / Avoid",
+          "gate_details": {
+            "REVENUE_COLLAPSE": true,
+            "LOSS_MAKING": false,
+            "SEVERE_RECEIVABLES_TRAP": true,
+            "GOVERNANCE_PLEDGE_OR_EXIT": true,
+            "CASH_OR_CFO_CRISIS": true,
+            "AUDIT_DELAY_OR_RESIGNATION": true
+          },
+          "grade_rationale": "Triggers 5 veto gates: H1 FY27 revenue dropped -32.3% YoY; 370 debtor days; 50.09% pledge + genuine -17.25 pts YoY promoter selling; ₹0.11 Cr cash + -₹45.8 Cr 3-yr CFO + ST debt ₹60.8 Cr > equity ₹48.7 Cr; plus 41.2% of FY26 revenue came from unaudited Canadian subsidiary Effets Visual Digikore (alongside delayed CFO resignation disclosure). Pure high-risk lottery ticket on Kingdom Games."
+        },
+        "PPSL": {
+          "vetoes_triggered": ["REVENUE_COLLAPSE", "LOSS_MAKING", "SEVERE_RECEIVABLES_TRAP", "GOVERNANCE_PLEDGE_OR_EXIT", "CASH_OR_CFO_CRISIS"],
+          "veto_count": 5,
+          "revised_7pt_score": 1.5,
+          "v1_score": 3.5,
+          "forensic_grade": "Grade D: Forensic Red-Flag / Avoid",
+          "gate_details": {
+            "REVENUE_COLLAPSE": true,
+            "LOSS_MAKING": true,
+            "SEVERE_RECEIVABLES_TRAP": true,
+            "GOVERNANCE_PLEDGE_OR_EXIT": true,
+            "CASH_OR_CFO_CRISIS": true,
+            "AUDIT_DELAY_OR_RESIGNATION": false
+          },
+          "grade_rationale": "DOWNGRADED HARD vs v1 (v1's checklist absurdly gave PPSL 3.5/7 — same as PhantomFX — because FY26 CFO/EBITDA looked 119% on shrinking sales and FY26 debtor days were 241d!). Triggers 5 veto gates: -45.2% FY26 / -72.8% H1 FY27 revenue crash; -₹3.61 Cr H1 / -₹3.01 Cr TTM loss; 413d TTM debtor days with 80.4% of receivables 1–3 yrs overdue & ZERO provision; Apr 21, 2026 mass board/CFO exodus + Chandgotia promoters dumping 100% of unlocked shares (-14.33 pts); only ₹0.03 Cr cash left; plus ₹1.92 Cr Residential Bungalow on books and ₹1L/day liquidity."
+        }
+      }
+    }
+  },
+  "simplicity_rewrites": {
+    "everyday_analogy": "Think of a VFX studio like a custom luxury house builder working on a fixed-price contract for a famously picky billionaire client. You have to pay hundreds of skilled architects and carpenters their full monthly salaries upfront (50%+ of your revenue), rent a high-security workshop, and buy expensive software licenses before a single rupee comes in. Halfway through construction, the billionaire film director walks in and says, 'Actually, make that dragon look slightly sadder — and redo the whole sunset!' You eat the extra artist hours out of your own margin. Even after you finish the house, the client doesn't pay until the movie's milestone is signed off — often 4 to 12 months later. That is why a VFX studio can proudly report big 'accounting profits' on paper while its bank account is empty and it is desperately borrowing short-term loans just to make payroll.",
+    "glossary_60s": [
+      {
+        "term": "Debtor Days",
+        "plain_english": "How many days, on average, a studio waits to collect cash after billing its clients.",
+        "healthy_threshold": "< 120–150 days (Global Tier-1: < 60 days)",
+        "danger_threshold": "> 250–300 days (means clients are stalling or bills may never be paid)"
+      },
+      {
+        "term": "CFO / EBITDA",
+        "plain_english": "What percentage of reported operating profit actually turned into real cash in the bank.",
+        "healthy_threshold": ">= 60–70% over a 3-year cycle",
+        "danger_threshold": "< 30% or negative (paper profits that never become cash)"
+      },
+      {
+        "term": "Ex-Lease Debt vs Lease Liabilities",
+        "plain_english": "Real bank loans you must repay with interest (Ex-Lease Debt) separated from future office rent contracts required on the balance sheet by accounting rules (Lease Liabilities).",
+        "healthy_threshold": "Ex-Lease Debt/Equity <= 0.5x–0.75x",
+        "danger_threshold": "Ex-Lease Debt/Equity > 1.25x, or Short-Term Debt > Net Worth"
+      },
+      {
+        "term": "Working Capital Days",
+        "plain_english": "How many days of sales are tied up funding unpaid client bills and unfinished work before cash comes back in.",
+        "healthy_threshold": "< 90–120 days (or negative via customer advances)",
+        "danger_threshold": "> 180–200 days (forces constant borrowing or share dilution)"
+      },
+      {
+        "term": "Unbilled Revenue / WIP",
+        "plain_english": "Work the artists have already done — and counted as revenue — that hasn't even been officially invoiced to the client yet. Often hides inside 'Other Current Assets' or 'Inventories'.",
+        "healthy_threshold": "< 20–25% of annual sales, converting quickly into invoices",
+        "danger_threshold": "> 40–50% of annual sales or growing faster than sales (red flag for aggressive accounting)"
+      },
+      {
+        "term": "Tax-Rebate Credits (UK AVEC / Canada)",
+        "plain_english": "Government cash refunds (up to 39% gross / ~29.25% net in the UK) paid to film/VFX projects done locally. Boosts profits immediately, but HMRC/CRA cash arrives 9–18 months later.",
+        "healthy_threshold": "Clearly disclosed government receivables backed by UK/Canada/Australia filings",
+        "danger_threshold": "Used as a vague excuse for 350+ day receivables at studios with little UK/Canada presence"
+      },
+      {
+        "term": "Promoter Pledge %",
+        "plain_english": "The share of the founders' own stock locked up as loan collateral with lenders. If the share price crashes, lenders can force-sell those shares into the open market.",
+        "healthy_threshold": "0%–5% (ideally 0%)",
+        "danger_threshold": "> 25% (extreme margin-call and forced-dumping risk above 50%)"
+      },
+      {
+        "term": "SME Lot Size & Liquidity",
+        "plain_english": "NSE Emerge SME stocks can ONLY be bought or sold in fixed multi-share bundles (300 to 3,000 shares). Thin daily volume can trap investors unable to exit when bad news hits.",
+        "healthy_threshold": "Mainboard 1-share trading, or SME daily turnover > ₹1 Cr+",
+        "danger_threshold": "Daily turnover < ₹10 Lakh (IDENTICAL ₹2L/day, PPSL ₹1L/day = severe exit trap) or '-ST' Trade-to-Trade lock"
+      }
+    ],
+    "plain_english_bottom_line": {
+      "PFOCUS": "Prime Focus (via 8-Oscar-winner DNEG) is the undisputed global heavyweight of Indian VFX, earning 94% of its ₹4,676 Cr revenue internationally and generating real operating cash (₹1,024 Cr in FY26). The underlying VFX engine is healthy and rebounding cleanly now that the ₹408 Cr Reliance Alpha legal overhang is settled, with exciting upside from Brahma AI ($2B valuation) and Ramayana. The catch: it carries ₹5,173 Cr of ex-lease debt (Brahma AI's $150M Multiples cash stays inside Brahma AI, NOT parent debt paydown), parks ₹3,709 Cr in unbilled revenue/content advances, and trades at a steep 86.7x P/E that already prices in perfection.",
+      "BASILIC": "Basilic Fly Studio is the best-positioned SME VFX play: buying 70% of London/Paris studio One of Us turned it into a ₹408 Cr export powerhouse serving Netflix, Disney+, and Warner Bros. at a modest 8.1x P/E and 0.91x book value. The business is growing and opening a 150-seat Bengaluru hub in Jan 2027 to bring high-end work offshore. The catch: H1 FY27 profits nearly halved (-47.5%) on higher depreciation and UK costs, co-promoter Sundaram Yogalakshmi has pledged 21.47% of total promoter shares to HDFC Bank for a company loan, ₹53.2 Cr of its ₹65.3 Cr cash is ring-fenced IPO/QIP money, and 52.6% of receivables are over 6 months old.",
+      "PHANTOMFX": "PhantomFX went on a bold Western shopping spree — buying 80% of Hollywood icon Tippett Studio plus 100% of UK's Milk VFX and Lola Post Production — to win global contracts and build a ₹201 Cr order book. On paper it looks dirt cheap at 0.64x book value. The catch is an acute governance and audit alarm: its statutory auditor (the exact same Chennai firm that audits Basilic cleanly) resigned on Dec 3, 2026 alleging interference with its independence; a replacement auditor signed off the 8.5-month-delayed FY26 accounts in 7 days with 30% UK revenue unaudited; 57.4% of promoter shares are pledged; combined WIP + debtors + other current assets equal 200% of annual sales; and unrestricted cash is just ₹0.65 Cr ahead of a $3M Tippett payment due Dec 31, 2026.",
+      "DIGIKORE": "Digikore is a Pune-based Hollywood VFX studio trying to break out of the service-vendor grind by launching its own AI-animated movie franchise (Kingdom Games, targeted July 2027). While FY26 revenues rebounded 83%, H1 FY27 sales dropped back -32% and profit plunged -83% as interest costs ate into margins. The catch is severe balance-sheet stress: it burned ₹45.8 Cr of operating cash over FY24–FY26, holds just ₹11 Lakhs of cash against ₹60.8 Cr of short-term debt, waits 370 days for client payments, had 41% of FY26 revenue from an unaudited Canadian subsidiary, and saw promoters pledge 50.1% while selling 17.25% of the company over the past year.",
+      "IDENTICAL": "Identical Brains is a small Mumbai VFX boutique working mainly for Bollywood films and Indian OTT shows using just 18 permanent staff and freelance contractors. Unlike peers, it has almost no debt and sits on ₹9.18 Cr of cash plus bank fixed deposits (nearly half its ₹18 Cr market cap, though ₹8.53 Cr is unspent IPO cash). The catch: core business is shrinking (-25% in FY26), operating margins plunged from 38% to under 10%, 86% of its trailing profit is just bank FD interest, customers take 423 days to pay (30% overdue 1–2 years with zero bad-debt provision), and the stock trades only ₹2 Lakh a day — a textbook SME liquidity trap.",
+      "PPSL": "Picturepost Studios is a Mumbai post-production house earning 85% of its revenue from TV and digital ads — the exact corner of VFX getting hit hardest by generative AI and ad-budget cuts. The business is in free fall: sales plunged -45% in FY26 and crashed -73% in H1 FY27 into heavy losses, leaving just ₹3.2 Lakhs of cash in the bank. The catch gets worse: 80.4% of its customer bills are 1–3 years overdue with zero write-off provision, ₹1.92 Cr sits in a 'Residential Bungalow', five directors/KMPs resigned together on April 21, 2026, and the Chandgotia promoter family immediately dumped 100% of their unlocked shares (-14.3% of the company) into the open market."
+    },
+    "v1_formatting_defects": {
+      "defects_catalog": [
+        {"location": "vfx_investment_case_report.md L42", "defect": "Raw Python list repr leak: \"- **India AVGC / VFX — Sources**: [\"FICCI-EY 2026 Report ('Stories, Scale and Impact')\", 'IBEF']\" caused by build_vfx_case_clean.py iterating over dict values without joining lists."},
+        {"location": "vfx_investment_case_report.md L52–L54", "defect": "Completely EMPTY 3rd column ('Margin & Skill Profile') in '3-Stage Film Pipeline' table (renders '|  |') because industry_primer.json pipeline_stages objects only had 'stage' and 'activities' keys."},
+        {"location": "vfx_investment_case_report.md L104–L108", "defect": "Awkward auto-dumped dict-string bullets ('**Cost Item**: ... — **Percentage Range**: ... — **Nature**: ...') instead of a clean Markdown table."},
+        {"location": "vfx_investment_case_report.md L116–L122", "defect": "Bare KPI bullet labels ('- Revenue per Employee', '- Studio Seat Utilization %') with ZERO explanations or healthy/red-flag thresholds."},
+        {"location": "vfx_investment_case_report.md L128–L131", "defect": "Completely EMPTY 4th column ('Notes / Strategic Reality') in 'Generative AI Impact Matrix' table (renders '|  |') because JSON objects lacked a 4th field."},
+        {"location": "vfx_investment_case_report.md L23, L194–L196, L208, L642", "defect": "Negative rupee formatting glitch: '₹-3.01', '₹-7.93', '₹-2.24', '₹-3.61', '₹-0.25' instead of '-₹3.01 Cr' because fmt_cr() puts '₹' before the minus sign."},
+        {"location": "vfx_investment_case_report.md L18–L23, L178–L220, L229–L230", "defect": "Systematic omission of 'Cr' unit suffix in fmt_cr() inside body bullets and Table B/C/D cells (e.g., 'MCap ₹19,469', 'Total Borrowings ₹5,941', 'Issue Size ₹115.0') mixing ₹/share CMP and ₹ Cr values with identical formatting."},
+        {"location": "vfx_investment_case_report.md L154", "defect": "Technicolor Feb 2025 bankruptcy listed solely under Industry 'Threats' instead of clearly framing both its market-share vacuum Opportunity and fixed-bid leverage Threat."},
+        {"location": "scripts/build_vfx_case_clean.py L103–L110, L162–L167, L461–L507, L960–L971", "defect": "Hardcoded drift: Executive Summary, ARCHETYPES, Bull/Bear case, Exit Triggers, and HTML dashboard Verdict tab all hardcode stale numbers ('nearly 600 percentage points', '-78.7% DIGIKORE', '0% pledge BASILIC', '₹0 cash DIGIKORE', 'Lola VFX', '₹31 Cr TTM PAT PHANTOMFX') instead of deriving dynamically from audited data."}
+      ],
+      "pipeline_stages_fixed": [
+        {
+          "stage": "Pre-Production",
+          "activities": "Concept art, storyboarding, Pre-visualization (Pre-vis) & Tech-vis, virtual location scouting, and LED volume / Unreal Engine blocking.",
+          "margin_and_skill_profile": "High skill, advisory-led (25%–35% margins, often Time & Materials); small senior supervisor teams; low headcount risk and high client stickiness."
+        },
+        {
+          "stage": "Production (On-Set)",
+          "activities": "On-set VFX supervision, camera/lens metadata capture, LiDAR set scanning, photogrammetry, and motion/performance capture (Mocap).",
+          "margin_and_skill_profile": "High strategic moat (locks in lead-vendor status for post-production); requires senior Western/global supervisors physically on set in London, LA, Vancouver, or Mumbai."
+        },
+        {
+          "stage": "Post-Production (VFX Execution & Finishing)",
+          "activities": "Prep (roto, paint, wire removal), matchmove/tracking, 3D asset modeling & rigging, creature animation, FX simulations (fire/water/destruction), lighting, final compositing, and Digital Intermediate (DI) color grading.",
+          "margin_and_skill_profile": "Bifurcated economics: Tier-1 hero creatures/FX earn 20%–30% EBITDA via scale & tax credits, while Tier-3 prep/roto and ad-post face 10%–18% margins, fixed-bid overrun risk, and rapid GenAI deflation."
+        }
+      ],
+      "cost_breakdown_fixed": [
+        {
+          "item": "Artist & Creative Payroll",
+          "pct_range": "45% – 65%",
+          "behavior": "Semi-fixed (sticky during slowdowns)",
+          "plain_english": "Monthly salaries of animators, compositors, and supervisors — the #1 cost that turns profits into losses if Hollywood shoots pause."
+        },
+        {
+          "item": "Subcontracting & Freelance Buffer",
+          "pct_range": "8% – 15%",
+          "behavior": "Variable (flexes with project load)",
+          "plain_english": "Outside artists and smaller studios hired during crunch weeks (heavy at asset-light shops like Identical Brains, where subcontracting is ~60% of revenue!)."
+        },
+        {
+          "item": "Software Licenses, GPUs & Cloud Rendering",
+          "pct_range": "10% – 18%",
+          "behavior": "Semi-fixed / CapEx-heavy (depreciation)",
+          "plain_english": "Expensive per-seat licenses (Nuke, Maya, Houdini), render farms, storage servers, and AWS/cloud compute bills."
+        },
+        {
+          "item": "Studio Leases & TPN Security Compliance",
+          "pct_range": "7% – 12%",
+          "behavior": "Fixed (lease liabilities under Ind AS 116)",
+          "plain_english": "Air-gapped networks, biometric studio floors, and prime London/Vancouver/Mumbai/Bengaluru offices required to pass Hollywood MPA security audits."
+        },
+        {
+          "item": "Working Capital & Interest Drag",
+          "pct_range": "5% – 10%",
+          "behavior": "Spikes when receivables stretch",
+          "plain_english": "Interest paid on bank credit lines used to keep paying staff while waiting 4–12 months for clients or tax authorities to pay up."
+        }
+      ],
+      "key_investor_kpis_fixed": [
+        {
+          "kpi": "Debtor Days + Unbilled WIP (% of Sales)",
+          "plain_english": "Total money stuck in unpaid customer invoices plus unfinished work already counted as revenue.",
+          "healthy": "Debtor days < 150d; combined Receivables + Unbilled/OCA < 75% of annual sales",
+          "red_flag": "Debtor days > 300d, >30% overdue >1 yr with zero provision, or combined Recv+WIP > 120% of sales"
+        },
+        {
+          "kpi": "CFO / EBITDA Conversion %",
+          "plain_english": "Share of reported operating profit that actually arrives as cash in the bank.",
+          "healthy": ">= 60% average over 3 years",
+          "red_flag": "< 30% or negative for 2+ consecutive years (PHANTOMFX standalone, DIGIKORE, IDENTICAL)"
+        },
+        {
+          "kpi": "Unrestricted Cash vs Short-Term Debt",
+          "plain_english": "Free cash (excluding unspent IPO/QIP escrow money) compared to bank loans maturing within 12 months.",
+          "healthy": "Unrestricted cash covers >= 3 months of payroll; ST Debt << Equity",
+          "red_flag": "Unrestricted cash < ₹1 Cr (DIGIKORE, PPSL, PHANTOMFX, IDENTICAL) or ST Debt > Net Worth"
+        },
+        {
+          "kpi": "Operating Margin (OPM %) Stability",
+          "plain_english": "How much operating profit remains from every ₹100 of sales after artist salaries and studio costs.",
+          "healthy": "Stable 20%–30% across cycles without relying on WIP inventory build-up",
+          "red_flag": "Post-IPO collapse from 35–45% to <15%, or margins propped up by negative WIP inventory change"
+        },
+        {
+          "kpi": "Order Book & Western-Storefront Mix",
+          "plain_english": "Confirmed signed contracts (not vague bid pipelines) backed by UK/US/Canada client relationships.",
+          "healthy": "Confirmed order book >= 0.5x–1.0x annual revenue from diversified Tier-1 studios",
+          "red_flag": "No disclosed order book, >70% reliance on 2–5 domestic clients, or heavy TV-ad skew"
+        },
+        {
+          "kpi": "Promoter Pledge & Insider Alignment",
+          "plain_english": "Whether founders keep their shares unpledged and stay invested alongside minority shareholders.",
+          "healthy": "0%–5% pledge, stable holding, clean Big-4 / reputable statutory auditor",
+          "red_flag": "Pledge > 25% (PHANTOMFX 57.4%, DIGIKORE 50.1%), open-market promoter dumping, or auditor resignation"
+        }
+      ],
+      "genai_impact_matrix_fixed": [
+        {
+          "pipeline_tier": "Tier 3: Commoditized Prep & Commercial Ad Post (Roto, Paint, Wire Removal, 30-sec TV Spots)",
+          "genai_disruption_risk": "Extreme / Structural Threat",
+          "margin_impact": "Severe deflation — AI roto/cleanup and generative video tools cut manual artist hours by 30%–65% and shrink ad-agency post budgets.",
+          "strategic_reality": "Direct hit to domestic ad-skewed shops like PPSL (84.7% commercials; H1 FY27 sales -73%!) and subcontract-heavy domestic boutiques like IDENTICAL unless they move up-market."
+        },
+        {
+          "pipeline_tier": "Tier 2: Mid-Complexity Episodic Streaming VFX & Digital Environments",
+          "genai_disruption_risk": "Moderate (Net Neutral to Mildly Positive for Fast Adopters)",
+          "margin_impact": "Mixed — speeds up shot turnaround on fixed-bid work, but Hollywood/OTT clients demand lower per-shot pricing during bidding.",
+          "strategic_reality": "BASILIC (deploying ComfyUI/USD pipelines with One of Us) and DIGIKORE must use AI to compress India execution hours faster than clients compress billing rates."
+        },
+        {
+          "pipeline_tier": "Tier 1: Hero Theatrical Creatures, Complex FX Simulations & Director-Iterated Tentpoles",
+          "genai_disruption_risk": "Low / Complementary",
+          "margin_impact": "Margin-accretive — proprietary neural tools accelerate simulation and look-dev while preserving bespoke director-controlled creative moats.",
+          "strategic_reality": "PFOCUS (DNEG, 8 Oscars) and Western storefronts (One of Us, Tippett, Milk) benefit from higher visual ambition in tentpoles (Dune 3, Ramayana) where generic AI video cannot meet frame-accurate director notes."
+        },
+        {
+          "pipeline_tier": "Tier 0: Proprietary Enterprise AI Platforms & Owned IP Co-Production",
+          "genai_disruption_risk": "Strategic Advantage / Value Creator",
+          "margin_impact": "Transforms linear labor-hour service revenue into high-margin software licensing or box-office/IP equity upside.",
+          "strategic_reality": "PFOCUS is the only proven Tier-0 scale player (Brahma AI valued at $2B in Multiples' $150M round + Ramayana co-production); DIGIKORE's AI-animated 'Kingdom Games' (Jul 2027) is an unproven, capital-constrained speculative bet."
+        }
+      ]
+    },
+    "corporate_events_2025_2026": {
+      "PFOCUS": [
+        "Jun–Nov 2025: 1.33 Cr ESOP shares allotted @ ₹52/sh; Sep 17 & 23, 2025: 46.27 Cr preferential shares allotted @ ₹120/sh (₹5,552 Cr), lifting DNEG stake to 88.28% and equity capital ₹30 Cr -> ₹78 Cr (2.6x dilution).",
+        "May–Jul 2026: NCLT admitted Reliance Alpha Services (RASPL) ₹353.79 Cr IBC plea (May 6); NCLAT stayed CIRP upon ₹353.79 Cr deposit (May 12/20); settled amicably for ₹408 Cr in July 2026, booking ₹71 Cr gross (₹67 Cr net) H1 FY27 exceptional hit and explaining cash drop ₹688 -> ₹158 Cr.",
+        "Sep 4 & 30, 2026: Board & 29th AGM approved ₹3,000 Cr QIP/fundraise enabling resolution.",
+        "Sep 23 & Dec 23/24, 2026: Brahma AI $150M Multiples-led round at $2B valuation — $65M Tranche 1 closed Dec 23 ($35.33M BHL + $29.67M Brahma India); unconditional $85M Tranche 2 due Jan 31, 2027. PFL voting rights capped at 24.99% (~65.67% economic interest; associate deconsolidation Dec 14, 2026).",
+        "Dec 12 & 17, 2026: Board approved 3:1 Bonus Issue (Record date TBD; credit by Feb 11, 2027), 5x authorised capital hike (₹100 -> ₹500 Cr), and intra-group sale of DNEG Vancouver to DNEG Montreal up to GBP 80M — all slated for Jan 8, 2027 EOGM."
+      ],
+      "BASILIC": [
+        "Jul 2024 – Sep 2026: Retained 70% majority stake in UK/Paris VFX house One of Us Ltd (NCI ₹12.1 Cr on Sep 2026 BS), driving 4x revenue expansion (₹103 Cr FY24 -> ₹408 Cr FY26).",
+        "Sep 19, 2025: Raised ₹85.0 Cr via QIP (20.25L shares @ ₹419.72/sh), taking equity capital ₹23.24 -> ₹25.27 Cr and diluting promoters 59.90% -> 55.32%.",
+        "Dec 2025 – Sep 2026: Co-promoter Sundaram Yogalakshmi's pledge rose to 30,00,000 shares (21.47% of total promoter holding) securing HDFC Bank corporate term loan.",
+        "Sep 29 & Nov 5, 2026: Varied IPO objects to open a 150-seat Bengaluru creative hub in Jan 2027 (replacing Hyderabad/Salem); H1 FY27 revenue rose +11.4% but PAT fell -47.5% on doubled D&A and UK cost mix; ₹53.2 Cr IPO/QIP funds unutilised.",
+        "Dec 3 & Dec 24, 2026: Won ~₹11 Cr Warner Bros VFX mandate (delivery FY27); NSE sought Reg 33 clarification on Sep 2026 results on Dec 24."
+      ],
+      "PHANTOMFX": [
+        "Jul 15, 2025: Raised ₹59.99 Cr via QIP (23.44L shares @ ₹256/sh); ₹29.50 Cr CapEx portion still unutilised as of Mar 31, 2026. SEBI issued administrative warning on QIP allotment norms (May 26, 2026).",
+        "Jul–Nov 2025: Acquired 100% of UK's Milk VFX & sister studio Lola Post Production ($1.63M upfront + $8.57M over 365 days) alongside 80% of Tippett Studio ($3M preference share obligation due Dec 31, 2026), uniting them under Phantom Media Group (Nov 5, 2025).",
+        "Apr 17 & May 14, 2026: Zee Entertainment (ZEEL) announced up to ₹115.7–116 Cr strategic investment via CCDs (up to 24.95% diluted stake; ₹53 Cr earmarked for Milk/Tippett); EGM approved May 14, 2026.",
+        "May–Dec 2026: Repeatedly delayed FY26 audited results (fined by NSE; Independent Director resigned Jun 10). On Dec 3, 2026, statutory auditor L.U. Krishnan & Co. resigned citing inadequate info, draft report rejection & interference with independence.",
+        "Dec 9 & Dec 16/17, 2026: Appointed D G M S & Co. (Jamnagar), who signed off delayed FY26 audited results 7 days later (Rev ₹169.34 Cr, PAT ₹21.67 Cr, WIP ₹96.16 Cr, 29.7% UK sub unaudited, AS-11 omitted); 10th AGM on Dec 30, 2026; H1 FY27 still unfiled."
+      ],
+      "DIGIKORE": [
+        "Oct 24, 2025: Executed 1:1 Bonus Issue (63,32,800 bonus shares; equity capital ₹6.33 -> ₹12.67 Cr). Announced ₹35–45 Cr QIP + ₹20 Cr promoter warrants in Oct/Nov 2025 — NEVER COMPLETED.",
+        "Feb–Sep 2026: Launched 'Project Abhimanyu' balance-sheet plan; corporate promoter Shree MPJ Cement Works LLP sold heavily in open market (promoters cut -17.25 pts YoY to 49.50% with 50.09% pledged).",
+        "May–Oct 2026: CFO Rakesh Nikalje resigned May 1 (Veerappa Bendigeri appointed May 5; formal Reg 30 filing delayed to Oct 26); FY26 results (May 27) consolidated ₹27.2 Cr (41.2%) unaudited Canadian subsidiary revenue; Secretarial Auditor resigned Sep 2026.",
+        "Jun 25 / Nov 3 & Sep 7, 2026: Promoter loan conversion originally announced at 14.16L shares (₹11 Cr) was revised Nov 3 to 5,14,800 shares @ ₹77.70 (₹4.00 Cr); board proposed another ₹9 Cr promoter loan conversion on Sep 7.",
+        "Jun 30 & Dec 6, 2026: Signed China distributor for AI-animated feature 'Kingdom Games', targeting July 2027 global release across 30+ countries; H1 FY27 sales fell -32.3% YoY and PAT plunged -83.5% to ₹1.01 Cr."
+      ],
+      "IDENTICAL": [
+        "Dec 26, 2024: Listed on NSE Emerge (₹19.95 Cr fresh issue @ ₹54; listed ₹95). By Sep 30, 2026, only 57.2% (₹11.42 Cr) utilized; ₹8.53 Cr remains unutilised and parked in >12-month bank FDs (₹7.96 Cr Investments).",
+        "FY26 & H1 FY27: Revenue fell -25.0% in FY26 (₹25.48 -> ₹19.12 Cr) and -13.1% YoY in H1 FY27 (₹8.26 Cr); OPM compressed from 37.9% (FY24) to 9.85% TTM; 86% of TTM PAT (₹0.60 Cr of ₹0.70 Cr) came from bank FD interest.",
+        "Mar–Sep 2026: Debtor days hit 423d (30.1% / ₹6.67 Cr overdue 1–2 yrs with zero provision); Other Current Assets jumped 2.44x in H1 FY27 to ₹6.47 Cr.",
+        "Nov 24 & Dec 2–18, 2026: Company Secretary Suvarna Katke resigned Nov 23; NSE sought Reg 33 clarification Dec 2, replied Dec 18 with auditor IPO utilization certificate."
+      ],
+      "PPSL": [
+        "Aug 9, 2024: Listed on NSE Emerge (₹18.72 Cr fresh issue @ ₹24; listed ₹30); IPO funds (CapEx ₹8.04 Cr, debt repayment ₹5.00 Cr, GCP) certified fully utilized by Nov 2026.",
+        "Apr 18–21, 2026: MASS BOARD & KMP EXODUS — CS Abhishek Sharma resigned Apr 18, followed on Apr 21 by simultaneous resignations of CFO Pooja Chandgothia, Promoters Shailendra & Deepa Chandgotia, and Independent Directors Anirudh Ruia & Suraj Sharma.",
+        "Jun 22 – Jul 15, 2026: Departing promoters Shailendra & Deepa Chandgotia dumped 42,00,000 shares (-14.33% of company = 100% of their unlocked shares!) in open market at ₹2.39–₹4.47/sh, dropping promoter stake 68.39% -> 54.06%.",
+        "Nov 14 – Dec 16, 2026: H1 FY27 sales crashed -72.8% YoY to ₹3.30 Cr (-₹3.61 Cr loss, ₹0.03 Cr cash left); dissolved dormant UK subsidiary; appointed Divay Dhamija as Executive Director (Dec 1); NSE sought Reg 33 clarification Dec 16."
+      ]
+    },
+    "executive_summary_v2": "Investing in Indian listed VFX is NOT a rising-tide sector bet — it is a strict forensic survival screen. Across the 6 active pure-play listed studios, post-IPO returns diverge by **589.5 percentage points**: from **+499.5%** (Prime Focus, split-adjusted since 2006) and **+33.0%** (Basilic Fly Studio) down to **-57.4%** (Digikore, adjusted for its Oct 2025 1:1 bonus), **-76.3%** (Identical Brains), and **-90.0%** (Picturepost Studios). After auditing every primary FY26 annual report, H1 FY27 filing, auditor resignation letter, and SME liquidity schedule, **zero peers currently qualify for an unblemished 'Grade A' rating**: only **two** studios (**`PFOCUS`** and **`BASILIC`**) clear our 6 deterministic forensic veto gates to earn **Grade B (Selective / Valuation-Watch)**, while **`IDENTICAL`** sits at **Grade C (Watch-List / Receivables & Liquidity Trap)** and **three** peers (**`PHANTOMFX`**, **`DIGIKORE`**, **`PPSL`**) trip 3–5 severe red-flag vetoes (**Grade D: Forensic Red-Flag / Avoid**).",
+    "verdict_summary": "Only two of India's six listed VFX stocks are structurally investable today — and both demand discipline. Prime Focus (PFOCUS, Grade B, 5.5/7) offers unmatched global scale (8 Oscars, $682M order book, ₹1,024 Cr FY26 CFO, mainboard liquidity) plus Brahma AI & Ramayana optionality, but trades at 86.7x P/E with ₹5,173 Cr ex-lease debt and ₹3,709 Cr in unbilled/content assets. Basilic Fly Studio (BASILIC, Grade B, 5.5/7) offers the cleanest SME risk-reward at 8.1x P/E & 0.91x P/B via its 70%-owned One of Us UK/Paris storefront, provided investors track its newly uncovered 21.47% corporate-loan promoter pledge, H1 FY27 margin dip, and receivable aging. Avoid PHANTOMFX (Dec 2026 auditor resignation + 57.4% pledge + 200%-of-sales working capital), DIGIKORE (5 veto gates + ₹11L cash vs ₹60.8 Cr ST debt), and PPSL (73% revenue crash + mass Apr 2026 board exodus + promoter dump); keep IDENTICAL on watch-only due to 423-day receivables and a ₹2 Lakh/day SME exit trap.",
+    "bull_case_v2": [
+      "**Post-Technicolor Global Capacity Vacuum**: Technicolor/MPC/The Mill's Feb 2025 administration permanently removed a major global rival, redirecting Hollywood and streaming slates toward well-capitalized independent studios with UK/North American storefronts (`PFOCUS`/DNEG, `BASILIC`/One of Us).",
+      "**UK AVEC 39% Uplift + Indian Wage Arbitrage**: Effective April 1, 2025, the UK lifted its 80% cap and boosted VFX tax relief to 39% gross (~29.25% net). Combining London/Paris front-end client capture with 60%–70% lower Indian artist costs creates a durable margin moat for true hybrid studios.",
+      "**AI-Driven Productivity & Tier-0 Optionality**: Proprietary AI platforms (`PFOCUS`'s Brahma AI, valued at $2B in Multiples PE's $150M round) and internal USD/ComfyUI workflows (`BASILIC`) cut shot-turnaround hours on fixed-bid work, while *Ramayana* adds non-linear IP upside.",
+      "**Dislocated SME Valuation on the Sector's Cleanest Survivor**: While `PFOCUS` commands 86.7x P/E, `BASILIC` trades at just 8.09x P/E and 0.91x P/B despite 4x revenue growth since FY24, a ₹186 Cr order book (+₹530 Cr bid pipeline), and a new Bengaluru offshore hub opening Jan 2027."
+    ],
+    "bear_case_v2": [
+      "**Acute Audit, Governance & Pledge Contagion**: Statutory auditor L.U. Krishnan & Co. resigned from `PHANTOMFX` (Dec 3, 2026) citing interference with independence; 30% of `PHANTOMFX` and 41% of `DIGIKORE` FY26 consolidated revenues came from UNAUDITED foreign subsidiaries; promoter pledges exceed 50% at `PHANTOMFX` (57.4%) & `DIGIKORE` (50.1%) and sit at 21.47% at `BASILIC`; and `PPSL` suffered a mass Apr 21, 2026 board/CFO exodus followed by promoters dumping 100% of their unlocked shares.",
+      "**Hidden Unbilled WIP & Unprovided Bad-Debt Icebergs**: Billed debtor days alone understate risk — `PFOCUS` carries ₹3,709 Cr in unbilled/content advances; `PHANTOMFX` carries ₹338.5 Cr in WIP + debtors + OCA (200% of sales!); `PPSL` has 80.4% and `IDENTICAL` has 30.1% of receivables overdue 1–3 years with ZERO doubtful-debt provisions (even `BASILIC` has 52.6% >6m overdue).",
+      "**Post-IPO Margin Collapse & Cash Illusion**: SME VFX studios listed at unsustainable 35%–49% FY23/FY24 margins that collapsed to 10%–21% post-IPO. Meanwhile, 'cash on hand' is often trapped unspent IPO/QIP escrow money (`PHANTOMFX` ₹0.65 Cr free cash, `IDENTICAL` ₹0.65 Cr free cash, `BASILIC` ₹12.1 Cr free cash).",
+      "**GenAI Disruption, Buyer Consolidation & SME Exit Traps**: GenAI is actively hollowing out commercial-ad post (`PPSL` -73% H1 sales) and basic prep; Oct 2026 Skydance–WBD consolidation ($110.9B) concentrates Hollywood buying power; and thin SME turnover (`IDENTICAL` ₹2L/day, `PPSL` ₹1L/day) plus `-ST` Trade-to-Trade restrictions create severe exit traps."
+    ],
+    "archetypes_v2": {
+      "PFOCUS": {
+        "archetype": "Grade B — Global Tier-1 Leader & AI/IP Optionality (Valuation & Leverage Watch)",
+        "rationale": "Only mainboard liquid heavyweight (8 Oscars, $682M order book, ₹1,024 Cr FY26 CFO, 0% pledge, RASPL IBC settled; ex-exceptional H1 FY27 PAT ~₹80 Cr). Tempered by ₹5,173 Cr ex-lease debt (2.45x D/E; Brahma AI's $150M stays inside associate), ₹3,709 Cr unbilled/content advances, and rich 86.7x P/E."
+      },
+      "BASILIC": {
+        "archetype": "Grade B — Best Risk-Adjusted SME Compounder (Margin & Pledge Watch)",
+        "rationale": "Strongest SME model (70%-owned One of Us UK/Paris storefront, ₹408 Cr sales, ₹186 Cr order book + ₹530 Cr pipeline) at 8.09x P/E & 0.91x P/B. Held at Grade B due to 21.47% promoter pledge (backing HDFC corporate loan), -47.5% H1 FY27 PAT dip, 52.6% receivables >6m, 66% top-5 concentration, and ₹53.2 Cr of ₹65.3 Cr cash being unutilised IPO/QIP funds."
+      },
+      "IDENTICAL": {
+        "archetype": "Grade C — Watch-List Only (Receivables & Illiquidity Trap)",
+        "rationale": "Near debt-free with 0% pledge and ₹9.18 Cr Cash+Bank FDs (₹8.53 Cr unutilised IPO funds) at 0.50x P/B, BUT shrinking core sales (-25% FY26), 9.9% TTM OPM, 86% of TTM PAT from FD interest, 423d debtor days (30% 1–2yr overdue, zero provision), and ₹2 Lakh/day exit trap."
+      },
+      "PHANTOMFX": {
+        "archetype": "Grade D — Forensic Red-Flag / Avoid (Auditor Exit & Working-Capital Crunch)",
+        "rationale": "Iconic Western brands (Tippett 80%, Milk/Lola Post 100%) and 0.64x P/B are overwhelmed by 3 hard vetoes: Dec 3 statutory auditor resignation alleging independence interference, 8.5-month audit delay with 30% unaudited UK sub, 57.4% pledge, 200%-of-sales WIP+debtors+OCA, -₹38.7 Cr standalone CFO, and ₹0.65 Cr unrestricted cash ahead of $3M Tippett payment due Dec 31, 2026."
+      },
+      "DIGIKORE": {
+        "archetype": "Grade D — Forensic Red-Flag / Speculative Lottery Only",
+        "rationale": "5 hard vetoes triggered: H1 FY27 revenue -32.3% & PAT -83.5%, 370d debtors, 50.1% pledge + genuine -17.25 pts YoY promoter selling, ₹11L cash vs ₹60.8 Cr ST debt (-₹45.8 Cr 3-yr CFO), and 41% unaudited Canadian subsidiary. Only a speculative call option on Kingdom Games (Jul 2027)."
+      },
+      "PPSL": {
+        "archetype": "Grade D — Distressed Micro-Cap / Strict Avoid",
+        "rationale": "5 hard vetoes triggered: 84.7% GenAI-exposed ad-post mix, -72.8% H1 FY27 revenue crash into -₹3.61 Cr loss, ₹3.2L cash left, 80.4% of receivables 1–3 yrs overdue with ZERO provision, ₹1.92 Cr Residential Bungalow on books, Apr 21 mass board/CFO exodus, Chandgotia promoters dumping 100% of unlocked shares (-14.33 pts), and ₹1L/day liquidity."
+      }
+    },
+    "exit_triggers_v2": {
+      "PFOCUS": "Exit/re-evaluate if Brahma AI Tranche 2 ($85M) fails to close by Jan 31, 2027, ex-lease net debt breaches ₹5,500 Cr without NWC release from ₹3,709 Cr unbilled/content assets, or Ramayana monetization disappoints.",
+      "BASILIC": "Exit/re-evaluate if promoter pledge exceeds 25% or shifts to personal loans, consolidated OPM stays <17% post Bengaluru hub ramp (H2 FY27/FY28), >1-yr receivables climb past ₹50 Cr without collections, or a top-5 client is lost.",
+      "PHANTOMFX": "Do NOT touch unless: (1) clean H1 FY27 review & full FY27 audit covering UK/US subs, (2) Zee ₹116 Cr CCD funding closes & resolves $3M Tippett + ST debt overhang, (3) promoter pledge falls <15%, and (4) standalone CFO turns sustainably positive.",
+      "DIGIKORE": "Avoid unless receivable collections slash short-term debt below ₹25 Cr, promoter selling & pledging reverse, Canadian subsidiary is fully audited, and Kingdom Games locks in non-recourse minimum-guarantee distribution.",
+      "IDENTICAL": "Keep off buy list until core ex-FD-interest PAT grows, >1-yr overdue receivables (₹6.67 Cr) convert to cash (debtor days <180d), CFO turns positive, and daily SME liquidity improves.",
+      "PPSL": "Strict avoid — requires complete business pivot, bad-debt cleanup, working-capital recapitalization, and credible independent board governance."
+    },
+    "audit_changelog": [
+      "CORRECTED DIGIKORE 1:1 bonus issue (ex-date Oct 24, 2025): adjusted IPO price ₹171 -> ₹85.50, post-IPO return -78.7% -> -57.4%, and sector spread 'nearly 600 pts' -> '589.5 pts'; removed hallucinated BSE code 544001 (Sunita Tools Ltd) and fixed ISIN -> INE0QJ901011.",
+      "UNCOVERED BASILIC 21.47% promoter pledge (30L shares of Sundaram Yogalakshmi backing HDFC Bank corporate term loan — v1 falsely stated 0.0%), verified 70% One of Us stake (NCI ₹12.1 Cr Sep 2026), documented Sep 2025 ₹85 Cr QIP, ₹53.2 Cr ring-fenced unutilised IPO/QIP cash, 52.6% >6m receivables aging, and corrected IPO listing date to Sep 11, 2023.",
+      "UNCOVERED PHANTOMFX governance crisis (Dec 3, 2026 resignation of statutory auditor L.U. Krishnan & Co. alleging independence interference; 7-day replacement sign-off by D G M S & Co.; 29.7% UK sub unaudited; AS-11 omitted), fixed hallucinated 'Lola VFX (US)' -> 'Lola Post Production (UK)', fixed ISIN -> INE0MLZ01019, corrected v1's +43.1% TTM PAT overstatement (₹31.0 Cr -> ₹21.67 Cr audited FY26), added Zee ₹116 Cr CCD deal, consolidated WIP ₹96.16 Cr (standalone ₹45.05 Cr), -₹38.7 Cr standalone CFO, ₹0.65 Cr unrestricted cash, and $3M Tippett obligation due Dec 31, 2026.",
+      "VERIFIED PFOCUS 3:1 bonus issue is PRE-BONUS (Jan 8, 2027 EOGM, record date TBD), traced exact share dilution bridge (30.0 -> 77.88 Cr shares via ₹5,552 Cr DNEG swap + ESOPs), documented ₹408 Cr Reliance Alpha IBC settlement (ex-exceptional H1 FY27 PAT ~₹80 Cr vs ₹12 Cr headline), Brahma AI $150M cash ring-fencing into associate, ₹3,709 Cr unbilled/content advances, and confirmed 8 DNEG Academy Awards.",
+      "CORRECTED IDENTICAL cash narrative (₹7.96 Cr Investments = >12m bank FDs holding ₹8.53 Cr unutilised IPO cash -> ₹9.18 Cr total liquidity), debunked false '2 projects ₹20 Cr+ FY24' claim (true: Top-10 = 76.55% FY24 / 96.41% H1 FY25), added exact RHP utilization table (57.2% spent) & 53.2% >6m / 30.1% 1–2yr zero-provision aging.",
+      "UNCOVERED PPSL Apr 21, 2026 mass board/CFO exodus + open-market dumping of 42L unlocked promoter shares (-14.33 pts), 80.4% 1–3yr overdue receivables with zero provision, ₹4.74 Cr unbilled revenue, ₹1.92 Cr 'Residential Bungalow' investment property, and corrected RHP Objects (CapEx + debt repayment, no WC).",
+      "VERIFIED Oct 6, 2026 Paramount Skydance–WBD acquisition ($110.9B EV), FICCI-EY 2026 exact report title, UK AVEC 39% uplift (Apr 1, 2025), added live Dec 2026 SME Lot Size & ADTV exit-trap table, added 6 deterministic veto gates + Grade A–D ratings, and wrote jargon-free analogy, 60-second glossary, plain-English bottom lines, and defect-free replacement tables."
+    ]
+  }
+}

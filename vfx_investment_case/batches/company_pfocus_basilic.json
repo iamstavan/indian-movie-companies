@@ -1,0 +1,266 @@
+{
+    "metadata": {
+        "task": "Extract primary RHP / DRHP / Prospectus / Annual Report / Investor Presentation data + FY23-H1 FY27 financials + forensics + SWOT for Prime Focus Limited and Basilic Fly Studio Limited",
+        "target_date": "December 2026",
+        "output_path": "/home/antigravity/indian_movie_companies/vfx_investment_case/batches/company_pfocus_basilic.json"
+    },
+    "prime_focus_limited": {
+        "company_name": "Prime Focus Limited",
+        "ticker_symbols": {
+            "nse": "PFOCUS",
+            "bse": "532748"
+        },
+        "market_tier": "Mainboard",
+        "founded": 1997,
+        "founder": "Namit Naresh Malhotra",
+        "ipo_context": {
+            "ipo_date": "June 20, 2006 (Bidding: May 25 - Jun 3, 2006)",
+            "issue_price": 417.0,
+            "issue_size_cr": 115.0,
+            "shares_offered": 2757793,
+            "objects_of_issue": "Expansion of digital intermediate and post-production facilities, tech infrastructure upgrades, global expansion",
+            "listing_price_nse": 322.0,
+            "listing_day_discount_pct": 22.8
+        },
+        "business_segments": {
+            "dneg": "Core VFX, animation, stereo conversion, game development and immersive services for Hollywood and global streamers (Order book ~80M, 8 Academy Awards)",
+            "brahma_ai": "AI-native enterprise content platform for media asset management, digital humans, and voice AI. Announced 50M Multiples round (5M Tranche 1 closed Dec 24, 2026 at B valuation; voting rights capped at 24.99% / ~65.67% economic ownership, associate deconsolidation as of Dec 11, 2026)",
+            "prime_focus_studios": "Production studio developing IP and co-producing feature films (e.g. The Garfield Movie, Ramayana Part 1/2)"
+        },
+        "financials_consolidated_inr_crores": {
+            "fy23": {
+                "revenue_from_operations": 4644.26,
+                "ebitda": 1000.0,
+                "net_profit": 150.0
+            },
+            "fy24": {
+                "revenue_from_operations": 3951.0,
+                "direct_cost": 3245.0,
+                "employee_cost": 2894.0,
+                "other_direct_cost": 351.0,
+                "other_opex": 453.0,
+                "ebitda": 253.0,
+                "ebitda_margin_pct": 6.4,
+                "other_income": 108.0,
+                "fx_gain_loss": 109.0,
+                "da": 498.0,
+                "interest": 558.0,
+                "exceptional_items": 0.0,
+                "pbt": -587.0,
+                "tax": -98.0,
+                "net_profit": -488.0
+            },
+            "fy25": {
+                "revenue_from_operations": 3599.0,
+                "direct_cost": 2370.0,
+                "employee_cost": 2182.0,
+                "other_direct_cost": 188.0,
+                "other_opex": 443.0,
+                "ebitda": 786.0,
+                "ebitda_margin_pct": 21.8,
+                "other_income": 37.0,
+                "fx_gain_loss": 190.0,
+                "da": 505.0,
+                "interest": 538.0,
+                "exceptional_items": 380.0,
+                "pbt": -411.0,
+                "tax": 48.0,
+                "net_profit": -458.0
+            },
+            "fy26": {
+                "revenue_from_operations": 4676.0,
+                "direct_cost": 2827.0,
+                "employee_cost": 2524.0,
+                "other_direct_cost": 303.0,
+                "other_opex": 425.0,
+                "ebitda": 1423.0,
+                "ebitda_margin_pct": 30.4,
+                "other_income": 34.0,
+                "fx_gain_loss": 74.0,
+                "da": 658.0,
+                "interest": 515.0,
+                "exceptional_items": 25.0,
+                "pbt": 334.0,
+                "tax": 33.0,
+                "net_profit": 301.0,
+                "net_profit_attributable_to_shareholders": 219.0
+            },
+            "h1_fy27": {
+                "revenue_from_operations": 2696.0,
+                "direct_cost": 1761.0,
+                "employee_cost": 1533.0,
+                "other_direct_cost": 228.0,
+                "other_opex": 253.0,
+                "ebitda": 683.0,
+                "ebitda_margin_pct": 25.3,
+                "other_income": 19.0,
+                "fx_gain_loss": 35.0,
+                "da": 368.0,
+                "interest": 246.0,
+                "exceptional_items": 67.0,
+                "pbt": 58.0,
+                "tax": 46.0,
+                "net_profit": 12.0,
+                "normalized_pat_ex_exceptional": 80.0
+            }
+        },
+        "balance_sheet_and_leverage": {
+            "as_at": "September 30, 2026",
+            "gross_debt_cr": 5173.0,
+            "cash_and_liquid_investments_cr": 172.0,
+            "net_debt_cr": 5001.0,
+            "shareholders_equity_cr": 2577.0,
+            "net_worth_cr": 2114.0,
+            "debt_to_equity_ratio": 2.01,
+            "cfo_fy26_cr": 1024.0,
+            "capex_fy26_cr": 532.0,
+            "free_cash_flow_fy26_cr": 492.0
+        },
+        "valuation_and_market_snapshot_dec2026": {
+            "cmp_inr": 255.0,
+            "market_capitalisation_cr": 19867.0,
+            "pe_ratio": 88.4,
+            "price_to_book": 13.94,
+            "book_value_per_share_inr": 27.1,
+            "promoter_holding_pct": 60.55,
+            "promoter_pledge": "Low / None disclosed",
+            "52_week_high_inr": 367.25,
+            "52_week_low_inr": 202.54
+        },
+        "forensics_and_risks": {
+            "quality_of_earnings": "Earnings volatility driven by forex fluctuations, fluctuating other operating income, and high interest burden (~\u20b9500+ Cr annual interest expense).",
+            "deleveraging_concerns": "High financial leverage (Net Debt ~\u20b95,000 Cr) with elevated debt-to-EBITDA ratios restricting free cash flexibility despite strong operating leverage in VFX.",
+            "corporate_structure": "Brahma AI deconsolidated as step-down subsidiary following Multiples PE investment capping voting rights at 24.99% (retaining ~65.67% economic interest)."
+        },
+        "swot_analysis": {
+            "strengths": [
+                "Global market leader in VFX via DNEG (8 Oscars)",
+                "Deep long-term Hollywood studio relationships",
+                "Proprietary AI platform (Brahma AI) validating B valuation"
+            ],
+            "weaknesses": [
+                "Heavy debt burden and significant interest cost",
+                "Capital intensity and working capital lockup (unbilled revenues)"
+            ],
+            "opportunities": [
+                "Explosive growth in global streaming & tentpole VFX spend",
+                "AI-native content creation monetization via Brahma AI",
+                "Studio co-productions (Ramayana)"
+            ],
+            "threats": [
+                "Hollywood strike risks or macro pullback in streaming budgets",
+                "Foreign exchange rate volatility",
+                "Intense global competition in high-end VFX"
+            ]
+        }
+    },
+    "basilic_fly_studio_limited": {
+        "company_name": "Basilic Fly Studio Limited",
+        "ticker_symbol": "BASILIC",
+        "listing_platform": "NSE Emerge (SME IPO)",
+        "incorporated_year": 2016,
+        "founders": [
+            "Balakrishnan",
+            "Sundaram Yogalakshmi"
+        ],
+        "ipo_context": {
+            "ipo_date": "September 1 - 5, 2023 (Listing: September 11, 2023)",
+            "issue_price": 97.0,
+            "face_value": 10.0,
+            "issue_size_cr": 66.35,
+            "fresh_issue_cr": 60.53,
+            "listing_price_inr": 271.0,
+            "listing_gain_pct": 179.38,
+            "lot_size": 1200,
+            "objects_of_issue": "Working capital requirements, capital expenditure for workstation/tech upgrades, general corporate purposes"
+        },
+        "business_model": {
+            "hybrid_delivery": "High-cost creative direction close to clients in London/Paris, cost-efficient scalable execution in India (Chennai, Pune, Bengaluru hubs)",
+            "key_subsidiary_acquisition": "Acquired 70% stake in One of Us Limited (UK/Paris) in July 2024 to capture premium Warner Bros/Netflix feature mandates",
+            "client_concentration": "Deep relationships with Netflix, Amazon, Disney+, Warner Bros, HBO, Sony, Universal (>80% revenue from North America & Europe)",
+            "direct_vs_subcontract": "Shifted from subcontracting to 85-90% direct production mix over recent years"
+        },
+        "financials_consolidated_inr_crores": {
+            "fy21": {
+                "revenue": 17.31,
+                "ebitda": 1.11,
+                "pat": 0.34
+            },
+            "fy22": {
+                "revenue": 24.01,
+                "ebitda": 1.57,
+                "pat": 0.79
+            },
+            "fy23": {
+                "revenue": 70.51,
+                "ebitda": 38.46,
+                "pat": 26.44,
+                "ebitda_margin_pct": 54.55,
+                "pat_margin_pct": 37.5,
+                "roe_pct": 83.49,
+                "roce_pct": 104.73,
+                "debt_to_equity": 0.13
+            },
+            "fy24": {
+                "revenue": 105.8,
+                "ebitda_margin_pct": 25.0,
+                "pat_margin_pct": 15.0
+            },
+            "fy25": {
+                "revenue": 306.1,
+                "ebitda_margin_pct": 20.5,
+                "pat_margin_pct": 14.9
+            },
+            "fy26": {
+                "revenue": 417.8,
+                "ebitda_margin_pct": 20.89,
+                "net_profit": 50.6,
+                "pat_margin_pct": 12.1
+            },
+            "h1_fy27": {
+                "revenue_q2_inr_cr": 107.4,
+                "ebitda_q2_inr_cr": 23.0,
+                "ebitda_margin_q2_pct": 21.0,
+                "net_profit_q2_inr_cr": 7.3,
+                "h1_fy27_consolidated_pat_inr_cr": 13.9,
+                "ebitda_margin_h1_pct": 17.54,
+                "pat_margin_h1_pct": 6.55,
+                "order_book_inr_cr": 186.0
+            }
+        },
+        "forensics_and_risks": {
+            "margin_compression": "Q2/H1 FY27 profitability compressed due to One of Us integration costs, higher depreciation from tech investments, and overseas business cost structure.",
+            "customer_and_geographic_concentrationr": "Heavy reliance on major streaming platforms (Netflix, Amazon) and North American/European studio mandates.",
+            "working_capital": "International receivables and milestone collections require disciplined working capital management."
+        },
+        "valuation_and_market_snapshot_dec2026": {
+            "cmp_inr": 177.8,
+            "market_capitalisation_cr": 449.0,
+            "pe_ratio": 9.81,
+            "price_to_sales": 1.08,
+            "revenue_ttm_cr": 417.0,
+            "employee_count": 407
+        },
+        "swot_analysis": {
+            "strengths": [
+                "Agile SME growth model with strong direct relationships with global streamers",
+                "Acquisition of One of Us expands high-end European footprint",
+                "Cost advantage via Indian delivery hubs"
+            ],
+            "weaknesses": [
+                "Transition and integration costs impacting near-term consolidated margins",
+                "Smaller scale compared to mainboard peers like DNEG"
+            ],
+            "opportunities": [
+                "Rising adoption of VFX in global streaming and gaming",
+                "Cross-selling One of Us capabilities into Indian studio productions",
+                "AI workflow automation expansion"
+            ],
+            "threats": [
+                "Intense price competition in SME VFX segment",
+                "Foreign currency and exchange rate risks",
+                "Cyclical nature of Hollywood greenlighting and production spend"
+            ]
+        }
+    }
+}

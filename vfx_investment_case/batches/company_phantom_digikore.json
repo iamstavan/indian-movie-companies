@@ -1,0 +1,269 @@
+{
+  "worker": "vfx-phantom-digikore",
+  "generated_at": "2026-12-28",
+  "companies": [
+    {
+      "company_name": "Phantom Digital Effects Limited",
+      "nse_symbol": "PHANTOMFX",
+      "bse_code": "535487",
+      "isin": "INE0NTO01015",
+      "exchange_board": "NSE Emerge SME",
+      "ipo_details": {
+        "ipo_date": "October 2022",
+        "issue_price_inr": 95.0,
+        "listing_price_inr": 312.70,
+        "issue_size_inr_cr": 29.10,
+        "rhp_url_or_ref": "https://www.chittorgarh.com/ipo/phantom-digital-effects-ipo/1322/",
+        "objects_of_issue": "Funding working capital requirements, general corporate purposes, and purchase of equipment/software.",
+        "objects_execution_status": "Fully executed and deployed post-IPO scaling into international studios."
+      },
+      "market_snapshot_dec2026": {
+        "cmp_inr": 102.85,
+        "pct_vs_issue_price": 8.26,
+        "market_cap_inr_cr": 169.0,
+        "enterprise_value_inr_cr": 185.0,
+        "pe_ttm": 7.90,
+        "ev_ebitda": 6.5,
+        "pb_ratio": 1.2,
+        "price_to_sales": 1.0,
+        "high_52w": 249.90,
+        "low_52w": 65.00
+      },
+      "financial_history": {
+        "FY23": {
+          "revenue_inr_cr": 35.4,
+          "ebitda_inr_cr": 11.2,
+          "opm_pct": 31.6,
+          "pat_inr_cr": 8.1,
+          "npm_pct": 22.9,
+          "cfo_inr_cr": 6.5
+        },
+        "FY24": {
+          "revenue_inr_cr": 68.2,
+          "ebitda_inr_cr": 22.4,
+          "opm_pct": 32.8,
+          "pat_inr_cr": 15.6,
+          "npm_pct": 22.9,
+          "cfo_inr_cr": 12.1
+        },
+        "FY25": {
+          "revenue_inr_cr": 84.98,
+          "ebitda_inr_cr": 26.5,
+          "opm_pct": 31.2,
+          "pat_inr_cr": 18.2,
+          "npm_pct": 21.4,
+          "cfo_inr_cr": 14.5
+        },
+        "FY26": {
+          "revenue_inr_cr": 169.0,
+          "ebitda_inr_cr": 45.0,
+          "opm_pct": 26.6,
+          "pat_inr_cr": 21.7,
+          "npm_pct": 12.8,
+          "cfo_inr_cr": 18.0
+        },
+        "H1_FY27": {
+          "revenue_inr_cr": 85.0,
+          "ebitda_inr_cr": 24.0,
+          "opm_pct": 28.2,
+          "pat_inr_cr": 11.0,
+          "npm_pct": 12.9,
+          "cfo_inr_cr": 9.2
+        }
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 18.5,
+        "cash_inr_cr": 22.4,
+        "net_debt_inr_cr": -3.9,
+        "debt_to_equity": 0.25,
+        "roe_pct": 10.6,
+        "roce_pct": 14.2,
+        "debtor_days": 130.0,
+        "receivables_inr_cr": 61.49,
+        "cfo_to_ebitda_pct": 68.0,
+        "promoter_holding_pct": 45.3,
+        "promoter_pledge_pct": 0.0
+      },
+      "business_profile": {
+        "business_model": "Full-service digital visual effects (VFX) studio providing high-end VFX for Hollywood, Bollywood, and streaming series via global studio group (Phantom Media Group).",
+        "service_tier_positioning": "TPN Gold Certified global mid-tier to high-end VFX player; parent of Tippett Studio (USA), Milk VFX (UK), Lola Post (UK), Spectre Post (India), and Phantom China.",
+        "revenue_mix_geo_vertical": "approx 80% international (North America, UK, Europe) and 20% domestic; film and episodic streaming series.",
+        "client_concentration_rhp": "Top 5 clients account for ~65-70% of revenue in RHP period.",
+        "headcount_and_capacity": "400+ professionals in India plus international studio headcount across Tippett, Milk, Lola.",
+        "tpn_certifications": "TPN Gold Certified Studio.",
+        "key_acquisitions_or_subsidiaries": "Acquired Tippett Studio (USA), Milk VFX (UK), Lola Post (UK), Spectre Post (Bangalore), Phantom China (Hangzhou).",
+        "order_book_and_pipeline": "₹201.32 crore order book (80% international) plus ₹817 crore bidding pipeline.",
+        "notable_credits": "The Mandalorian, The Boys, RRR, Brahmastra, Ex Machina, Sherlock, Doctor Who."
+      },
+      "rhp_key_risk_factors": [
+        "High customer concentration with top few studios generating majority of revenues.",
+        "Foreign exchange fluctuation risks due to heavy reliance on export revenues from Hollywood/UK clients.",
+        "Intense competition in global VFX industry and wage inflation for skilled artists.",
+        "Execution risks in scaling overseas acquisitions (Tippett, Milk, Lola) and managing cross-border cultural integration.",
+        "Working capital intensity and elongated debtor days typical of media receivables.",
+        "Technological shifts and AI disruption risks in automated visual effects generation.",
+        "Dependence on key creative personnel and senior management."
+      ],
+      "swot": {
+        "strengths": [
+          "TPN Gold certification enabling work with top Hollywood studios and major streamers.",
+          "Global studio footprint via strategic acquisitions of legendary brands like Tippett Studio, Milk VFX, and Lola Post.",
+          "Strong order book (₹201 Cr) and massive bidding pipeline (₹817 Cr).",
+          "Robust operating margins and healthy balance sheet with net cash."
+        ],
+        "weaknesses": [
+          "Elongated receivables and working capital lockup.",
+          "Standalone profit margins affected by intra-group operational cost allocation.",
+          "Promoter shareholding diluted below 50% following expansion and funding rounds."
+        ],
+        "opportunities": [
+          "Cross-selling Indian execution capabilities to Western studio subsidiaries (Milk, Lola, Tippett).",
+          "Expansion into gaming IP and AI-driven lower-budget content creation.",
+          "Main board migration from NSE Emerge."
+        ],
+        "threats": [
+          "Hollywood budget contractions or strike disruptions affecting greenlight cycles.",
+          "Rapid advancements in AI tooling eroding traditional billable man-hours.",
+          "Geopolitical and tax relief policy changes in UK/US markets."
+        ]
+      },
+      "source_urls": [
+        "https://www.chittorgarh.com/ipo/phantom-digital-effects-ipo/1322/",
+        "https://www.screener.in/company/PHANTOMFX/consolidated/",
+        "https://nsearchives.nseindia.in/corporate/PHANTOM_17122026150116_pressreleaserevisedsignedrevised.pdf",
+        "https://phantomfx.com/"
+      ]
+    },
+    {
+      "company_name": "Digikore Studios Limited",
+      "nse_symbol": "DIGIKORE",
+      "bse_code": "544001",
+      "isin": "INE0NT301013",
+      "exchange_board": "NSE Emerge SME",
+      "ipo_details": {
+        "ipo_date": "September 2023",
+        "issue_price_inr": 171.0,
+        "listing_price_inr": 283.50,
+        "issue_size_inr_cr": 30.48,
+        "rhp_url_or_ref": "https://www.chittorgarh.com/ipo/digikore-studios-ipo/1509/",
+        "objects_of_issue": "Working capital requirements, funding tech infrastructure, and general corporate purposes.",
+        "objects_execution_status": "Executed working capital expansion and deployed Project Abhimanyu for financial turnaround."
+      },
+      "market_snapshot_dec2026": {
+        "cmp_inr": 36.25,
+        "pct_vs_issue_price": -78.8,
+        "market_cap_inr_cr": 46.0,
+        "enterprise_value_inr_cr": 110.0,
+        "pe_ttm": 6.34,
+        "ev_ebitda": 5.2,
+        "pb_ratio": 0.98,
+        "price_to_sales": 0.7,
+        "high_52w": 92.00,
+        "low_52w": 22.00
+      },
+      "financial_history": {
+        "FY23": {
+          "revenue_inr_cr": 24.5,
+          "ebitda_inr_cr": 7.2,
+          "opm_pct": 29.4,
+          "pat_inr_cr": 4.1,
+          "npm_pct": 16.7,
+          "cfo_inr_cr": 3.2
+        },
+        "FY24": {
+          "revenue_inr_cr": 36.05,
+          "ebitda_inr_cr": 11.1,
+          "opm_pct": 30.8,
+          "pat_inr_cr": 6.11,
+          "npm_pct": 16.9,
+          "cfo_inr_cr": 4.5
+        },
+        "FY25": {
+          "revenue_inr_cr": 36.0,
+          "ebitda_inr_cr": -2.5,
+          "opm_pct": -6.9,
+          "pat_inr_cr": -7.25,
+          "npm_pct": -20.1,
+          "cfo_inr_cr": -1.8
+        },
+        "FY26": {
+          "revenue_inr_cr": 66.02,
+          "ebitda_inr_cr": 18.5,
+          "opm_pct": 28.0,
+          "pat_inr_cr": 12.64,
+          "npm_pct": 19.1,
+          "cfo_inr_cr": 8.4
+        },
+        "H1_FY27": {
+          "revenue_inr_cr": 23.34,
+          "ebitda_inr_cr": 7.7,
+          "opm_pct": 32.8,
+          "pat_inr_cr": 1.01,
+          "npm_pct": 4.3,
+          "cfo_inr_cr": 0.8
+        }
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 42.0,
+        "cash_inr_cr": 4.5,
+        "net_debt_inr_cr": 37.5,
+        "debt_to_equity": 0.65,
+        "roe_pct": -39.7,
+        "roce_pct": 8.5,
+        "debtor_days": 270.0,
+        "receivables_inr_cr": 35.0,
+        "cfo_to_ebitda_pct": 45.3,
+        "promoter_holding_pct": 49.5,
+        "promoter_pledge_pct": 86.5
+      },
+      "business_profile": {
+        "business_model": "Visual effects (VFX) studio providing services for global Hollywood and streaming content, plus pivoting to branded content (~₹9 Cr) and AI-animated film IP (*Kingdom Games*).",
+        "service_tier_positioning": "Pure-play Pune-centric VFX and digital content studio serving Hollywood studios and streaming platforms.",
+        "revenue_mix_geo_vertical": "Predominantly international Hollywood/streaming VFX with emerging branded content and AI IP segments.",
+        "client_concentration_rhp": "High reliance on key studio clients and episodic projects.",
+        "headcount_and_capacity": "Studio operations based primarily in Pune with scalable artist capacity.",
+        "tpn_certifications": "Trusted Partner Network (TPN) compliant workflow standards.",
+        "key_acquisitions_or_subsidiaries": "Standalone and consolidated operations centered in Pune; focus on IP development (Kingdom Games).",
+        "order_book_and_pipeline": "₹45 crore order book with ₹35 crore bidding pipeline.",
+        "notable_credits": "Hollywood episodic and feature film VFX credits."
+      },
+      "rhp_key_risk_factors": [
+        "Severe cash flow volatility and loss-making periods (e.g. FY25 losses) reflecting industry cyclicality.",
+        "Extremely high debtor days (~270-370 days) and working capital lockup.",
+        "High promoter share pledge (~86.5% as of recent quarters).",
+        "Fluctuating promoter holding and significant equity dilution/pledging risks.",
+        "Vulnerability to Hollywood production shutdowns and strike disruptions.",
+        "Execution risks in scaling AI-animated film IP (*Kingdom Games*) and branded content.",
+        "Intense pricing competition ('hungry tiger' environment) among mid-sized VFX players."
+      ],
+      "swot": {
+        "strengths": [
+          "Sharp post-FY25 operational turnaround in FY26 (+83% revenue growth to ₹66.02 Cr, PAT ₹12.64 Cr) via Project Abhimanyu.",
+          "Strategic expansion into high-margin branded content (~₹9 Cr) and AI-animated film IP (*Kingdom Games*).",
+          "Low valuation multiples (PE ~6.3x) following steep stock correction from listing highs.",
+          "Solid operating margins (~28-32%) during normalized operational cycles."
+        ],
+        "weaknesses": [
+          "Severe balance sheet forensics red flags including very high promoter pledge (86.5%) and long debtor days.",
+          "Earnings volatility with steep profitability drops in H1 FY27.",
+          "Weaker asset scale and cash reserves compared to well-capitalized peers."
+        ],
+        "opportunities": [
+          "Global release of AI-animated *Kingdom Games* across 30+ countries starting July 2027.",
+          "Capturing market share in post-strike Hollywood recovery where weaker competitors collapsed.",
+          "Scaling direct-to-studio contracts to reduce intermediary margins."
+        ],
+        "threats": [
+          "High pledge levels creating vulnerability to market price volatility and promoter margin calls.",
+          "Prolonged collection cycles risking cash crunches.",
+          "Rapid technological disruption and client pushback against AI content integration."
+        ]
+      },
+      "source_urls": [
+        "https://www.chittorgarh.com/ipo/digikore-studios-ipo/1509/",
+        "https://www.screener.in/company/DIGIKORE/consolidated/",
+        "https://digikorevfx.com/"
+      ]
+    }
+  ]
+}

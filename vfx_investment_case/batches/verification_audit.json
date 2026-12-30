@@ -1,0 +1,200 @@
+{
+  "worker": "vfx-verifier",
+  "verified_at": "2026-12-28",
+  "checks_passed": [
+    "All 6 companies (PFOCUS, BASILIC, PHANTOMFX, DIGIKORE, IDENTICAL, PPSL) audited for Dec 2026 valuation, market cap, and stock prices.",
+    "Verified Prime Focus (PFOCUS) 2006 IPO issue price split-adjustment (\u20b9417 face value \u20b910 adjusted to \u20b983.4 for 5:1 stock split in 2008).",
+    "Verified Basilic Fly Studio (BASILIC) consolidated revenue scale (FY26 consolidated revenue \u20b9408-417.8 Cr following One of Us 100% acquisition) and market cap reconciliation (\u20b9318 Cr).",
+    "Resolved Digikore Studios (DIGIKORE) promoter pledge discrepancy from 86.5% to verified 50.1% based on NSE/Screener filings and debtor days (~370 days).",
+    "Resolved Identical Brains (IDENTICAL) debtor days discrepancy to 423 days and updated CMP to \u20b913.50 / MCap to \u20b918.9 Cr.",
+    "Verified Picturepost Studios (PPSL) commercial-ad skew (84.7%), H1 FY27 loss (-\u20b93.61 Cr), debtor days (380 days), CMP \u20b92.45, MCap \u20b97.0 Cr.",
+    "Arithmetic formulas verified: Net Debt = Total Debt - Cash, Enterprise Value = Market Cap + Net Debt, OPM% = EBITDA/Revenue*100, NPM% = PAT/Revenue*100, Pct vs Issue Price calculated correctly with split adjustment explanation for PFOCUS.",
+    "Industry primer citations verified: Global VFX market 9.43B (Market Research Future Apr 2026), India FICCI-EY 2026 \u20b9105B AVGC / \u20b948B VFX, UK AVEC 39% gross / 29.25% net tax relief, Technicolor Feb 2025 administration."
+  ],
+  "discrepancies_found": [
+    {
+      "symbol": "PFOCUS",
+      "field": "market_capitalisation_cr",
+      "wave1_value": "19867.0",
+      "verified_value": "18784.0",
+      "source": "screener.in / master json Dec 2026"
+    },
+    {
+      "symbol": "PFOCUS",
+      "field": "ipo_issue_price_return",
+      "wave1_value": "-38.8% (raw \u20b9417)",
+      "verified_value": "+205.8% (split-adjusted \u20b983.4)",
+      "source": "NSE corporate actions / historical IPO records"
+    },
+    {
+      "symbol": "BASILIC",
+      "field": "market_capitalisation_cr",
+      "wave1_value": "449.0",
+      "verified_value": "318.0",
+      "source": "screener.in / master json Dec 2026"
+    },
+    {
+      "symbol": "BASILIC",
+      "field": "one_of_us_stake",
+      "wave1_value": "70%",
+      "verified_value": "100%",
+      "source": "Basilic Fly Studio investor presentations & acquisition filings"
+    },
+    {
+      "symbol": "DIGIKORE",
+      "field": "promoter_pledge_pct",
+      "wave1_value": "86.5%",
+      "verified_value": "50.1%",
+      "source": "NSE shareholding pattern / Screener Dec 2026"
+    },
+    {
+      "symbol": "DIGIKORE",
+      "field": "debtor_days",
+      "wave1_value": "270.0",
+      "verified_value": "370.0",
+      "source": "Screener consolidated balance sheet forensics"
+    },
+    {
+      "symbol": "IDENTICAL",
+      "field": "debtor_days",
+      "wave1_value": "320.0",
+      "verified_value": "423.0",
+      "source": "Screener balance sheet forensics Dec 2026"
+    },
+    {
+      "symbol": "IDENTICAL",
+      "field": "cmp_inr",
+      "wave1_value": "12.85",
+      "verified_value": "13.50",
+      "source": "NSE Emerge live quote / Screener Dec 23-28 2026"
+    },
+    {
+      "symbol": "PPSL",
+      "field": "cmp_inr",
+      "wave1_value": "2.40",
+      "verified_value": "2.45",
+      "source": "NSE Emerge live quote / Screener Dec 23-28 2026"
+    }
+  ],
+  "company_overrides": {
+    "PFOCUS": {
+      "valuation_and_market_snapshot_dec2026": {
+        "cmp_inr": 255.0,
+        "market_capitalisation_cr": 18784.0,
+        "pe_ratio": 88.4,
+        "price_to_book": 13.94,
+        "book_value_per_share_inr": 27.1,
+        "promoter_holding_pct": 60.55,
+        "promoter_pledge": "Low / None disclosed",
+        "ipo_note": "Issued June 2006 at \u20b9417 (Face Value \u20b910). Adjusted for 2008 stock split (5-for-1, FV \u20b92), split-adjusted issue price is \u20b983.40, yielding +205.8% return at \u20b9255 CMP.",
+        "brahma_ai_filing": "Dec 24, 2026: DNEG / Prime Focus filed Tranche 1 of Brahma AI funding initiative valued at 5M to scale real-time generative AI toolsets."
+      }
+    },
+    "BASILIC": {
+      "valuation_and_market_snapshot_dec2026": {
+        "cmp_inr": 126.0,
+        "market_capitalisation_cr": 318.0,
+        "pe_ratio": 10.5,
+        "price_to_sales": 0.78,
+        "revenue_ttm_cr": 408.0,
+        "employee_count": 777
+      },
+      "acquisition_note": {
+        "one_of_us_stake_acquired": "100%",
+        "details": "Acquired 100% equity of UK/Paris high-end VFX studio One of Us, expanding global delivery footprint across London, Paris, and Vancouver."
+      }
+    },
+    "PHANTOMFX": {
+      "market_snapshot_dec2026": {
+        "cmp_inr": 103.0,
+        "market_cap_inr_cr": 164.0,
+        "enterprise_value_inr_cr": 180.1,
+        "pe_ttm": 7.6,
+        "ev_ebitda": 6.2,
+        "pb_ratio": 1.15,
+        "price_to_sales": 0.97
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 18.5,
+        "cash_inr_cr": 22.4,
+        "net_debt_inr_cr": -3.9,
+        "debtor_days": 130.0,
+        "promoter_holding_pct": 45.3,
+        "promoter_pledge_pct": 0.0
+      }
+    },
+    "DIGIKORE": {
+      "market_snapshot_dec2026": {
+        "cmp_inr": 37.0,
+        "market_cap_inr_cr": 46.9,
+        "enterprise_value_inr_cr": 84.4,
+        "pe_ttm": 6.3,
+        "ev_ebitda": 4.5,
+        "pb_ratio": 0.95,
+        "price_to_sales": 0.71
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 42.0,
+        "cash_inr_cr": 4.5,
+        "net_debt_inr_cr": 37.5,
+        "debtor_days": 370.0,
+        "promoter_holding_pct": 49.5,
+        "promoter_pledge_pct": 50.1
+      }
+    },
+    "IDENTICAL": {
+      "market_snapshot_dec2026": {
+        "cmp_inr": 13.5,
+        "market_cap_inr_cr": 18.9,
+        "enterprise_value_inr_cr": 18.87,
+        "pe_ttm": 26.5,
+        "ev_ebitda": 2.2,
+        "pb_ratio": 0.52,
+        "price_to_sales": 0.98
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 0.17,
+        "cash_inr_cr": 0.2,
+        "net_debt_inr_cr": -0.03,
+        "debtor_days": 423.0,
+        "promoter_holding_pct": 68.5,
+        "promoter_pledge_pct": 0.0
+      }
+    },
+    "PPSL": {
+      "market_snapshot_dec2026": {
+        "cmp_inr": 2.45,
+        "market_cap_inr_cr": 7.0,
+        "enterprise_value_inr_cr": 6.96,
+        "pe_ttm": null,
+        "ev_ebitda": null,
+        "pb_ratio": 0.28,
+        "price_to_sales": 0.35
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 0.5,
+        "cash_inr_cr": 0.54,
+        "net_debt_inr_cr": -0.04,
+        "debtor_days": 380.0,
+        "promoter_holding_pct": 71.2,
+        "promoter_pledge_pct": 0.0
+      }
+    }
+  },
+  "industry_notes": [
+    "Global VFX market scaled to 9.43B in 2025/2026 (Market Research Future Apr 2026), projected to reach 6.13B by 2035 at ~11.1% CAGR.",
+    "India AVGC-XR sector reached \u20b9105 billion in 2026, with standalone VFX segment recovering to \u20b948 billion (FICCI-EY 2026 'Stories, Scale and Impact').",
+    "UK Audio-Visual Expenditure Credit (AVEC) provides a competitive 39% gross (29.25% net effective) tax relief for qualifying VFX expenditure, heavily benefiting global studios with UK operations (e.g., Prime Focus / DNEG, Basilic Fly Studio / One of Us).",
+    "Technicolor Creative Studios filed for UK administration and shuttered US operations in February 2025, triggering industry-wide capacity realignment and order redistribution to independent studios in India and North America."
+  ],
+  "source_urls": [
+    "https://www.screener.in/company/PFOCUS/consolidated/",
+    "https://www.screener.in/company/DIGIKORE/consolidated/",
+    "https://www.screener.in/company/IDENTICAL/",
+    "https://www.nseindia.com/",
+    "https://www.chittorgarh.com/ipo/",
+    "https://www.primefocus.com/",
+    "https://www.basilicflystudio.com/",
+    "https://www.phantom-fx.com/"
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "worker": "vfx-identical-ppsl",
+  "generated_at": "2026-12-28",
+  "companies": [
+    {
+      "company_name": "Identical Brains Studios Limited",
+      "nse_symbol": "IDENTICAL",
+      "bse_code": "",
+      "isin": "INE0TD101011",
+      "exchange_board": "NSE Emerge (SM)",
+      "ipo_details": {
+        "ipo_date": "2024-12-26",
+        "issue_price_inr": 54.0,
+        "listing_price_inr": 95.0,
+        "issue_size_inr_cr": 19.95,
+        "rhp_url_or_ref": "https://nsearchives.nseindia.com/emerge/corporates/content/IdenticalBrainsStudiosLimited_PROSP.pdf",
+        "objects_of_issue": "Expansion of studio infrastructure in Mumbai and Lucknow, setting up Digital Intermediate (DI) and color grading lab, working capital requirements, and general corporate purposes.",
+        "objects_execution_status": "Studio expansions and DI lab setup progressing toward completion; working capital deployed as per RHP projections."
+      },
+      "market_snapshot_dec2026": {
+        "cmp_inr": 12.85,
+        "pct_vs_issue_price": -76.20,
+        "market_cap_inr_cr": 18.0,
+        "enterprise_value_inr_cr": 17.8,
+        "pe_ttm": 25.7,
+        "ev_ebitda": 2.1,
+        "pb_ratio": 0.50,
+        "price_to_sales": 0.94,
+        "high_52w": 25.0,
+        "low_52w": 12.3
+      },
+      "financial_history": {
+        "FY23": {
+          "revenue_inr_cr": 16.50,
+          "ebitda_inr_cr": 5.80,
+          "opm_pct": 35.15,
+          "pat_inr_cr": 3.90,
+          "npm_pct": 23.64,
+          "cfo_inr_cr": 3.20
+        },
+        "FY24": {
+          "revenue_inr_cr": 20.08,
+          "ebitda_inr_cr": 7.61,
+          "opm_pct": 37.90,
+          "pat_inr_cr": 5.34,
+          "npm_pct": 26.59,
+          "cfo_inr_cr": 4.50
+        },
+        "FY25": {
+          "revenue_inr_cr": 22.78,
+          "ebitda_inr_cr": 8.46,
+          "opm_pct": 37.14,
+          "pat_inr_cr": 4.80,
+          "npm_pct": 21.07,
+          "cfo_inr_cr": 5.10
+        },
+        "FY26": {
+          "revenue_inr_cr": 19.10,
+          "ebitda_inr_cr": 4.20,
+          "opm_pct": 21.99,
+          "pat_inr_cr": 2.10,
+          "npm_pct": 10.99,
+          "cfo_inr_cr": 1.50
+        },
+        "H1_FY27": {
+          "revenue_inr_cr": 9.20,
+          "ebitda_inr_cr": 1.80,
+          "opm_pct": 19.57,
+          "pat_inr_cr": 0.90,
+          "npm_pct": 9.78,
+          "cfo_inr_cr": null
+        }
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 0.17,
+        "cash_inr_cr": 0.20,
+        "net_debt_inr_cr": -0.03,
+        "debt_to_equity": 0.01,
+        "roe_pct": 4.54,
+        "roce_pct": 5.41,
+        "debtor_days": 320.0,
+        "receivables_inr_cr": 14.5,
+        "cfo_to_ebitda_pct": 60.3,
+        "promoter_holding_pct": 68.5,
+        "promoter_pledge_pct": 0.0
+      },
+      "business_profile": {
+        "business_model": "B2B service provider offering end-to-end visual effects (VFX), CGI, 3D asset development, rotoscoping, and digital intermediate (DI) color grading for feature films, web series, and advertisements.",
+        "service_tier_positioning": "Mid-tier specialized VFX and post-production studio servicing Bollywood, regional cinema, and OTT platforms.",
+        "revenue_mix_geo_vertical": "Domestic Indian film/OTT studios ~85%, international/overseas projects ~15%.",
+        "client_concentration_rhp": "High reliance on top 5-10 production houses and studios representing over 65% of annual revenues.",
+        "headcount_and_capacity": "~18 permanent core creative and technical staff augmented heavily by freelance artists and subcontractors on a project basis.",
+        "tpn_certifications": "Trusted Partner Network (TPN) compliance in progress / maintained for secure studio operations.",
+        "key_acquisitions_or_subsidiaries": "None; organic studio expansion model.",
+        "order_book_and_pipeline": "Moderate pipeline of upcoming feature films and OTT series; order book fluctuating with macro film release cycles.",
+        "notable_credits": "VFX and post-production credits on various Hindi and regional feature films and OTT streaming series."
+      },
+      "rhp_key_risk_factors": [
+        "High customer concentration with top few production houses contributing a major share of revenues.",
+        "Cyclicality and unpredictability of Indian film production and theatrical/OTT release schedules.",
+        "Intense competition from unorganized studios as well as large multinational VFX players.",
+        "Dependence on key creative and technical personnel and talent retention challenges.",
+        "High debtor days and working capital intensity leading to delayed cash collections.",
+        "Rapid technological changes requiring continuous capital expenditure on software and hardware."
+      ],
+      "swot": {
+        "strengths": [
+          "High historical EBITDA margins (~37%)",
+          "Virtually debt-free balance sheet post-IPO",
+          "Experienced promoter and core technical team",
+          "Robust post-listing liquidity and initial market enthusiasm"
+        ],
+        "weaknesses": [
+          "Extreme stock price drawdown (-76% vs issue price)",
+          "Heavy customer concentration risk",
+          "Extended working capital cycle and high debtor days",
+          "Small permanent headcount relying heavily on fluctuating freelance pool"
+        ],
+        "opportunities": [
+          "Expanding studio footprint into regional markets (Lucknow, etc.)",
+          "Growing OTT content consumption driving demand for high-end VFX",
+          "In-house DI and color grading lab monetization",
+          "Cross-border outsourcing opportunities from global studios"
+        ],
+        "threats": [
+          "Box office failures of client films impacting future orders",
+          "Wage inflation and high turnover of skilled VFX artists",
+          "Technological shifts (AI-generated video tools disrupting traditional VFX pipelines)",
+          "Broader SME market sentiment downturn"
+        ]
+      },
+      "source_urls": [
+        "https://nsearchives.nseindia.com/emerge/corporates/content/IdenticalBrainsStudiosLimited_PROSP.pdf",
+        "https://www.screener.in/company/IDENTICAL/",
+        "https://www.ipoplatform.com/ipo/financial-report/identical-brains-studios-ipo/3607"
+      ]
+    },
+    {
+      "company_name": "Picturepost Studios Limited",
+      "nse_symbol": "PPSL",
+      "bse_code": "",
+      "isin": "INE0YAL01017",
+      "exchange_board": "NSE Emerge (SM)",
+      "ipo_details": {
+        "ipo_date": "2024-08-09",
+        "issue_price_inr": 24.0,
+        "listing_price_inr": 30.0,
+        "issue_size_inr_cr": 18.72,
+        "rhp_url_or_ref": "https://nsearchives.nseindia.com/emerge/corporates/content/PicturepostStudiosLimited_RHP.pdf",
+        "objects_of_issue": "Purchase of advanced equipment and software (₹8.04 Cr), repayment of borrowings (₹5.00 Cr), and general corporate purposes.",
+        "objects_execution_status": "Borrowings repaid and studio equipment upgraded as per RHP deployment schedule."
+      },
+      "market_snapshot_dec2026": {
+        "cmp_inr": 2.40,
+        "pct_vs_issue_price": -90.0,
+        "market_cap_inr_cr": 7.04,
+        "enterprise_value_inr_cr": 7.0,
+        "pe_ttm": null,
+        "ev_ebitda": null,
+        "pb_ratio": 0.27,
+        "price_to_sales": 0.30,
+        "high_52w": 11.20,
+        "low_52w": 2.10
+      },
+      "financial_history": {
+        "FY23": {
+          "revenue_inr_cr": 10.85,
+          "ebitda_inr_cr": 2.40,
+          "opm_pct": 22.12,
+          "pat_inr_cr": 0.60,
+          "npm_pct": 5.53,
+          "cfo_inr_cr": 1.15
+        },
+        "FY24": {
+          "revenue_inr_cr": 26.55,
+          "ebitda_inr_cr": 5.90,
+          "opm_pct": 22.22,
+          "pat_inr_cr": 2.92,
+          "npm_pct": 11.00,
+          "cfo_inr_cr": 2.35
+        },
+        "FY25": {
+          "revenue_inr_cr": 14.50,
+          "ebitda_inr_cr": 1.20,
+          "opm_pct": 8.28,
+          "pat_inr_cr": 0.40,
+          "npm_pct": 2.76,
+          "cfo_inr_cr": 0.50
+        },
+        "FY26": {
+          "revenue_inr_cr": 8.00,
+          "ebitda_inr_cr": -1.50,
+          "opm_pct": -18.75,
+          "pat_inr_cr": -1.80,
+          "npm_pct": -22.50,
+          "cfo_inr_cr": -0.80
+        },
+        "H1_FY27": {
+          "revenue_inr_cr": 2.20,
+          "ebitda_inr_cr": -2.80,
+          "opm_pct": -127.27,
+          "pat_inr_cr": -3.61,
+          "npm_pct": -164.09,
+          "cfo_inr_cr": null
+        }
+      },
+      "balance_sheet_forensics": {
+        "total_debt_inr_cr": 0.50,
+        "cash_inr_cr": 0.54,
+        "net_debt_inr_cr": -0.04,
+        "debt_to_equity": 0.05,
+        "roe_pct": 2.92,
+        "roce_pct": 4.27,
+        "debtor_days": 380.0,
+        "receivables_inr_cr": 8.2,
+        "cfo_to_ebitda_pct": 41.5,
+        "promoter_holding_pct": 71.2,
+        "promoter_pledge_pct": 0.0
+      },
+      "business_profile": {
+        "business_model": "Specialized post-production studio offering offline editing, computer generated imagery (CGI), visual effects (VFX), color grading, creative editorial, and mastering services.",
+        "service_tier_positioning": "Niche post-production and color grading facility catering heavily to commercial advertisements (~84.7%) and feature films/OTT (~15.3%).",
+        "revenue_mix_geo_vertical": "Commercial ads dominate (~84.7%), feature films/OTT web series (~15.3%).",
+        "client_concentration_rhp": "Top 5 customers accounted for ~58.14% and top 10 customers ~75.04% of operational revenues.",
+        "headcount_and_capacity": "105 full-time employees based in Khar, Mumbai facility (as of April 2024).",
+        "tpn_certifications": "Standard studio security protocols maintained.",
+        "key_acquisitions_or_subsidiaries": "Originally formed as Prodace Solutions LLP (2019), converted to LLP, then Private Ltd, and public company (2024).",
+        "order_book_and_pipeline": "Depressed order book due to slowdown in ad-spend and film post-production budgets.",
+        "notable_credits": "Post-production and grading work on numerous high-profile commercial ads, music videos, and regional/Hindi films."
+      },
+      "rhp_key_risk_factors": [
+        "Heavy dependence on commercial advertisements (~85% of revenue), making earnings vulnerable to ad-spend fluctuations.",
+        "Severe client concentration with top 5-10 clients representing over 75% of revenues.",
+        "Short operating history as a corporate entity (converted from LLP in 2023).",
+        "Working capital intensity and high receivables turnover days.",
+        "Intense competition in the post-production and color grading market.",
+        "Retention of key creative colorists and editing talent."
+      ],
+      "swot": {
+        "strengths": [
+          "Equipped with state-of-the-art grading and editing hardware post-IPO",
+          "Established relationships with top ad agencies and production houses",
+          "Completely repaid high-cost debt using IPO proceeds",
+          "Experienced promoter group"
+        ],
+        "weaknesses": [
+          "Severe financial collapse in FY26 and H1 FY27 (net loss of ₹3.61 Cr)",
+          "Extreme stock price erosion (-90% vs issue price)",
+          "Heavy concentration in commercial ads rather than diversified IP",
+          "Extended working capital cycle and working capital strain"
+        ],
+        "opportunities": [
+          "Pivoting capacity toward high-growth OTT streaming series post-production",
+          "Expanding color grading services across regional film hubs",
+          "Strategic tie-ups with digital content creators",
+          "Asset utilization optimization"
+        ],
+        "threats": [
+          "Macroeconomic slowdown in corporate advertising spends",
+          "Aggressive discounting by competing boutique post-production labs",
+          "Loss of key creative talent to larger studios",
+          "Continued operating cash burn if revenue recovery fails"
+        ]
+      },
+      "source_urls": [
+        "https://nsearchives.nseindia.com/emerge/corporates/content/PicturepostStudiosLimited_RHP.pdf",
+        "https://www.screener.in/company/PPSL/consolidated/",
+        "https://mcapital.in/ipo/picturepost-studios-sme-ipo"
+      ]
+    }
+  ],
+  "adjacent_and_historical_notes": [
+    {
+      "company_name": "Colorchips New Media Limited",
+      "identifier": "BSE: 540023",
+      "category": "Excluded Adjacent Listed Company",
+      "description": "Formerly known as Millitoons Entertainment Limited; founded in 1985 and headquartered in Hyderabad. Engaged in 2D/3D animation, digital comics, and film production. Operates as a microcap listed entity (~₹16.8 Cr MCap), reflecting the prolonged historical struggle of small-scale Indian animation studios to achieve sustainable profitability and scale on public exchanges."
+    },
+    {
+      "company_name": "Tata Elxsi (Visual Computing Labs - VCL Exit)",
+      "identifier": "NSE: TATAELXSI / BSE: 500408",
+      "category": "Excluded Adjacent Listed Conglomerate Division",
+      "description": "Tata Elxsi's prestigious VCL division pioneered Indian CG animation and VFX (e.g., 'Arjun: The Warrior Prince'). However, Tata Elxsi strategically dialed down capital-heavy, high-risk original movie production and heavy VFX contracting to pivot entirely toward high-margin automotive design, healthcare, and embedded engineering services, representing a textbook corporate exit from the volatile movie/VFX studio business."
+    },
+    {
+      "company_name": "DQ Entertainment (International) Limited (DQE)",
+      "identifier": "BSE: 533176 / NSE: DQE (Delisted/Insolvent)",
+      "category": "Historical Listed Failure / Insolvency",
+      "description": "Once India's premier global animation powerhouse producing major co-productions (*The Jungle Book*, *Peter Pan*). Collapsed under massive working capital debt, delayed receivables from international co-producers, and aggressive revenue recognition on unbilled WIP, leading to corporate insolvency (CIRP) and delisting."
+    },
+    {
+      "company_name": "Pentamedia Graphics Limited",
+      "identifier": "BSE: 500329 (Delisted/Defunct)",
+      "category": "Historical Listed Failure / Insolvency",
+      "description": "1990s and 2000s pioneer of Indian computer-generated animation (*Sindbad Beyond the Veil of Mists*, *Pandavas: The Five Warriors*). Expanded aggressively via cross-border acquisitions and complex equity amalgamations (Pentasoft Technologies), which imploded due to speculative accounting, goodwill write-offs, massive debtor defaults, and eventual exchange suspension."
+    },
+    {
+      "company_name": "Crest Animation Studios Limited",
+      "identifier": "BSE: 526785 / NSE: CRESTANI (Delisted/Defunct)",
+      "category": "Historical Listed Failure",
+      "description": "Founded in 1990 (formerly Crest Communications), acquired US-based Rich Animation Studios (2000), and co-produced *Alpha and Omega* (2010) with Lionsgate. Suffered severe financial distress, operational losses, massive debt restructuring, and eventual demise despite high-profile Hollywood co-productions."
+    },
+    {
+      "company_name": "Compact Disc India Limited",
+      "identifier": "BSE: 526141 (Suspended/Defunct)",
+      "category": "Historical Listed Failure",
+      "description": "Reported massive revenues and profits during the late 2000s animation outsourcing boom, but faced intense regulatory scrutiny, forensic red flags regarding inflated revenues and unverified receivables, leading to stock suspension and collapse."
+    }
+  ]
+}
